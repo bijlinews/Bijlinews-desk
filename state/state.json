@@ -1,26 +1,5 @@
 {
  "seen": {
-  "sone ka bhav aaj ka": "2026-11-24",
-  "om movie collection worldwide": "2026-11-24",
-  "kerala lottery results": "2026-11-24",
-  "today gold rate in bangalore": "2026-11-24",
-  "is stock market open today": "2026-11-24",
-  "sai kishore": "2026-11-24",
-  "is market open today": "2026-11-24",
-  "del vs tn": "2026-11-24",
-  "uae vs india a": "2026-11-24",
-  "ஊதியம்": "2026-11-24",
-  "kallakurichi collector": "2026-11-24",
-  "harshit rana": "2026-11-24",
-  "goa cricket team vs chhattisgarh cricket team standings": "2026-11-24",
-  "united arab emirates national cricket team vs india a cricket team standings": "2026-11-24",
-  "lachlan shaw": "2026-11-24",
-  "adil rashid": "2026-11-24",
-  "निखिल चौधरी": "2026-11-24",
-  "tripura vs maharashtra": "2026-11-24",
-  "thiruvannamalai deepam 2026": "2026-11-24",
-  "पहलगाम": "2026-11-24",
-  "ind": "2026-11-24",
   "sensex": "2026-11-25",
   "nifty 50": "2026-11-25",
   "suzlon share price": "2026-11-25",
@@ -69,7 +48,10 @@
   "elche vs atlético": "2026-11-28",
   "hamburger sv vs bayern munich standings": "2026-11-28",
   "chennaiyin fc vs mumbai city fc standings": "2026-11-28",
-  "gunmaster g9 movie": "2026-11-28"
+  "gunmaster g9 movie": "2026-11-28",
+  "cat exam instructions": "2026-11-29",
+  "voter id": "2026-11-29",
+  "नोव्हेंबर २९": "2026-11-29"
  },
  "posts": [
   {
@@ -1472,6 +1454,17 @@
     "fact-check FAIL",
     "कुछ दावे पुष्ट नहीं हुए"
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "trend": "cat exam instructions",
+   "title": "IIM इंदौर ने CAT 2026 29 नवंबर को तीन शिफ्ट में आयोजित किया",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए"
+   ]
   }
  ],
  "photos": [
@@ -1607,9 +1600,10 @@
   "8zrdubH_ERA",
   "EnZDVYAV5hA",
   "W7wEqy01K3s",
-  "xN4QdAn4aJw"
+  "xN4QdAn4aJw",
+  "4mPo9OVEg7g"
  ],
- "groq_turn": 2,
+ "groq_turn": 3,
  "pending": {
   "641795208175815405": {
    "article": {
@@ -2537,6 +2531,38 @@
    "section": "खेल",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@9ecf470fac113227caba3ca29272d62063a63f90/images/2026/11/nz-india-second-test-christchurch-1055.jpg",
    "date": "2026-11-28"
+  },
+  "1237114298966798167": {
+   "article": {
+    "title_hi": "IIM इंदौर ने CAT 2026 29 नवंबर को तीन शिफ्ट में आयोजित किया",
+    "slug_en": "cat-2026-exam-instructions",
+    "summary": [
+     "IIM इंदौर ने 29 नवंबर 2026 को CAT 2026 आयोजित किया",
+     "उम्मीदवारों को आभूषण, धातु, मोटे तले वाले जूते और बड़े बटन वाले कपड़े नहीं पहनने चाहिए",
+     "परीक्षा में तीन शिफ्ट, तीन सेक्शन और AI चेहरा पहचान जांच होगी"
+    ],
+    "key_numbers": [
+     {
+      "value": "8:30‑10:30",
+      "label": "पहली शिफ्ट समय"
+     },
+     {
+      "value": "12:30‑14:30",
+      "label": "दूसरी शिफ्ट समय"
+     }
+    ],
+    "_photo": {
+     "id": "4mPo9OVEg7g",
+     "url": "https://images.unsplash.com/photo-1567097318286-c5c442a58aed?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8Mnx8ZXhhbSUyMGhhbGx8ZW58MXwwfHx8MTc5NTkzMzA1NHww&ixlib=rb-4.1.0&w=1200&h=675&fit=crop&crop=entropy&q=80&fm=jpg",
+     "raw": "https://images.unsplash.com/photo-1567097318286-c5c442a58aed?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8Mnx8ZXhhbSUyMGhhbGx8ZW58MXwwfHx8MTc5NTkzMzA1NHww&ixlib=rb-4.1.0",
+     "credit_name": "Bima Rahmanda",
+     "credit_url": "https://unsplash.com/@bimarahmanda?utm_source=bijlinews&utm_medium=referral",
+     "unsplash_url": "https://unsplash.com/?utm_source=bijlinews&utm_medium=referral"
+    }
+   },
+   "section": "भारत",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@f5b2ce12c60b83c02cc88926a665ee726d4e9e7f/images/2026/11/cat-2026-exam-instructions-1146.jpg",
+   "date": "2026-11-29"
   }
  }
 }
