@@ -66,7 +66,9 @@
   "goa vs kerala blasters": "2026-11-29",
   "22k gold price india november 2026": "2026-11-29",
   "jake fraser-mcgurk": "2026-11-29",
-  "ramayana film box office collection": "2026-11-29"
+  "ramayana film box office collection": "2026-11-29",
+  "barca": "2026-11-29",
+  "fancode": "2026-11-29"
  },
  "posts": [
   {
@@ -1480,6 +1482,14 @@
     "fact-check FIX",
     "कुछ दावे पुष्ट नहीं हुए"
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "trend": "fancode",
+   "title": "FanCode को Google Play 2026 स्पोर्ट्स ऐप चुना, 240 मिलियन+ तक पहुंच",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/11/fancode-awards-overseas-expansion.html",
+   "why": []
   }
  ],
  "photos": [
@@ -1616,9 +1626,10 @@
   "EnZDVYAV5hA",
   "W7wEqy01K3s",
   "xN4QdAn4aJw",
-  "4mPo9OVEg7g"
+  "4mPo9OVEg7g",
+  "L0XCVroMsQg"
  ],
- "groq_turn": 2,
+ "groq_turn": 3,
  "pending": {
   "641795208175815405": {
    "article": {
