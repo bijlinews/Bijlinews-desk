@@ -1,23 +1,5 @@
 {
  "seen": {
-  "sensex": "2026-11-25",
-  "nifty 50": "2026-11-25",
-  "suzlon share price": "2026-11-25",
-  "tcs share price": "2026-11-25",
-  "hdfc bank share price": "2026-11-25",
-  "today gold rate mumbai": "2026-11-25",
-  "रॉबर्ट कियोसाकी": "2026-11-25",
-  "anant singh": "2026-11-25",
-  "mahfijul islam": "2026-11-25",
-  "రేషన్ కార్డు": "2026-11-25",
-  "hasan nawaz bowling figures asia cup": "2026-11-25",
-  "aneurin donald cricket": "2026-11-25",
-  "नीलम देवी": "2026-11-25",
-  "flipkart ceo kalyan krishnamurthy": "2026-11-25",
-  "शरजील इमाम": "2026-11-25",
-  "super league kerala": "2026-11-25",
-  "बांग्लादेश क्रिकेट टीम": "2026-11-25",
-  "उद्याचे हवामान": "2026-11-25",
   "श्रीलंका ए क्रिकेट टीम": "2026-11-26",
   "baroda cricket team vs karnataka cricket team standings": "2026-11-26",
   "gold silver prices november 26": "2026-11-26",
@@ -69,7 +51,10 @@
   "ramayana film box office collection": "2026-11-29",
   "barca": "2026-11-29",
   "fancode": "2026-11-29",
-  "apoorva lakhia": "2026-11-29"
+  "apoorva lakhia": "2026-11-29",
+  "new zealand india cricket match": "2026-11-30",
+  "abhishek sharma": "2026-11-30",
+  "itc share price": "2026-11-30"
  },
  "posts": [
   {
@@ -1491,6 +1476,14 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/11/fancode-awards-overseas-expansion.html",
    "why": []
+  },
+  {
+   "date": "2026-11-30",
+   "trend": "new zealand india cricket match",
+   "title": "न्यूज़ीलैंड ने 367 रन की लीड बनाई, भारत को 418 रन चाहिए",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/11/new-zealand-india-second-test.html",
+   "why": []
   }
  ],
  "photos": [
@@ -1630,7 +1623,7 @@
   "4mPo9OVEg7g",
   "L0XCVroMsQg"
  ],
- "groq_turn": 1,
+ "groq_turn": 2,
  "pending": {
   "641795208175815405": {
    "article": {
