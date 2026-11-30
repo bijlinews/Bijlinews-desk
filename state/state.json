@@ -62,7 +62,9 @@
   "marco jansen": "2026-11-30",
   "hang seng index": "2026-11-30",
   "sbi": "2026-11-30",
-  "ctet city slip 2026": "2026-11-30"
+  "ctet city slip 2026": "2026-11-30",
+  "nifty 50": "2026-11-30",
+  "india gdp": "2026-11-30"
  },
  "posts": [
   {
@@ -1508,6 +1510,14 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/11/ctet-city-intimation-slip-2026.html",
    "why": []
+  },
+  {
+   "date": "2026-11-30",
+   "trend": "india gdp",
+   "title": "भारत की जीडीपी जुलाई‑सितंबर में 7.9% वास्तविक, 12.5% नाममात्र बढ़ी",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/11/india-gdp-q3-growth.html",
+   "why": []
   }
  ],
  "photos": [
@@ -1646,9 +1656,10 @@
   "xN4QdAn4aJw",
   "4mPo9OVEg7g",
   "L0XCVroMsQg",
-  "8DEDp6S93Po"
+  "8DEDp6S93Po",
+  "XrIfY_4cK1w"
  ],
- "groq_turn": 2,
+ "groq_turn": 3,
  "pending": {
   "641795208175815405": {
    "article": {
