@@ -1,13 +1,5 @@
 {
  "seen": {
-  "श्रीलंका ए क्रिकेट टीम": "2026-11-26",
-  "baroda cricket team vs karnataka cricket team standings": "2026-11-26",
-  "gold silver prices november 26": "2026-11-26",
-  "saurav das": "2026-11-26",
-  "sbi clerk mains exam analysis": "2026-11-26",
-  "திருப்பதி": "2026-11-26",
-  "tamil nadu vs saurashtra": "2026-11-26",
-  "zee5": "2026-11-26",
   "કેરેટ": "2026-11-27",
   "west bengal hs result 3rd semester": "2026-11-27",
   "mitchell marsh": "2026-11-27",
@@ -71,7 +63,10 @@
   "northeast united vs punjab": "2026-11-30",
   "arsenal football": "2026-11-30",
   "सांसद प्रिया सरोज": "2026-11-30",
-  "common admission test (cat)": "2026-11-30"
+  "common admission test (cat)": "2026-11-30",
+  "india gold price drop": "2026-12-01",
+  "taiwan index": "2026-12-01",
+  "toyota fortuner facelift": "2026-12-01"
  },
  "posts": [
   {
@@ -1533,6 +1528,17 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/11/cat-2026-exam-overview.html",
    "why": []
+  },
+  {
+   "date": "2026-12-01",
+   "trend": "taiwan index",
+   "title": "ताइवान वेटेड इंडेक्स 4.5% गिरा, 40,000 स्तर फिर हासिल",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए"
+   ]
   }
  ],
  "photos": [
@@ -1673,9 +1679,10 @@
   "L0XCVroMsQg",
   "8DEDp6S93Po",
   "XrIfY_4cK1w",
-  "zFveAjAXMB4"
+  "zFveAjAXMB4",
+  "QT9sCmT6MWo"
  ],
- "groq_turn": 2,
+ "groq_turn": 3,
  "pending": {
   "641795208175815405": {
    "article": {
@@ -2635,6 +2642,42 @@
    "section": "भारत",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@f5b2ce12c60b83c02cc88926a665ee726d4e9e7f/images/2026/11/cat-2026-exam-instructions-1146.jpg",
    "date": "2026-11-29"
+  },
+  "3852472487051995375": {
+   "article": {
+    "title_hi": "ताइवान वेटेड इंडेक्स 4.5% गिरा, 40,000 स्तर फिर हासिल",
+    "slug_en": "taiwan-index-swing-2026",
+    "summary": [
+     "ताइवान स्टॉक्स ने 30 तारीख को 40,000 स्तर फिर हासिल किया",
+     "विकेंड में वेटेड इंडेक्स 4.5% गिरकर 39,690.7 पर बंद हुआ",
+     "टेक सेक्टर में मेमोरी चिप और अन्य स्टॉक्स ने रैली दिखायी"
+    ],
+    "key_numbers": [
+     {
+      "value": "40,000",
+      "label": "पुन्हा हासिल स्तर"
+     },
+     {
+      "value": "4.5%",
+      "label": "इंडेक्स गिरावट"
+     },
+     {
+      "value": "39,690.7",
+      "label": "बंद मूल्य"
+     }
+    ],
+    "_photo": {
+     "id": "QT9sCmT6MWo",
+     "url": "https://images.unsplash.com/photo-1652180785831-911ebe69b68d?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8MTB8fHN0b2NrJTIwbWFya2V0JTIwY2hhcnR8ZW58MXwwfHx8MTc5NjEwNzM1MXww&ixlib=rb-4.1.0&w=1200&h=675&fit=crop&crop=entropy&q=80&fm=jpg",
+     "raw": "https://images.unsplash.com/photo-1652180785831-911ebe69b68d?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8MTB8fHN0b2NrJTIwbWFya2V0JTIwY2hhcnR8ZW58MXwwfHx8MTc5NjEwNzM1MXww&ixlib=rb-4.1.0",
+     "credit_name": "Veli Yunus Ünal",
+     "credit_url": "https://unsplash.com/@veliyunusunal?utm_source=bijlinews&utm_medium=referral",
+     "unsplash_url": "https://unsplash.com/?utm_source=bijlinews&utm_medium=referral"
+    }
+   },
+   "section": "शेयर बाजार",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@55de72742d2f85396c33769723046cc24c8dc43f/images/2026/12/taiwan-index-swing-2026-1211.jpg",
+   "date": "2026-12-01"
   }
  }
 }
