@@ -239,6 +239,34 @@ def value_in_quote(field, value, quote):
     return False
 
 
+def normalize(field, value):
+    """Accept common ways the AI writes months/dates/quarters: 'October 2026', 'Oct 2026', '4 December 2026',
+    'December 4, 2026', '2026-10-01' (for a month), 'Q3 2026-27', 'Q3 FY27'."""
+    kind, v = field["type"], value.strip()
+    low = v.lower().replace(",", " ")
+    month = next((i + 1 for i, m in enumerate(livepages.MONTHS_EN) if re.search(rf"\b{m[:3]}", low)), None)
+    year = re.search(r"\b(20\d\d)\b", low)
+    if kind == "month":
+        m = re.fullmatch(r"(20\d\d)-(\d\d)(?:-\d\d)?", v)
+        if m:
+            return f"{m.group(1)}-{m.group(2)}"
+        if month and year:
+            return f"{year.group(1)}-{month:02d}"
+    if kind == "date" and not re.fullmatch(r"20\d\d-\d\d-\d\d", v) and month and year:
+        day = re.search(r"\b([0-3]?\d)\b", re.sub(r"\b20\d\d\b", "", low))
+        if day:
+            return f"{year.group(1)}-{month:02d}-{int(day.group(1)):02d}"
+    if kind == "quarter" and not re.fullmatch(r"20\d\d-\d\d Q[1-4]", v):
+        q = re.search(r"q([1-4])", low)
+        fy = re.search(r"(20\d\d)\s*-\s*(\d\d)", low) or re.search(r"fy\s*'?(\d\d)\b", low)
+        if q and fy:
+            if len(fy.groups()) == 2:
+                return f"{fy.group(1)}-{fy.group(2)} Q{q.group(1)}"
+            end = 2000 + int(fy.group(1))
+            return f"{end - 1}-{str(end)[2:]} Q{q.group(1)}"
+    return v
+
+
 def _valid_value(field, value):
     try:
         if field["type"] in ("num", "pct"):
@@ -300,7 +328,7 @@ def _check_fields(spec, sources, raw):
             if f.get("required"):
                 problems.append(f"{f['name']}: स्रोतों में नहीं मिला")
             continue
-        value = str(item["value"]).strip()
+        value = normalize(f, str(item["value"]).strip())
         if f["type"] in ("num", "pct"):
             value = value.replace("₹", "").replace("%", "").replace(",", "").strip()
         if not _valid_value(f, value):
@@ -411,10 +439,11 @@ def check_page(key, spec, st, pages):
     values, quotes, problems, used = extract(spec, sources, cur_period)
     period = values.get(spec["period_field"])
     print(f"  extracted by {used}: period={period} values={values}")
+    if problems:
+        print(f"  checks: {problems}")
     st["fails"].pop(key, None)
     if not period:
-        print("  no released figure found (normal before a release)")
-        return None
+        return _unclear_period(key, spec, st, cur, values, quotes, problems, sources)
     if cur_period and period <= cur_period:
         print("  nothing newer than the page")
         if st["pending"].get(key, {}).get("period", "") <= cur_period:
@@ -466,6 +495,40 @@ def check_page(key, spec, st, pages):
     st["pending"][key] = proposal
     email_review(key, spec, proposal, cur)
     return "review"
+
+
+def _unclear_period(key, spec, st, cur, values, quotes, problems, sources):
+    """Figures were found but their month/date could not be confirmed. If a key figure differs from the
+    page, a new release may be out: tell the editor once (never silently miss an update)."""
+    old = cur.get("values", {})
+    changed = []
+    for f in spec["fields"]:
+        if f.get("key") and f["name"] in values and f["name"] in old:
+            try:
+                differs = abs(float(values[f["name"]]) - float(old[f["name"]])) > float(f.get("tol") or 0.001)
+            except ValueError:
+                differs = values[f["name"]] != old[f["name"]]
+            if differs:
+                changed.append(f"{f['name']}: पेज पर {old[f['name']]}, स्रोत में {values[f['name']]}")
+    if not changed:
+        print("  no released figure found (normal before a release)")
+        return None
+    sig = "unclear:" + hashlib.sha1(json.dumps(sorted(changed), ensure_ascii=False).encode()).hexdigest()[:12]
+    if sig in st["alerts"].get(key, []):
+        print("  unclear period, already reported")
+        return None
+    st["alerts"].setdefault(key, []).append(sig)
+    print(f"  ! figures differ from the page but the period is unclear: {changed}")
+    rows = "".join(f"<li>{E(c)}<br><span style='font-size:12px;color:#666'>{E(quotes.get(c.split(':')[0], {}).get('quote', ''))}</span></li>"
+                   for c in changed)
+    notify.send(f"[शब्दकोश • जाँच ज़रूरी] {spec['title_hi']}: नए आंकड़े हो सकते हैं",
+                f"""<div style="font-family:Arial,sans-serif;max-width:680px">
+<p style="font-size:16px;font-weight:700">✋ {E(spec['title_hi'])}: स्रोतों में पेज से अलग आंकड़े मिले, पर उनकी अवधि (महीना/तारीख) पक्की नहीं हुई</p>
+<p>पेज नहीं बदला गया। कृपया सरकारी स्रोत देखकर तय करें कि नया आंकड़ा आया है या नहीं:
+<a href="{E(config.SITE_URL + spec['path'])}">{E(config.SITE_URL + spec['path'])}</a></p>
+<ul>{rows}</ul><p style="color:#b26a00">जाँच में आई दिक्कतें: {E('; '.join(problems)[:600])}</p>
+<p>स्रोत: {' · '.join(f"<a href='{E(s['url'])}'>{E(s['source'])}</a>" for s in sources[:6])}</p></div>""")
+    return "unclear"
 
 
 def period_in_future(spec, period):
