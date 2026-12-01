@@ -6,12 +6,13 @@ name: Glossary refresh
 on:
   schedule:
     - cron: "47 13 * * *"     # 19:17 IST (after the usual 16:00 releases of GDP, CPI and GST data)
+    - cron: "17 4 * * 1"      # Mondays 09:47 IST: which new शब्दकोश pages do our readers need? (report only)
   workflow_dispatch:
     inputs:
       action:
-        description: "check = look for new figures | apply = publish the proposal waiting for review | dismiss = reject it"
+        description: "check = look for new figures | apply = publish the proposal waiting for review | dismiss = reject it | needs = which new glossary pages readers need (report)"
         type: choice
-        options: [check, apply, dismiss]
+        options: [check, apply, dismiss, needs]
         default: check
       page:
         description: "page: all (check only), repo, cpi, gdp, gst, nifty"
@@ -61,11 +62,20 @@ jobs:
           WRITER: ${{ vars.WRITER || 'groq' }}
           GROQ_MODEL: ${{ vars.GROQ_MODEL || 'openai/gpt-oss-120b' }}
           GROQ_ALT_MODEL: ${{ vars.GROQ_ALT_MODEL || 'llama-3.3-70b-versatile' }}
-        run: python -m pipeline.livedata "${{ inputs.action || 'check' }}" "${{ inputs.page || 'all' }}"
+        run: |
+          ACTION="${{ inputs.action || 'check' }}"
+          if [ "${{ github.event.schedule }}" = "17 4 * * 1" ]; then ACTION=needs; fi
+          if [ "$ACTION" = "needs" ]; then
+            python -m pipeline.glossary_needs
+          else
+            python -m pipeline.livedata "$ACTION" "${{ inputs.page || 'all' }}"
+          fi
       - name: Keep previews
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: glossary-previews
-          path: out/live/
+          path: |
+            out/live/
+            out/needs/
           if-no-files-found: ignore
