@@ -1,0 +1,71 @@
+name: Glossary refresh
+
+# Keeps the figures on the शब्दकोश pages up to date (pipeline/livedata.py).
+# Daily at 19:17 IST: finds newly released official figures, fact-checks them like an article,
+# updates the page only if every check passes; otherwise emails the proposal for review.
+on:
+  schedule:
+    - cron: "47 13 * * *"     # 19:17 IST (after the usual 16:00 releases of GDP, CPI and GST data)
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "check = look for new figures | apply = publish the proposal waiting for review | dismiss = reject it"
+        type: choice
+        options: [check, apply, dismiss]
+        default: check
+      page:
+        description: "page: all (check only), repo, cpi, gdp, gst, nifty"
+        type: string
+        default: all
+      dry_run:
+        description: "Dry run (check only: changes nothing, no email; previews are kept as a download)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write   # to save state/live_data.json
+
+concurrency:
+  group: bijli-trends      # never at the same time as the hourly bot (shared AI keys and state commits)
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: pip install -q -r requirements.txt
+      - name: Git identity
+        run: |
+          git config user.name "bijli-bot"
+          git config user.email "bijli-bot@users.noreply.github.com"
+      - name: Refresh
+        env:
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+          GLOSSARY_MODE: ${{ vars.GLOSSARY_MODE || 'auto' }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GROQ_API_KEY_FRIEND1: ${{ secrets.GROQ_API_KEY_FRIEND1 }}
+          GROQ_API_KEY_FRIEND2: ${{ secrets.GROQ_API_KEY_FRIEND2 }}
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          NOTIFY_TO: ${{ secrets.NOTIFY_TO }}
+          WRITER: ${{ vars.WRITER || 'groq' }}
+          GROQ_MODEL: ${{ vars.GROQ_MODEL || 'openai/gpt-oss-120b' }}
+          GROQ_ALT_MODEL: ${{ vars.GROQ_ALT_MODEL || 'llama-3.3-70b-versatile' }}
+        run: python -m pipeline.livedata "${{ inputs.action || 'check' }}" "${{ inputs.page || 'all' }}"
+      - name: Keep previews
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: glossary-previews
+          path: out/live/
+          if-no-files-found: ignore
