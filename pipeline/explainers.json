@@ -4,5 +4,9 @@
  "/p/sensex-kya-hai.html": ["सेंसेक्स", "Sensex"],
  "/p/ipo-kya-hai.html": ["आईपीओ", "IPO"],
  "/p/sip-kya-hai.html": ["एसआईपी", "SIP"],
- "/p/nifty-kya-hai.html": ["निफ्टी 50", "निफ्टी", "Nifty 50", "Nifty"]
+ "/p/nifty-kya-hai.html": ["निफ्टी 50", "निफ्टी", "Nifty 50", "Nifty"],
+ "/p/gdp-kya-hai.html": ["सकल घरेलू उत्पाद", "जीडीपी", "GDP"],
+ "/p/gst-kya-hai.html": ["वस्तु एवं सेवा कर", "जीएसटी", "GST"],
+ "/p/fd-kya-hai.html": ["फिक्स्ड डिपॉज़िट", "फिक्स्ड डिपॉजिट", "एफडी", "FD"],
+ "/p/credit-score-kya-hai.html": ["क्रेडिट स्कोर", "सिबिल स्कोर", "CIBIL स्कोर", "credit score"]
 }
