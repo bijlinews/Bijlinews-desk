@@ -1,0 +1,109 @@
+{
+ "pages": {
+  "cpi": {
+   "period": "2026-10",
+   "values": {
+    "month": "2026-10",
+    "cpi": "6.09",
+    "food": "8.94",
+    "rural": "6.63",
+    "urban": "5.41",
+    "prev": "5.54",
+    "next_release": "2026-12-14"
+   },
+   "updated": "2026-11-24",
+   "prev_values": {
+    "cpi": "5.54"
+   }
+  },
+  "repo": {
+   "period": "2026-10-07",
+   "values": {
+    "decision_date": "2026-10-07",
+    "rate": "5.50",
+    "prev_rate": "5.25",
+    "sdf": "5.25",
+    "msf": "5.75",
+    "next_start": "2026-12-02",
+    "next_end": "2026-12-04"
+   },
+   "updated": "2026-11-24",
+   "prev_values": {
+    "rate": "5.25"
+   }
+  },
+  "gdp": {
+   "period": "2026-27 Q2",
+   "values": {
+    "quarter": "2026-27 Q2",
+    "real_growth": "7.9",
+    "real_value": "81.39",
+    "nominal_growth": "12.5",
+    "nominal_value": "89.84",
+    "cum_growth": "7.9",
+    "agri": "2.1",
+    "manuf": "9.3",
+    "constr": "9.8",
+    "services": "8.8",
+    "pfce_growth": "7.1",
+    "pfce_share": "55.4",
+    "gfcf_growth": "10.4",
+    "gfcf_share": "35.8",
+    "release_date": "2026-11-30",
+    "next_date": "2027-02-26"
+   },
+   "updated": "2026-12-01"
+  },
+  "gst": {
+   "period": "2026-11",
+   "values": {
+    "month": "2026-11",
+    "gross_crore": "216548",
+    "gross_lakh": "2.17",
+    "growth": "27.2",
+    "prev_year_lakh": "1.70",
+    "ytd_lakh": "16.94",
+    "ytd_growth": "14.8",
+    "net_lakh": "1.78",
+    "net_growth": "16.8"
+   },
+   "updated": "2026-12-01"
+  },
+  "nifty": {
+   "period": "2026-11-30",
+   "values": {
+    "date": "2026-11-30",
+    "top1_name": "HDFC Bank Ltd.",
+    "top1_w": "11.09",
+    "top2_name": "ICICI Bank Ltd.",
+    "top2_w": "9.99",
+    "top3_name": "Reliance Industries Ltd.",
+    "top3_w": "7.65",
+    "top4_name": "Bharti Airtel Ltd.",
+    "top4_w": "5.40",
+    "top5_name": "Larsen & Toubro Ltd.",
+    "top5_w": "4.07",
+    "sec1_name": "Financial Services",
+    "sec1_w": "39.18",
+    "sec2_name": "Oil, Gas & Consumable Fuels",
+    "sec2_w": "9.15",
+    "sec3_name": "Information Technology",
+    "sec3_w": "7.91",
+    "sec4_name": "Automobile and Auto Components",
+    "sec4_w": "6.41",
+    "sec5_name": "Fast Moving Consumer Goods",
+    "sec5_w": "5.44",
+    "fin_w": "39.18",
+    "pe": "21.30",
+    "ret_1y": "-0.20",
+    "ret_5y": "9.02",
+    "tr_5y": "10.29",
+    "incep": "11.07"
+   },
+   "updated": "2026-12-01"
+  }
+ },
+ "pending": {},
+ "alerts": {},
+ "fails": {}
+}
