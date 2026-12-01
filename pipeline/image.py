@@ -37,6 +37,7 @@ def unsplash_photo(query, used=()):
         return {"id": p["id"],
                 "url": p["urls"]["raw"] + "&w=1200&h=675&fit=crop&crop=entropy&q=80&fm=jpg",
                 "raw": p["urls"]["raw"],
+                "alt_en": (p.get("alt_description") or p.get("description") or "").strip()[:200],
                 "credit_name": p["user"]["name"],
                 "credit_url": f"{p['user']['links']['html']}?{UTM}",
                 "unsplash_url": f"https://unsplash.com/?{UTM}"}

@@ -7,6 +7,7 @@ only the verified facts; and the final check is done by a different AI plus plai
 """
 import datetime as dt
 import json
+import re
 
 from . import config, factcheck, llm, search
 
@@ -322,6 +323,31 @@ PASS only if every statement is supported. FIX if the corrections fully solve th
                        f"guessed abbreviations: {guessed or 'none'}. " + str(result.get("notes", "")))
     result["evidence_links"] = [h["url"] for _, hits in web for h in hits][:12]
     return result
+
+
+def photo_alt(alt_en, title_hi):
+    """Hindi alt text that describes what is actually in the chosen photo (Unsplash's own description),
+    instead of a guess written before the photo was picked. Returns '' if it can't be made safely."""
+    if not alt_en:
+        return ""
+    prompt = f"""Write Hindi alt text for a news photo.
+What the photo shows (from the photo library): "{alt_en}"
+The article it illustrates: "{title_hi}"
+
+Rules: one short Hindi phrase, 40 to 125 characters. Describe ONLY what is visible in the photo, using the
+photo library's description; you may say it relates to the article's topic (e.g. "...की प्रतीकात्मक तस्वीर").
+Never add names of people, companies, teams or places that are not in the photo description, and no
+numbers or claims from the article. No "तस्वीर में दिख रहा है" padding, no emoji, no quotes.
+Return JSON: {{"alt_hi": "..."}}"""
+    try:
+        data, _ = llm.ask(prompt, providers=("groq", "groq_alt"), temperature=0.2, max_tokens=300)
+    except llm.AIUnavailable as e:
+        print(f"  ! photo alt text: AI unavailable ({e})")
+        return ""
+    alt = re.sub(r"\s+", " ", str(data.get("alt_hi") or "")).strip().strip('"\'“”')
+    if not (15 <= len(alt) <= 140) or not re.search(r"[\u0900-\u097F]", alt) or re.search(r"\d", alt):
+        return ""
+    return alt
 
 
 def revise(article, check, facts):

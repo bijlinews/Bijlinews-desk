@@ -300,6 +300,10 @@ def main():
             if photo:
                 article["_photo"] = photo
                 st["photos"].append(photo["id"])
+                alt = editorial.photo_alt(photo.get("alt_en"), article["title_hi"])
+                if alt:                      # alt text that matches the real photo (image search + screen readers)
+                    article["image_alt"] = glossary.apply({"image_alt": alt})["image_alt"]
+                    print(f"  alt text: {article['image_alt']}")
             nums = [n for n in (article.get("key_numbers") or []) if isinstance(n, dict) and n.get("value")]
             card_rel = f"{config.IMAGE_DIR}/{NOW:%Y/%m}/{slug}-{NOW:%H%M}.jpg"
             branded = bool(photo and brand.branded_photo(photo["url"], p["section"], card_rel))
