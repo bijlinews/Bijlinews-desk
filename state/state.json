@@ -61,7 +61,10 @@
   "uppsc": "2026-12-01",
   "michael caine": "2026-12-01",
   "rajya sabha live": "2026-12-02",
-  "कोहरा": "2026-12-02"
+  "कोहरा": "2026-12-02",
+  "kerala cricket team vs baroda cricket team standings": "2026-12-02",
+  "தயாநிதி மாறன்": "2026-12-02",
+  "improvement result 2026": "2026-12-02"
  },
  "posts": [
   {
@@ -1550,6 +1553,17 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/dense-fog-northern-india.html",
    "why": []
+  },
+  {
+   "date": "2026-12-02",
+   "trend": "improvement result 2026",
+   "title": "केरल DHSE क्लास 11 अक्टूबर सुधार परीक्षा 2026 के परिणाम आज लगभग 3 PM पर जारी",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए"
+   ]
   }
  ],
  "photos": [
@@ -1692,9 +1706,10 @@
   "XrIfY_4cK1w",
   "zFveAjAXMB4",
   "QT9sCmT6MWo",
-  "hhjlQb8KGeE"
+  "hhjlQb8KGeE",
+  "k64ejFiMbJw"
  ],
- "groq_turn": 3,
+ "groq_turn": 1,
  "pending": {
   "641795208175815405": {
    "article": {
@@ -2690,6 +2705,43 @@
    "section": "शेयर बाजार",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@55de72742d2f85396c33769723046cc24c8dc43f/images/2026/12/taiwan-index-swing-2026-1211.jpg",
    "date": "2026-12-01"
+  },
+  "7933650589152967639": {
+   "article": {
+    "title_hi": "केरल DHSE क्लास 11 अक्टूबर सुधार परीक्षा 2026 के परिणाम आज लगभग 3 PM पर जारी",
+    "slug_en": "kerala-dhse-class11-improvement-results",
+    "summary": [
+     "केरल DHSE क्लास 11 अक्टूबर सुधार परीक्षा 2026 के परिणाम जारी होने की उम्मीद है।",
+     "परिणाम लगभग 3 PM या 3:30 PM पर प्रकाशित होंगे, जिससे छात्रों को अंक मिलेंगे।",
+     "अंक results.hse.kerala.gov.in पर रजिस्ट्रेशन नंबर और जन्म तिथि से देख सकते हैं।"
+    ],
+    "key_numbers": [
+     {
+      "value": "3:00 PM",
+      "label": "परिणाम जारी होने का अनुमानित समय"
+     },
+     {
+      "value": "3:30 PM",
+      "label": "कुछ रिपोर्टों में बताया गया समय"
+     },
+     {
+      "value": "12 से 17 अक्टूबर, 2026",
+      "label": "परीक्षा आयोजित तिथियाँ"
+     }
+    ],
+    "_photo": {
+     "id": "k64ejFiMbJw",
+     "url": "https://images.unsplash.com/photo-1740818575745-2fdd9682bbba?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8Mnx8ZXhhbSUyMHJlc3VsdHMlMjBib2FyZHxlbnwxfDB8fHwxNzk2MjA1MzU5fDA&ixlib=rb-4.1.0&w=1200&h=675&fit=crop&crop=entropy&q=80&fm=jpg",
+     "raw": "https://images.unsplash.com/photo-1740818575745-2fdd9682bbba?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8Mnx8ZXhhbSUyMHJlc3VsdHMlMjBib2FyZHxlbnwxfDB8fHwxNzk2MjA1MzU5fDA&ixlib=rb-4.1.0",
+     "alt_en": "A wooden block spelling the word result on a table",
+     "credit_name": "Markus Winkler",
+     "credit_url": "https://unsplash.com/@markuswinkler?utm_source=bijlinews&utm_medium=referral",
+     "unsplash_url": "https://unsplash.com/?utm_source=bijlinews&utm_medium=referral"
+    }
+   },
+   "section": "भारत",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@87d0efe1bfd0936e3bfe7d20d500ccb50003cebb/images/2026/12/kerala-dhse-class11-improvement-results-1524.jpg",
+   "date": "2026-12-02"
   }
  }
 }
