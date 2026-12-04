@@ -34,7 +34,11 @@
   "श्रीलंका क्रिकेट टीम": "2026-12-03",
   "box office collection ramayana movie": "2026-12-03",
   "चांदी": "2026-12-04",
-  "दैनिक राशिफल": "2026-12-04"
+  "दैनिक राशिफल": "2026-12-04",
+  "ధర": "2026-12-04",
+  "விலை": "2026-12-04",
+  "மு. க. ஸ்டாலின்": "2026-12-04",
+  "indian cricket team for sri lanka": "2026-12-04"
  },
  "posts": [
   {
@@ -1553,6 +1557,14 @@
     "fact-check FIX",
     "कुछ दावे पुष्ट नहीं हुए"
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "trend": "indian cricket team for sri lanka",
+   "title": "Mayank Yadav को सिरीलंका श्रृंखला से बाहर, 13 दिसंबर से विशाखापत्तनम में शुरू",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/india-sri-lanka-cricket-squad.html",
+   "why": []
   }
  ],
  "photos": [
@@ -1699,7 +1711,7 @@
   "k64ejFiMbJw",
   "Y40F09ajloY"
  ],
- "groq_turn": 2,
+ "groq_turn": 3,
  "pending": {
   "641795208175815405": {
    "article": {
