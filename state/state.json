@@ -1,26 +1,5 @@
 {
  "seen": {
-  "cat exam instructions": "2026-11-29",
-  "voter id": "2026-11-29",
-  "नोव्हेंबर २९": "2026-11-29",
-  "cat exam analysis": "2026-11-29",
-  "mark henry": "2026-11-29",
-  "england vs australia": "2026-11-29",
-  "new zealand live cricket match": "2026-11-29",
-  "joel davies": "2026-11-29",
-  "liam dawson": "2026-11-29",
-  "पाकिस्तान ए क्रिकेट टीम बनाम श्रीलंका ए क्रिकेट टीम के मैच का स्कोरकार्ड": "2026-11-29",
-  "jamie overton": "2026-11-29",
-  "sm83": "2026-11-29",
-  "nathan lyon": "2026-11-29",
-  "tanvi sharma": "2026-11-29",
-  "goa vs kerala blasters": "2026-11-29",
-  "22k gold price india november 2026": "2026-11-29",
-  "jake fraser-mcgurk": "2026-11-29",
-  "ramayana film box office collection": "2026-11-29",
-  "barca": "2026-11-29",
-  "fancode": "2026-11-29",
-  "apoorva lakhia": "2026-11-29",
   "new zealand india cricket match": "2026-11-30",
   "abhishek sharma": "2026-11-30",
   "itc share price": "2026-11-30",
@@ -53,7 +32,8 @@
   "தயாநிதி மாறன்": "2026-12-02",
   "improvement result 2026": "2026-12-02",
   "श्रीलंका क्रिकेट टीम": "2026-12-03",
-  "box office collection ramayana movie": "2026-12-03"
+  "box office collection ramayana movie": "2026-12-03",
+  "चांदी": "2026-12-04"
  },
  "posts": [
   {
@@ -1561,6 +1541,17 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/sri-lanka-india-cricket-series-december.html",
    "why": []
+  },
+  {
+   "date": "2026-12-04",
+   "trend": "चांदी",
+   "title": "चांदी की कीमत 4 दिसंबर को 3,400 रुपये से ऊपर, 1 दिसंबर गिरावट देखी",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए"
+   ]
   }
  ],
  "photos": [
@@ -1704,9 +1695,10 @@
   "zFveAjAXMB4",
   "QT9sCmT6MWo",
   "hhjlQb8KGeE",
-  "k64ejFiMbJw"
+  "k64ejFiMbJw",
+  "Y40F09ajloY"
  ],
- "groq_turn": 3,
+ "groq_turn": 1,
  "pending": {
   "641795208175815405": {
    "article": {
@@ -2739,6 +2731,39 @@
    "section": "भारत",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@87d0efe1bfd0936e3bfe7d20d500ccb50003cebb/images/2026/12/kerala-dhse-class11-improvement-results-1524.jpg",
    "date": "2026-12-02"
+  },
+  "7581463851915260289": {
+   "article": {
+    "title_hi": "चांदी की कीमत 4 दिसंबर को 3,400 रुपये से ऊपर, 1 दिसंबर गिरावट देखी",
+    "slug_en": "silver-price-december-2026",
+    "summary": [
+     "1 दिसंबर को भारतीय बाजार में चांदी की कीमत घट गई, 3 दिसंबर को गिर गई और 4 दिसंबर को बढ़ी",
+     "कीमत में उतार‑चढ़ाव रुपये की मजबूती, वैश्विक कमजोरी और मौसमी मांग से जुड़ा",
+     "विशेषज्ञों का अनुमान है कि चांदी की कीमत 1.75 लाख रुपये तक जा सकती है"
+    ],
+    "key_numbers": [
+     {
+      "value": "3,400 रुपये",
+      "label": "MCX पर चांदी की कीमत"
+     },
+     {
+      "value": "1.75 लाख रुपये",
+      "label": "एक किलोग्राम की अनुमानित कीमत"
+     }
+    ],
+    "_photo": {
+     "id": "Y40F09ajloY",
+     "url": "https://images.unsplash.com/photo-1641324115253-f66c552336cb?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8Mnx8c2lsdmVyJTIwcHJpY2UlMjBjaGFydHxlbnwxfDB8fHwxNzk2MzY1NDg4fDA&ixlib=rb-4.1.0&w=1200&h=675&fit=crop&crop=entropy&q=80&fm=jpg",
+     "raw": "https://images.unsplash.com/photo-1641324115253-f66c552336cb?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8Mnx8c2lsdmVyJTIwcHJpY2UlMjBjaGFydHxlbnwxfDB8fHwxNzk2MzY1NDg4fDA&ixlib=rb-4.1.0",
+     "alt_en": "a bunch of silver bars sitting on top of each other",
+     "credit_name": "Scottsdale Mint",
+     "credit_url": "https://unsplash.com/@scottsdalemint?utm_source=bijlinews&utm_medium=referral",
+     "unsplash_url": "https://unsplash.com/?utm_source=bijlinews&utm_medium=referral"
+    }
+   },
+   "section": "बिजनेस",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@95a124fdff085786090912971441ab47ad238b89/images/2026/12/silver-price-december-2026-1153.jpg",
+   "date": "2026-12-04"
   }
  }
 }
