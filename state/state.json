@@ -38,7 +38,9 @@
   "ధర": "2026-12-04",
   "விலை": "2026-12-04",
   "மு. க. ஸ்டாலின்": "2026-12-04",
-  "indian cricket team for sri lanka": "2026-12-04"
+  "indian cricket team for sri lanka": "2026-12-04",
+  "shivam dube": "2026-12-04",
+  "दक्षिण आफ्रिका वि बांगलादेश": "2026-12-04"
  },
  "posts": [
   {
@@ -1565,6 +1567,14 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/india-sri-lanka-cricket-squad.html",
    "why": []
+  },
+  {
+   "date": "2026-12-04",
+   "trend": "shivam dube",
+   "title": "शिवम दुबे को नॉट‑आउट नहीं माना गया, सुखदीप का फेंका हुआ गेंद नियंत्रण में माना",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/shivam-dube-not-out-decision.html",
+   "why": []
   }
  ],
  "photos": [
@@ -1711,7 +1721,7 @@
   "k64ejFiMbJw",
   "Y40F09ajloY"
  ],
- "groq_turn": 3,
+ "groq_turn": 1,
  "pending": {
   "641795208175815405": {
    "article": {
