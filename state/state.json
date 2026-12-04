@@ -40,7 +40,9 @@
   "மு. க. ஸ்டாலின்": "2026-12-04",
   "indian cricket team for sri lanka": "2026-12-04",
   "shivam dube": "2026-12-04",
-  "दक्षिण आफ्रिका वि बांगलादेश": "2026-12-04"
+  "दक्षिण आफ्रिका वि बांगलादेश": "2026-12-04",
+  "8th pay commission inflation impact": "2026-12-04",
+  "kelly piquet max verstappen": "2026-12-04"
  },
  "posts": [
   {
@@ -1575,6 +1577,18 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/shivam-dube-not-out-decision.html",
    "why": []
+  },
+  {
+   "date": "2026-12-04",
+   "trend": "8th pay commission inflation impact",
+   "title": "8वीं वेतन आयोग से केंद्र के वेतन‑पेंशन खर्च में जीडीपी का 0.8% तक बढ़ोतरी",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए",
+    "कुछ नाम/संक्षिप्त रूप स्रोतों से मेल नहीं खाते"
+   ]
   }
  ],
  "photos": [
@@ -1719,9 +1733,10 @@
   "QT9sCmT6MWo",
   "hhjlQb8KGeE",
   "k64ejFiMbJw",
-  "Y40F09ajloY"
+  "Y40F09ajloY",
+  "ZoZJLgAIvGc"
  ],
- "groq_turn": 1,
+ "groq_turn": 2,
  "pending": {
   "641795208175815405": {
    "article": {
@@ -2786,6 +2801,43 @@
    },
    "section": "बिजनेस",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@95a124fdff085786090912971441ab47ad238b89/images/2026/12/silver-price-december-2026-1153.jpg",
+   "date": "2026-12-04"
+  },
+  "1304894684821614241": {
+   "article": {
+    "title_hi": "8वीं वेतन आयोग से केंद्र के वेतन‑पेंशन खर्च में जीडीपी का 0.8% तक बढ़ोतरी",
+    "slug_en": "eighth-pay-commission-impact",
+    "summary": [
+     "8वीं वेतन आयोग से केंद्र के वेतन‑पेंशन खर्च में जीडीपी का 0.8% तक बढ़ोतरी हो सकती है।",
+     "FY28‑FY29 में कुल भुगतान 3.8 लाख करोड़ रुपये तक हो सकता है, जिसमें बकाया और अतिरिक्त वेतन‑पेंशन शामिल हैं।",
+     "पहले वर्ष में उपभोग में 1.6‑1.9 लाख करोड़ रुपये का बढ़ावा और 1.9 लाख करोड़ रुपये की अतिरिक्त खपत हो सकती है।"
+    ],
+    "key_numbers": [
+     {
+      "value": "0.8%",
+      "label": "GDP वृद्धि प्रतिशत"
+     },
+     {
+      "value": "3.8 लाख करोड़ रुपये",
+      "label": "FY28‑FY29 कुल भुगतान"
+     },
+     {
+      "value": "1.9 लाख करोड़ रुपये",
+      "label": "उपभोग में अतिरिक्त वृद्धि"
+     }
+    ],
+    "_photo": {
+     "id": "ZoZJLgAIvGc",
+     "url": "https://images.unsplash.com/photo-1614610741181-2bce5e06976d?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8MXx8Z292ZXJubWVudCUyMGJ1ZGdldHxlbnwxfDB8fHwxNzk2Mzk1MjM2fDA&ixlib=rb-4.1.0&w=1200&h=675&fit=crop&crop=entropy&q=80&fm=jpg",
+     "raw": "https://images.unsplash.com/photo-1614610741181-2bce5e06976d?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8MXx8Z292ZXJubWVudCUyMGJ1ZGdldHxlbnwxfDB8fHwxNzk2Mzk1MjM2fDA&ixlib=rb-4.1.0",
+     "alt_en": "brown wooden blocks on white surface",
+     "credit_name": "Brett Jordan",
+     "credit_url": "https://unsplash.com/@brett_jordan?utm_source=bijlinews&utm_medium=referral",
+     "unsplash_url": "https://unsplash.com/?utm_source=bijlinews&utm_medium=referral"
+    }
+   },
+   "section": "बिजनेस",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@05a02eae700ff02b66eaed8b37fac21e742b40eb/images/2026/12/eighth-pay-commission-impact-2009.jpg",
    "date": "2026-12-04"
   }
  }
