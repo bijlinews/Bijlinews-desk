@@ -34,7 +34,11 @@
   "goa vs mumbai city": "2026-12-05",
   "karunya lottery result": "2026-12-05",
   "बलूचिस्तान": "2026-12-05",
-  "ibps clerk result 2026 prelims result": "2026-12-05"
+  "ibps clerk result 2026 prelims result": "2026-12-05",
+  "karunya kerala lottery results": "2026-12-05",
+  "chelsea vs liverpool": "2026-12-05",
+  "మంచు విష్ణు": "2026-12-05",
+  "food safety": "2026-12-05"
  },
  "posts": [
   {
@@ -1597,6 +1601,14 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/ibps-clerk-prelims-result-dec2026.html",
    "why": []
+  },
+  {
+   "date": "2026-12-05",
+   "trend": "food safety",
+   "title": "महाराष्ट्र FDA ने करन जोहर की नेउमा और मलाइका अरोड़ा की स्कार्लेट हाउस कैफ़े के लाइसेंस रोक दिए",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/maharashtra-fda-restaurant-licenses.html",
+   "why": []
   }
  ],
  "photos": [
@@ -1744,9 +1756,10 @@
   "Y40F09ajloY",
   "ZoZJLgAIvGc",
   "XqFeVprJ3jQ",
-  "-zRNvl3EUdw"
+  "-zRNvl3EUdw",
+  "y-XZf_TNRms"
  ],
- "groq_turn": 1,
+ "groq_turn": 2,
  "pending": {
   "641795208175815405": {
    "article": {
