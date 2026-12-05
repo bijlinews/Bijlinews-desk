@@ -178,7 +178,8 @@
      "official": false
     }
    ],
-   "emailed": true
+   "emailed": true,
+   "dismissed": true
   }
  },
  "alerts": {},
