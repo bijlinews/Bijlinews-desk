@@ -1,25 +1,5 @@
 {
  "seen": {
-  "new zealand india cricket match": "2026-11-30",
-  "abhishek sharma": "2026-11-30",
-  "itc share price": "2026-11-30",
-  "aries horoscope today": "2026-11-30",
-  "marc márquez": "2026-11-30",
-  "அமைச்சர்": "2026-11-30",
-  "மக்களவை": "2026-11-30",
-  "marco jansen": "2026-11-30",
-  "hang seng index": "2026-11-30",
-  "sbi": "2026-11-30",
-  "ctet city slip 2026": "2026-11-30",
-  "nifty 50": "2026-11-30",
-  "india gdp": "2026-11-30",
-  "delhi cricket team vs baroda cricket team standings": "2026-11-30",
-  "abu dhabi knight riders vs mi emirates match scorecard": "2026-11-30",
-  "sreenidi deccan fc vs gokulam kerala fc standings": "2026-11-30",
-  "northeast united vs punjab": "2026-11-30",
-  "arsenal football": "2026-11-30",
-  "सांसद प्रिया सरोज": "2026-11-30",
-  "common admission test (cat)": "2026-11-30",
   "india gold price drop": "2026-12-01",
   "taiwan index": "2026-12-01",
   "toyota fortuner facelift": "2026-12-01",
@@ -43,7 +23,8 @@
   "दक्षिण आफ्रिका वि बांगलादेश": "2026-12-04",
   "8th pay commission inflation impact": "2026-12-04",
   "kelly piquet max verstappen": "2026-12-04",
-  "panchayat season 5 cast": "2026-12-04"
+  "panchayat season 5 cast": "2026-12-04",
+  "2027 ipl auction players list": "2026-12-05"
  },
  "posts": [
   {
@@ -1590,6 +1571,14 @@
     "कुछ दावे पुष्ट नहीं हुए",
     "कुछ नाम/संक्षिप्त रूप स्रोतों से मेल नहीं खाते"
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "trend": "2027 ipl auction players list",
+   "title": "BCCI ने 282 खिलाड़ियों की IPL 2027 ऑक्शन सूची जारी, 66 टीम स्लॉट",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/ipl-2027-auction-player-list.html",
+   "why": []
   }
  ],
  "photos": [
@@ -1735,9 +1724,10 @@
   "hhjlQb8KGeE",
   "k64ejFiMbJw",
   "Y40F09ajloY",
-  "ZoZJLgAIvGc"
+  "ZoZJLgAIvGc",
+  "XqFeVprJ3jQ"
  ],
- "groq_turn": 3,
+ "groq_turn": 1,
  "pending": {
   "641795208175815405": {
    "article": {
