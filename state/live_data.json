@@ -105,24 +105,24 @@
  },
  "pending": {
   "repo": {
-   "period": "2026-12-07",
+   "period": "2026-12-04",
    "values": {
-    "decision_date": "2026-12-07",
-    "rate": "6",
-    "prev_rate": "5.5"
+    "decision_date": "2026-12-04",
+    "rate": "6.00",
+    "prev_rate": "5.50"
    },
    "quotes": {
     "decision_date": {
-     "quote": "announced its monetary policy decisions on Friday, December 7",
+     "quote": "held between December 2 and December 4",
      "source": 5
     },
     "rate": {
-     "quote": "RBI Governor Sanjay Malhotra announced a 50-basis-point (bps) hike in the benchmark repo rate to 6 per cent from 5.5 per cent",
-     "source": 5
+     "quote": "raise the repo rate by 50 basis points to 6 percent",
+     "source": 4
     },
     "prev_rate": {
-     "quote": "RBI Governor Sanjay Malhotra announced a 50-basis-point (bps) hike in the benchmark repo rate to 6 per cent from 5.5 per cent",
-     "source": 5
+     "quote": "last hiked the repo rate by 25 basis points to 5.50% in October 2026",
+     "source": 4
     }
    },
    "blocks": {},
@@ -131,7 +131,6 @@
     "msf: स्रोतों में नहीं मिला",
     "next_start: स्रोतों में नहीं मिला",
     "next_end: स्रोतों में नहीं मिला",
-    "अवधि 2026-12-07 अभी आई ही नहीं है",
     "नया हिस्सा नहीं बन सका, ज़रूरी आंकड़ा नहीं: 'next_start'",
     "AI फैक्ट-चेक: SKIPPED ()"
    ],
@@ -139,50 +138,55 @@
     "verdict": "SKIPPED",
     "claims": []
    },
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "sources": [
     {
-     "title": "RBI Plans Plastic Notes From FY28, ₹10 And ₹20 Denominations To Be Tested",
-     "url": "https://www.outlookindia.com/national/rbi-polymer-notes-india-plastic-currency-10-20-rupees",
-     "source": "Outlook India",
+     "title": "Five public sector banks hike lending rates following RBI policy move",
+     "url": "https://theshillongtimes.com/2026/12/06/five-public-sector-banks-hike-lending-rates-following-rbi-policy-move/",
+     "source": "The Shillong Times",
      "official": false
     },
     {
-     "title": "RBI’s 50 Bps Rate Hike Triggers Sectoral Divergence; Realty, Auto Slide, Banks Rally",
-     "url": "https://www.businessworld.in/article/rbi-s-50-bps-rate-hike-triggers-sectoral-divergence-realty-auto-slide-banks-rally-636642",
-     "source": "BW Businessworld",
+     "title": "India's rate-setters weigh 50bp hike as inflation breaches ceiling",
+     "url": "https://finance.yahoo.com/economy/policy/articles/indias-rate-setters-weigh-50bp-063623833.html",
+     "source": "IntelliNews · via Yahoo Finance",
      "official": false
     },
     {
-     "title": "Economists’ Lens on MPC",
-     "url": "https://www.fintechbiznews.com/govtregulators/economists-lens-on-mpc",
-     "source": "fintechbiznews",
+     "title": "RBI Monetary Policy Meeting Highlights: Guv Malhotra says 'rate cuts off the table', signals pause or further hike",
+     "url": "https://www.financialexpress.com/policy/economy/rbi-mpc-meeting-december-2026-live-updates-repo-rate-inflation-gdp/4400914/",
+     "source": "The Financial Express",
      "official": false
     },
     {
-     "title": "Home, auto loans set to become costlier as RBI springs 50-bps rate hike surprise",
-     "url": "https://www.greaterkashmir.com/business/home-auto-loans-set-to-become-costlier-as-rbi-springs-50-bps-rate-hike-surprise-12867779",
-     "source": "Greater Kashmir",
+     "title": "RBI Monetary Policy: Repo Rate Hiked By 50 BPS To 6%; Loan EMIs Likely To Rise",
+     "url": "https://www.timesnownews.com/business-economy/economy/rbi-monetary-policy-repo-rate-hiked-by-50-bps-to-6-loan-emis-may-rise-article-156608922",
+     "source": "Times Now",
      "official": false
     },
     {
-     "title": "RBI Policy Meeting 2026: 10 positive signals, 6 risk factors outlined by Governor Sanjay Malhotra",
-     "url": "https://www.zeebiz.com/economy-infra/news-rbi-policy-meeting-2026-10-positive-6-negative-points-from-governor-sanjay-malhotras-speech-406471",
-     "source": "Zee Business",
+     "title": "RBI hikes repo rate by 50 bps to 6%, retains 'calibrated tightening' stance",
+     "url": "https://www.business-standard.com/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-growth-gdp-sanjay-malhotra-126120400168_1.html",
+     "source": "Business Standard",
      "official": false
     },
     {
-     "title": "India may get plastic currency notes from next financial year, says RBI Governor",
-     "url": "https://www.hindustantimes.com/india-news/india-may-get-polymer-plastic-currency-notes-from-next-financial-year-says-rbi-governor-sanjay-malhotra-101796402608103.html",
-     "source": "Hindustan Times",
+     "title": "RBI Monetary Policy December 2026 Meeting: How does repo rate impact gold prices? Experts decode hike decision impact",
+     "url": "https://www.msn.com/en-in/news/other/rbi-monetary-policy-december-2026-meeting-how-does-repo-rate-impact-gold-prices-experts-decode-hike-decision-impact/ar-AA2iLxbH",
+     "source": "Mint",
      "official": false
     }
    ],
-   "emailed": true,
-   "dismissed": true
+   "emailed": true
   }
  },
  "alerts": {},
- "fails": {},
- "groq_turn": 2
+ "fails": {
+  "nifty": {
+   "count": 1,
+   "why": "कोई स्रोत नहीं मिला (साइट ने GitHub को रोका हो सकता है)",
+   "date": "2026-12-06"
+  }
+ },
+ "groq_turn": 3
 }
