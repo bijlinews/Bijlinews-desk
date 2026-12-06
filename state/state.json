@@ -1,11 +1,5 @@
 {
  "seen": {
-  "india gold price drop": "2026-12-01",
-  "taiwan index": "2026-12-01",
-  "toyota fortuner facelift": "2026-12-01",
-  "sensex index": "2026-12-01",
-  "uppsc": "2026-12-01",
-  "michael caine": "2026-12-01",
   "rajya sabha live": "2026-12-02",
   "कोहरा": "2026-12-02",
   "kerala cricket team vs baroda cricket team standings": "2026-12-02",
@@ -40,7 +34,9 @@
   "మంచు విష్ణు": "2026-12-05",
   "food safety": "2026-12-05",
   "punjab state dear 200 monthly lottery": "2026-12-05",
-  "jo bache hain sang samait lo netflix": "2026-12-05"
+  "jo bache hain sang samait lo netflix": "2026-12-05",
+  "தினகரன்": "2026-12-06",
+  "jackpot result": "2026-12-06"
  },
  "posts": [
   {
@@ -1761,7 +1757,7 @@
   "-zRNvl3EUdw",
   "y-XZf_TNRms"
  ],
- "groq_turn": 3,
+ "groq_turn": 1,
  "pending": {
   "641795208175815405": {
    "article": {
