@@ -36,7 +36,10 @@
   "punjab state dear 200 monthly lottery": "2026-12-05",
   "jo bache hain sang samait lo netflix": "2026-12-05",
   "தினகரன்": "2026-12-06",
-  "jackpot result": "2026-12-06"
+  "jackpot result": "2026-12-06",
+  "dhurandhar movie": "2026-12-06",
+  "shaik rasheed": "2026-12-06",
+  "safvan patel": "2026-12-06"
  },
  "posts": [
   {
@@ -1607,6 +1610,17 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/maharashtra-fda-restaurant-licenses.html",
    "why": []
+  },
+  {
+   "date": "2026-12-06",
+   "trend": "shaik rasheed",
+   "title": "शैख रशीद ने अंतिम ओवर की पहली गेंद पर जीत का रन लगाया, आंध्र फाइनल में",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FAIL",
+    "कुछ दावे पुष्ट नहीं हुए"
+   ]
   }
  ],
  "photos": [
@@ -1757,7 +1771,7 @@
   "-zRNvl3EUdw",
   "y-XZf_TNRms"
  ],
- "groq_turn": 1,
+ "groq_turn": 2,
  "pending": {
   "641795208175815405": {
    "article": {
@@ -2860,6 +2874,31 @@
    "section": "बिजनेस",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@05a02eae700ff02b66eaed8b37fac21e742b40eb/images/2026/12/eighth-pay-commission-impact-2009.jpg",
    "date": "2026-12-04"
+  },
+  "7952609086531148928": {
+   "article": {
+    "title_hi": "शैख रशीद ने अंतिम ओवर की पहली गेंद पर जीत का रन लगाया, आंध्र फाइनल में",
+    "slug_en": "shakh-rasheed-final-run",
+    "summary": [
+     "शैख रशीद ने बिना आउट हुए पचास रन बनाए, जिससे आंध्र ने 204 का लक्ष्य हासिल किया।",
+     "उमेश यादव और रामनदीप सिंह से छक्के लगाकर उन्होंने जीत में मदद की।",
+     "फाइनल में शुरुआती आउट हो कर आंध्र को परेशानी हुई।"
+    ],
+    "key_numbers": [
+     {
+      "value": "204",
+      "label": "लक्ष्य"
+     },
+     {
+      "value": "78",
+      "label": "अनबाउंड रन"
+     }
+    ],
+    "_photo": null
+   },
+   "section": "खेल",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@8fd81201f4a1ac291b59552183a121e4dcb14c23/images/2026/12/shakh-rasheed-final-run-1739.jpg",
+   "date": "2026-12-06"
   }
  }
 }
