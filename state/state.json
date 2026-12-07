@@ -37,7 +37,9 @@
   "safvan patel": "2026-12-06",
   "8th pay commission salary": "2026-12-07",
   "బంగారం": "2026-12-07",
-  "hang seng index": "2026-12-07"
+  "hang seng index": "2026-12-07",
+  "bt83": "2026-12-07",
+  "sensex index": "2026-12-07"
  },
  "posts": [
   {
@@ -1627,6 +1629,18 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/eighth-pay-commission-may-2027.html",
    "why": []
+  },
+  {
+   "date": "2026-12-07",
+   "trend": "sensex index",
+   "title": "Sensex ने 681.19 अंक बढ़कर 84,478.13 पर बंद किया",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए",
+    "कुछ संख्याएँ स्रोतों में नहीं मिलीं"
+   ]
   }
  ],
  "photos": [
@@ -1778,7 +1792,7 @@
   "y-XZf_TNRms",
   "0LaBRkmH4fM"
  ],
- "groq_turn": 1,
+ "groq_turn": 2,
  "pending": {
   "641795208175815405": {
    "article": {
@@ -2906,6 +2920,31 @@
    "section": "खेल",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@8fd81201f4a1ac291b59552183a121e4dcb14c23/images/2026/12/shakh-rasheed-final-run-1739.jpg",
    "date": "2026-12-06"
+  },
+  "7104884412511784822": {
+   "article": {
+    "title_hi": "Sensex ने 681.19 अंक बढ़कर 84,478.13 पर बंद किया",
+    "slug_en": "sensex-boost-2026",
+    "summary": [
+     "Sensex ने 681.19 अंक बढ़कर 84,478.13 पर बंद हुआ",
+     "IT शेयरों की तेज़ी से बाजार में उछाल आया",
+     "HCL, Infosys, Tech Mahindra और TCS ने प्रमुख बढ़त दिखाई"
+    ],
+    "key_numbers": [
+     {
+      "value": "84,478.13 अंक",
+      "label": "बंद मूल्य"
+     },
+     {
+      "value": "3.43%",
+      "label": "सबसे अधिक बढ़त प्रतिशत"
+     }
+    ],
+    "_photo": null
+   },
+   "section": "शेयर बाजार",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@a94289861956f2a55bdb2433b7738f366bf204fd/images/2026/12/sensex-boost-2026-1612.jpg",
+   "date": "2026-12-07"
   }
  }
 }
