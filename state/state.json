@@ -35,7 +35,9 @@
   "dhurandhar movie": "2026-12-06",
   "shaik rasheed": "2026-12-06",
   "safvan patel": "2026-12-06",
-  "8th pay commission salary": "2026-12-07"
+  "8th pay commission salary": "2026-12-07",
+  "బంగారం": "2026-12-07",
+  "hang seng index": "2026-12-07"
  },
  "posts": [
   {
@@ -1776,7 +1778,7 @@
   "y-XZf_TNRms",
   "0LaBRkmH4fM"
  ],
- "groq_turn": 3,
+ "groq_turn": 1,
  "pending": {
   "641795208175815405": {
    "article": {
