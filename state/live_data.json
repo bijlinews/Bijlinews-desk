@@ -180,13 +180,11 @@
    "emailed": true
   }
  },
- "alerts": {},
- "fails": {
-  "nifty": {
-   "count": 1,
-   "why": "कोई स्रोत नहीं मिला (साइट ने GitHub को रोका हो सकता है)",
-   "date": "2026-12-06"
-  }
+ "alerts": {
+  "gst-rules": [
+   "f4a70f3e2a4f"
+  ]
  },
- "groq_turn": 3
+ "fails": {},
+ "groq_turn": 1
 }
