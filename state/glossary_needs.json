@@ -19,10 +19,10 @@
    "rejected_by_ai": false
   },
   "ounce": {
-   "date": "2026-12-01",
+   "date": "2026-12-07",
    "articles": 8,
-   "page": false,
-   "rejected_by_ai": true
+   "page": true,
+   "rejected_by_ai": false
   },
   "spot price": {
    "date": "2026-12-01",
@@ -43,10 +43,10 @@
    "rejected_by_ai": false
   },
   "multi commodity exchange": {
-   "date": "2026-12-01",
-   "articles": 6,
-   "page": false,
-   "rejected_by_ai": true
+   "date": "2026-12-07",
+   "articles": 8,
+   "page": true,
+   "rejected_by_ai": false
   },
   "24‑carat gold": {
    "date": "2026-12-01",
@@ -55,7 +55,7 @@
    "rejected_by_ai": true
   },
   "supreme court": {
-   "date": "2026-12-01",
+   "date": "2026-12-07",
    "articles": 5,
    "page": false,
    "rejected_by_ai": true
@@ -79,13 +79,13 @@
    "rejected_by_ai": true
   },
   "gold futures": {
-   "date": "2026-12-01",
+   "date": "2026-12-07",
    "articles": 4,
    "page": false,
    "rejected_by_ai": true
   },
   "spot gold": {
-   "date": "2026-12-01",
+   "date": "2026-12-07",
    "articles": 4,
    "page": false,
    "rejected_by_ai": true
@@ -103,8 +103,8 @@
    "rejected_by_ai": false
   },
   "admit card": {
-   "date": "2026-12-01",
-   "articles": 4,
+   "date": "2026-12-07",
+   "articles": 3,
    "page": false,
    "rejected_by_ai": true
   },
@@ -127,8 +127,8 @@
    "rejected_by_ai": true
   },
   "24-carat gold": {
-   "date": "2026-12-01",
-   "articles": 3,
+   "date": "2026-12-07",
+   "articles": 5,
    "page": false,
    "rejected_by_ai": true
   },
@@ -139,7 +139,7 @@
    "rejected_by_ai": true
   },
   "indian football league": {
-   "date": "2026-12-01",
+   "date": "2026-12-07",
    "articles": 3,
    "page": false,
    "rejected_by_ai": true
@@ -149,21 +149,110 @@
    "articles": 3,
    "page": false,
    "rejected_by_ai": true
+  },
+  "karat": {
+   "date": "2026-12-07",
+   "articles": 8,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "commodity exchange india": {
+   "date": "2026-12-07",
+   "articles": 7,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "partnership": {
+   "date": "2026-12-07",
+   "articles": 7,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "federal reserve": {
+   "date": "2026-12-07",
+   "articles": 6,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "24-carat pure gold": {
+   "date": "2026-12-07",
+   "articles": 5,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "futures": {
+   "date": "2026-12-07",
+   "articles": 5,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "us dollar": {
+   "date": "2026-12-07",
+   "articles": 5,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "futures contracts": {
+   "date": "2026-12-07",
+   "articles": 5,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "over-the-top streaming": {
+   "date": "2026-12-07",
+   "articles": 4,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "24 karat": {
+   "date": "2026-12-07",
+   "articles": 4,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "over-the-top": {
+   "date": "2026-12-07",
+   "articles": 4,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "common admission test": {
+   "date": "2026-12-07",
+   "articles": 3,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "state bank of india": {
+   "date": "2026-12-07",
+   "articles": 3,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "legislator": {
+   "date": "2026-12-07",
+   "articles": 3,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "army": {
+   "date": "2026-12-07",
+   "articles": 3,
+   "page": false,
+   "rejected_by_ai": true
   }
  },
- "groq_turn": 1,
+ "groq_turn": 2,
  "last_run": {
-  "date": "2026-12-01",
+  "date": "2026-12-07",
   "posts": 150,
-  "concepts": 213,
-  "frequent": 26,
+  "concepts": 215,
+  "frequent": 24,
   "suggest": [
-   "कैरेट",
    "एमसीएक्स",
+   "फ्यूचर्स",
+   "कैरेट",
    "औंस",
-   "स्पॉट",
-   "फेड",
-   "OTT"
+   "फेडरल रिजर्व"
   ]
  }
 }
