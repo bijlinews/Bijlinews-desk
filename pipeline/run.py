@@ -32,6 +32,30 @@ def load_state():
     return st
 
 
+TOPIC_BAD = {"खबर", "समाचार", "न्यूज़", "ताज़ा", "क्रिकेट", "बाजार", "बाज़ार", "मौसम", "राजनीति", "सरकार", "भारत",
+             "featured", "publish", "पब्लिश"}
+
+
+TOPIC_STOP = {"और", "बनाम", "में", "की", "के", "का", "से", "पर", "लिए", "the", "and", "vs"}
+
+
+def topic_label(topic, title_hi, trend):
+    """The triage AI's topic tag, kept only if it is short, specific and clearly about this story."""
+    t = re.sub(r"\s+", " ", str(topic or "")).strip(" .,:;'\"|-")
+    if not t or len(t) > 28 or len(t.split()) > 4 or len(t) < 3:
+        return None
+    if t in TOPIC_BAD or t in config.SECTIONS or t == config.TREND_LABEL or re.fullmatch(r"[\d\s.,/-]+", t):
+        return None
+    if re.search(r"[<>&#\[\]{}]", t):
+        return None
+    # must share a real word with the headline or the trend (stops invented or unrelated tags)
+    words = [w.lower() for w in re.split(r"[\s,:;'\"()‘’“”/|-]+", t) if len(w) >= 3 and w not in TOPIC_STOP and not w.isdigit()]
+    hay = (title_hi + " " + trend).lower()
+    if not any(w in hay for w in words):
+        return None
+    return t
+
+
 def save_state(st):
     os.makedirs(os.path.dirname(config.STATE_FILE), exist_ok=True)
     with open(config.STATE_FILE, "w", encoding="utf-8") as f:
@@ -230,7 +254,7 @@ def main():
     trends = sorted(trends, key=lambda t: -t["traffic"])[:15]
 
     try:
-        picks = editorial.triage(trends)
+        picks = editorial.triage(trends, st.get("topics", [])[-60:])
     except llm.AIUnavailable as e:
         print(f"AI services unavailable right now, trying again next hour: {e}")
         save_state(st)
@@ -316,6 +340,12 @@ def main():
 
             html = compose.build_post(article, card_url, srcs, p["section"])
             labels = [p["section"], config.TREND_LABEL]
+            topic = topic_label(p.get("topic"), article["title_hi"], trend["title"])
+            if topic and not sensitive:      # no topic hub for crime/death/health-allegation stories
+                labels.append(topic)
+                print(f"  topic label: {topic}")
+                tl = [x for x in st.setdefault("topics", []) if x != topic]
+                st["topics"] = (tl + [topic])[-200:]
             story_data = {"article": {k: article.get(k) for k in ("title_hi", "slug_en", "summary", "key_numbers", "_photo")},
                           "section": p["section"], "card_url": card_url, "date": TODAY}
             if config.DRY_RUN:

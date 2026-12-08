@@ -42,8 +42,9 @@ def _backup(p):
 
 
 # ---------------------------------------------------------------- 1. triage
-def triage(trends):
+def triage(trends, known_topics=None):
     """Decide which trends are worth an article for Hindi-speaking Indian readers."""
+    known = ", ".join(known_topics or []) or "(none yet)"
     lines = []
     for i, t in enumerate(trends):
         heads = " | ".join(f"{n['title']} ({n['source']})" for n in t["news"][:3])
@@ -72,9 +73,15 @@ For EACH topic decide:
   cricket result). Lower it for stories every big site has already covered in the same way.
 - "query": a short English news-search query that finds THIS specific event (include the full name of the
   person/team/company and the event, e.g. "Sunny Deol Suryaa release postponed"), not just the trend word.
+- "topic": a short HINDI topic tag (1-4 words) naming the ongoing SUBJECT readers would follow, so that
+  several stories can share it — not this story's headline. Good: "8वां वेतन आयोग", "CAT 2026",
+  "भारत बनाम श्रीलंका", "IBPS क्लर्क भर्ती", "सोने का भाव", "चक्रवात अकवान", "IPL 2027 ऑक्शन", "RBI मौद्रिक नीति".
+  Bad: a full sentence, a date, a section name ({SECTIONS}), a vague word ("खबर", "क्रिकेट", "बाजार"),
+  or the name of a private person. If one of these existing tags fits, reuse it EXACTLY: {known}.
+  Use null when there is no clear subject.
 
 Return JSON: {{"topics": [{{"index": 0, "relevant": true, "section": "...", "sensitive": false, "blocked": false,
-"reason": "one line", "priority": 7, "query": "..."}}]}}"""
+"reason": "one line", "priority": 7, "query": "...", "topic": "..."}}]}}"""
     data, _ = llm.ask(prompt, providers=(config.TRIAGE, _backup(config.TRIAGE)), temperature=0.2, max_tokens=3000)
     return data.get("topics", [])
 
