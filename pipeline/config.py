@@ -54,6 +54,7 @@ MIN_TRAFFIC = int(env("MIN_TRAFFIC", "500"))   # Google Trends "approx traffic" 
 TOP_STORIES = env("TOP_STORIES", "1") == "1"   # also use Google News top stories as topics
 MIN_OUTLETS = int(env("MIN_OUTLETS", "3"))    # independent news outlets needed before writing
 MIN_FULLTEXT = int(env("MIN_FULLTEXT", "2"))  # articles we could actually read in full
+FIX_ROUNDS = int(env("FIX_ROUNDS", "2"))   # fact-check -> fix -> re-check rounds before holding as draft
 MIN_FACTS = int(env("MIN_FACTS", "6"))        # verified facts needed before writing
 REPO = env("GITHUB_REPOSITORY", "")           # owner/repo, set automatically by GitHub Actions
 STORIES_URL = env("STORIES_URL", "https://stories.bijlinews.com")  # Web Stories address (GitHub Pages custom domain)

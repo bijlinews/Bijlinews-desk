@@ -313,9 +313,12 @@ def main():
                 continue
 
             check = editorial.fact_check(article, facts, srcs)
-            if check.get("verdict") == "FIX":
+            for rnd in range(config.FIX_ROUNDS):     # fix and re-check (up to FIX_ROUNDS times)
+                if check.get("verdict") != "FIX":
+                    break
                 article = glossary.apply(editorial.revise(article, check, facts))
                 check = editorial.fact_check(article, facts, srcs)
+                print(f"  fix round {rnd + 1}: {check.get('verdict')}")
             print(f"  fact-check: {check.get('verdict')} | {check.get('notes','')[:160]}")
             check["facts_rejected"] = len(rejected)
 
