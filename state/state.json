@@ -1,7 +1,5 @@
 {
  "seen": {
-  "श्रीलंका क्रिकेट टीम": "2026-12-03",
-  "box office collection ramayana movie": "2026-12-03",
   "चांदी": "2026-12-04",
   "दैनिक राशिफल": "2026-12-04",
   "ధర": "2026-12-04",
@@ -44,7 +42,9 @@
   "spain u-17 vs argentina u-17": "2026-12-07",
   "khaled ahmed": "2026-12-07",
   "who won ticket to finale in bigg boss 20": "2026-12-07",
-  "ripon mondol": "2026-12-07"
+  "ripon mondol": "2026-12-07",
+  "nifty": "2026-12-08",
+  "cupid share": "2026-12-08"
  },
  "posts": [
   {
@@ -1646,6 +1646,14 @@
     "कुछ दावे पुष्ट नहीं हुए",
     "कुछ संख्याएँ स्रोतों में नहीं मिलीं"
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "trend": "cupid share",
+   "title": "Cupid Ltd के शेयर 7 दिसंबर को 3% बढ़कर 52‑सप्ताह हाई पर, Halwasiya के 20,500 करोड़ रुपये के स्टेक से",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/cupid-share-surge-2026.html",
+   "why": []
   }
  ],
  "photos": [
@@ -1797,7 +1805,7 @@
   "y-XZf_TNRms",
   "0LaBRkmH4fM"
  ],
- "groq_turn": 1,
+ "groq_turn": 2,
  "pending": {
   "641795208175815405": {
    "article": {
