@@ -77,7 +77,22 @@
   "अरबपति बिजनेसमैन के बेटे के रिसेप्शन में सितारों का जमावड़ा, धोनी-अंबानी से लेकर सोनम-रवीना तक पहुंचे, देसी लुक छाया": "2026-12-08",
   "अमित शाह से मिले वैभव सूर्यवंशी, गृह मंत्री ने दिया सफलता का खास मंत्र; साझा की मुलाकात की तस्वीरें": "2026-12-08",
   "17 साल की उम्र, 44 गेंदों में शतक... ipl ऑक्शन में सबसे युवा खिलाड़ी विकल्प तिवारी पर रहेंगी नजरें": "2026-12-08",
-  "तिलक वर्मा का पाकिस्तान टीम पर तीखा वार, एशिया कप फाइनल की जीत को किया याद": "2026-12-08"
+  "तिलक वर्मा का पाकिस्तान टीम पर तीखा वार, एशिया कप फाइनल की जीत को किया याद": "2026-12-08",
+  "'पिता को किडनी देने वाली बेटी को बाहर होना पड़ा', लालू पर बरसे शिवानंद तिवारी": "2026-12-08",
+  "पिता सहवाग की तरह बेटे ने भी बिखेरा जलवा! आर्यवीर बने दिल्ली के कप्तान, छोटे भाई वेदांत ने भी मारी टीम में एंट्री": "2026-12-08",
+  "सैयद मुश्ताक अली ट्रॉफी में चमके ये 5 युवा खिलाड़ी, आईपीएल 2027 ऑक्शन में लग सकती": "2026-12-08",
+  "'हमने उन्हें वैसा जवाब दिया, जिसके वो हकदार थे...', भारत-पाकिस्तान फाइनल पर तिलक वर्मा का बड़ा खुलासा": "2026-12-08",
+  "india-canada trade deal uncertain days ahead of modi visit, but signing ‘99%’ likely": "2026-12-08",
+  "akhilesh yadav heads to ram temple, 1990 ayodhya firing shadow follows him": "2026-12-08",
+  "after deepam row, thiruparankundram faces fresh dargah flag flashpoint as peace talks fail": "2026-12-08",
+  "nipah virus alert issued in southern india amid new infections": "2026-12-08",
+  "lalu, rabri reject z+ security upgrade; congress says soon rjd will get relief from court cases": "2026-12-08",
+  "invest telangana global summit in hyderabad: investment proposals worth ₹1.35 lakh crore mark opening session": "2026-12-08",
+  "tiger that escaped chennai zoo spotted on road; schools shut, traffic suspended in parts of city | india news": "2026-12-08",
+  "don’t let humans become robots in tech-driven world, pm modi urges artists": "2026-12-08",
+  "stray dog attacks : supreme court notes ex-hc judge paralysed after dogs' bite; issues show-cause notices ...": "2026-12-08",
+  "khamenei’s fatwa no longer exists, but nuclear deal still possible: iran’s abbas araghchi": "2026-12-08",
+  "us pentagon prepares to halt ukraine support, withdraw troops from europe if congress fails to pass budge": "2026-12-08"
  },
  "posts": [
   {
@@ -1742,6 +1757,24 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/bharat-forge-amca-project.html",
    "why": []
+  },
+  {
+   "date": "2026-12-08",
+   "trend": "पिता सहवाग की तरह बेटे ने भी बिखेरा जलवा! आर्यवीर बने दिल्ली के कप्तान, छोटे भाई वेदांत ने भी मारी टीम में एंट्री",
+   "title": "आर्यवीर सहवाग को दिल्ली जूनियर टीम का कप्तान नियुक्त, भाई वेदांत भी स्क्वाड में",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "कुछ दावे पुष्ट नहीं हुए"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "trend": "'पिता को किडनी देने वाली बेटी को बाहर होना पड़ा', लालू पर बरसे शिवानंद तिवारी",
+   "title": "बिहार सरकार ने Lalu Prasad Yadav और Rabri Devi को Z+ सुरक्षा फिर से दी",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/bihar-z-plus-security-restored.html",
+   "why": []
   }
  ],
  "photos": [
@@ -1895,9 +1928,10 @@
   "G_gK4GxIn_A",
   "faEfWCdOKIg",
   "R1R4VS9UpxE",
-  "Tquhp9Kqkzk"
+  "Tquhp9Kqkzk",
+  "YjtSQB9JY14"
  ],
- "groq_turn": 2,
+ "groq_turn": 3,
  "pending": {
   "641795208175815405": {
    "article": {
@@ -3082,10 +3116,40 @@
    "section": "हेल्थ",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@0fe696cb1dc8c5e151bb13c7e645f6b61fc1a518/images/2026/12/jagtial-nipah-virus-deaths-1434.jpg",
    "date": "2026-12-08"
+  },
+  "8489395837905667800": {
+   "article": {
+    "title_hi": "आर्यवीर सहवाग को दिल्ली जूनियर टीम का कप्तान नियुक्त, भाई वेदांत भी स्क्वाड में",
+    "slug_en": "aaryavir-sehwag-captain-delhi-junior",
+    "summary": [
+     "आर्यवीर सहवाग को दिल्ली की जूनियर टीम का कप्तान बनाया गया और भाई वेदांत को 16‑सदस्यीय स्क्वाड में शामिल किया गया।",
+     "चयन समिति ने 8 दिसंबर को 16‑सदस्यीय स्क्वाड घोषित किया, जिसमें दोनों भाई शामिल हैं।",
+     "टीम राजस्थान के खिलाफ कूच बिहार ट्रॉफी एलीट मैच में खेलेगी।"
+    ],
+    "key_numbers": [
+     {
+      "value": "16",
+      "label": "स्क्वाड में कुल खिलाड़ी"
+     },
+     {
+      "value": "7",
+      "label": "वेदांत के विकेट"
+     },
+     {
+      "value": "88",
+      "label": "वेदांत के रन"
+     }
+    ],
+    "_photo": null
+   },
+   "section": "खेल",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@8230a0b3bf59b71f20d311614788d393128e240a/images/2026/12/aaryavir-sehwag-captain-delhi-junior-1507.jpg",
+   "date": "2026-12-08"
   }
  },
  "topics": [
   "मोदी विदेश यात्रा",
-  "AMCA प्रोजेक्ट"
+  "AMCA प्रोजेक्ट",
+  "दिल्ली क्रिकेट"
  ]
 }
