@@ -23,9 +23,30 @@ def _caption(photo):
     if not photo:
         return ""
     e = html.escape
+    if photo.get("kind") == "ai":
+        return ('<p class="bn-caption" style="font-size:13px;color:#888;text-align:center;margin-top:6px">'
+                'AI से बनी प्रतीकात्मक तस्वीर · बिजली न्यूज़</p>')
     return ('<p class="bn-caption" style="font-size:13px;color:#888;text-align:center;margin-top:6px">'
             f'प्रतीकात्मक चित्र · फोटो: <a href="{e(photo["credit_url"])}" rel="nofollow noopener" target="_blank">{e(photo["credit_name"])}</a>'
             f' / <a href="{e(photo["unsplash_url"])}" rel="nofollow noopener" target="_blank">Unsplash</a></p>')
+
+
+def _image_ld(url, photo):
+    """Image credit for Google (shown in Google Images as Credits). Updated with the URL when the image moves."""
+    from . import config
+    if photo and photo.get("kind") != "ai" and photo.get("credit_name"):
+        ld = {"@context": "https://schema.org", "@type": "ImageObject", "contentUrl": url,
+              "creditText": f"Photo: {photo['credit_name']} / Unsplash · Bijli News",
+              "creator": {"@type": "Person", "name": photo["credit_name"]},
+              "copyrightNotice": f"Photo: {photo['credit_name']} (Unsplash License)"}
+    else:
+        ld = {"@context": "https://schema.org", "@type": "ImageObject", "contentUrl": url,
+              "creditText": "Bijli News (bijlinews.com)",
+              "creator": {"@type": "Organization", "name": "Bijli News", "url": config.SITE_URL},
+              "copyrightNotice": "© Bijli News"}
+        if photo and photo.get("kind") == "ai":
+            ld["description"] = "AI से बनी प्रतीकात्मक तस्वीर (AI-generated symbolic image)"
+    return '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=True).replace("</", "<\\/") + "</script>"
 
 
 def _numbers(article):
@@ -109,6 +130,7 @@ def build_post(article, card_url, sources, section=""):
 {share}<div class="bn-summary"><b class="t">⚡ 30 सेकंड में समझें</b><ul>{bullets}</ul></div>
 <!--more-->
 {figure}
+{_image_ld(article.get("_branded_url") or card_url, photo)}
 {_numbers(article)}
 {explainers.link_terms(clean_html(article['body_html']))}
 {_why(article)}

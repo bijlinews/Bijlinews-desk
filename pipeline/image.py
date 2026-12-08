@@ -46,6 +46,46 @@ def unsplash_photo(query, used=()):
         return None
 
 
+def unsplash_candidates(query, used=(), n=5):
+    """Up to n Unsplash photos for a search, without using them yet (see unsplash_ping)."""
+    if not (query and config.UNSPLASH_ACCESS_KEY):
+        return []
+    h = {"Authorization": f"Client-ID {config.UNSPLASH_ACCESS_KEY}", "Accept-Version": "v1"}
+    try:
+        r = requests.get("https://api.unsplash.com/search/photos", headers=h, timeout=20,
+                         params={"query": query, "orientation": "landscape", "per_page": 10, "content_filter": "high"})
+        if r.status_code >= 400:
+            print(f"  ! Unsplash search failed: HTTP {r.status_code} {r.text[:120]}")
+            return []
+        out = []
+        for p in r.json().get("results", []):
+            if p.get("id") in used:
+                continue
+            out.append({"id": p["id"],
+                        "url": p["urls"]["raw"] + "&w=1200&h=675&fit=crop&crop=entropy&q=80&fm=jpg",
+                        "raw": p["urls"]["raw"],
+                        "download_location": p["links"]["download_location"],
+                        "alt_en": (p.get("alt_description") or p.get("description") or "").strip()[:200],
+                        "credit_name": p["user"]["name"],
+                        "credit_url": f"{p['user']['links']['html']}?{UTM}",
+                        "unsplash_url": f"https://unsplash.com/?{UTM}"})
+        return out[:n]
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! Unsplash failed: {e}")
+        return []
+
+
+def unsplash_ping(p):
+    """Unsplash requires this 'download' ping whenever a photo is used."""
+    if not config.UNSPLASH_ACCESS_KEY or not p.get("download_location"):
+        return
+    try:
+        requests.get(p["download_location"], timeout=20,
+                     headers={"Authorization": f"Client-ID {config.UNSPLASH_ACCESS_KEY}", "Accept-Version": "v1"})
+    except Exception:  # noqa: BLE001
+        pass
+
+
 def _cover(img):
     """Scale and centre-crop to exactly 1200x675."""
     scale = max(W / img.width, H / img.height)

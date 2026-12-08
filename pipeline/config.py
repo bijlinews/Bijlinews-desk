@@ -36,6 +36,14 @@ TRIAGE = env("TRIAGE", "groq")            # who picks topics every hour (Groq ha
 # --- Cover photos (Unsplash, free) ---
 UNSPLASH_ACCESS_KEY = env("UNSPLASH_ACCESS_KEY")
 
+# --- AI cover images (Cloudflare Workers AI, free daily allowance) — tried before Unsplash ---
+CF_ACCOUNT_ID = env("CF_ACCOUNT_ID")
+CF_API_TOKEN = env("CF_API_TOKEN")
+AI_IMAGES = env("AI_IMAGES", "1") == "1"
+CF_IMAGE_MODEL = env("CF_IMAGE_MODEL", "@cf/black-forest-labs/flux-2-klein-4b")
+CF_CHECK_MODEL = env("CF_CHECK_MODEL", "@cf/meta/llama-4-scout-17b-16e-instruct")   # the AI photo editor
+MIN_IMAGE_SCORE = int(env("MIN_IMAGE_SCORE", "6"))   # 0-10: how well the image must fit the story
+
 # --- Email (Gmail SMTP with an App Password) ---
 SMTP_HOST = env("SMTP_HOST", "smtp.gmail.com")
 SMTP_PORT = int(env("SMTP_PORT", "465"))

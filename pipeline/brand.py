@@ -17,6 +17,51 @@ ACCENT = {
     "भारत": (225, 0, 26), "दुनिया": (21, 101, 192), "बिजनेस": (0, 121, 107), "शेयर बाजार": (46, 125, 50),
     "टेक्नोलॉजी": (94, 53, 177), "खेल": (230, 81, 0), "मनोरंजन": (194, 24, 91), "हेल्थ": (0, 131, 143),
 }
+XMP_AI = "http://cv.iptc.org/newscodes/digitalsourcetype/compositeWithTrainedAlgorithmicMedia"
+
+
+def _x(s):
+    return str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
+
+
+def add_credit(path, credit):
+    """Write credit data into the JPEG (XMP / IPTC Photo Metadata), which Google Images shows as "Credits".
+    credit: {"ai": True} for our AI images; {"ai": False, "creator": name} for a photographer's photo;
+    {"ai": False} for our own text cards. Never breaks the image: on any problem the file stays as it is."""
+    try:
+        year = dt.datetime.now().year
+        creator = credit.get("creator") or "Bijli News"
+        if credit.get("creator"):          # someone else's photo: credit them, we only made the branded copy
+            line = f"Photo: {creator} / Unsplash · Bijli News (bijlinews.com)"
+            rights = f"Photo: {creator} (Unsplash License)"
+        else:
+            line = "Bijli News (bijlinews.com)"
+            rights = f"© {year} Bijli News (bijlinews.com)"
+        src = (f"<Iptc4xmpExt:DigitalSourceType>{XMP_AI}</Iptc4xmpExt:DigitalSourceType>" if credit.get("ai") else "")
+        desc = ("<dc:description><rdf:Alt><rdf:li xml:lang=\"x-default\">AI-generated symbolic image (AI se bani "
+                "pratikatmak tasveer)</rdf:li></rdf:Alt></dc:description>" if credit.get("ai") else "")
+        xmp = ('<?xpacket begin="\ufeff" id="W5M0MpCehiHzreSzNTczkc9d"?>'
+               '<x:xmpmeta xmlns:x="adobe:ns:meta/"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">'
+               '<rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/" '
+               'xmlns:photoshop="http://ns.adobe.com/photoshop/1.0/" xmlns:xmpRights="http://ns.adobe.com/xap/1.0/rights/" '
+               'xmlns:Iptc4xmpExt="http://iptc.org/std/Iptc4xmpExt/2008-02-29/">'
+               f"<dc:creator><rdf:Seq><rdf:li>{_x(creator)}</rdf:li></rdf:Seq></dc:creator>"
+               f'<dc:rights><rdf:Alt><rdf:li xml:lang="x-default">{_x(rights)}</rdf:li></rdf:Alt></dc:rights>'
+               f"{desc}<photoshop:Credit>{_x(line)}</photoshop:Credit>"
+               f"<xmpRights:WebStatement>{_x(config.SITE_URL)}</xmpRights:WebStatement>{src}"
+               '</rdf:Description></rdf:RDF></x:xmpmeta><?xpacket end="w"?>').encode("utf-8")
+        payload = b"http://ns.adobe.com/xap/1.0/\x00" + xmp
+        with open(path, "rb") as f:
+            data = f.read()
+        if data[:2] != b"\xff\xd8" or len(payload) > 65000:
+            return
+        seg = b"\xff\xe1" + (len(payload) + 2).to_bytes(2, "big") + payload
+        with open(path, "wb") as f:
+            f.write(data[:2] + seg + data[2:])
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! credit data not written: {e}")
+
+
 MONTHS = ["जनवरी", "फ़रवरी", "मार्च", "अप्रैल", "मई", "जून", "जुलाई", "अगस्त", "सितंबर", "अक्टूबर", "नवंबर", "दिसंबर"]
 
 
@@ -143,6 +188,7 @@ def share_card(title, section, out_path, key_number=None, when=None):
 
     os.makedirs(os.path.dirname(out_path) or ".", exist_ok=True)
     img.save(out_path, "JPEG", quality=88, optimize=True, progressive=True)
+    add_credit(out_path, {"ai": False})
     return out_path
 
 
@@ -155,7 +201,7 @@ def logo(out_path, size=512):
     return out_path
 
 
-def branded_photo(src, section, out_path):
+def branded_photo(src, section, out_path, credit=None):
     """Our version of an Unsplash photo: 1200x675, bijlinews logo bottom-left, section chip, red line.
     src: an image URL (downloaded) or a local file path. Returns out_path, or None if it can't be made."""
     import io
@@ -206,4 +252,5 @@ def branded_photo(src, section, out_path):
 
     os.makedirs(os.path.dirname(out_path) or ".", exist_ok=True)
     img.save(out_path, "JPEG", quality=86, optimize=True, progressive=True)
+    add_credit(out_path, credit or {"ai": False, "creator": "Unsplash"})
     return out_path

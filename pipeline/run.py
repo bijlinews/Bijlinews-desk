@@ -7,7 +7,7 @@ import subprocess
 import time
 import traceback
 
-from . import blogger, brand, compose, config, descriptions, editorial, glossary, image, llm, notify, search, sources, stories, topics
+from . import blogger, brand, compose, cover, imagestore, config, descriptions, editorial, glossary, image, llm, notify, search, sources, stories, topics
 
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 NOW = dt.datetime.now(IST)
@@ -232,6 +232,8 @@ def main():
     cutoff = (NOW - dt.timedelta(days=21)).strftime("%Y-%m-%d")
     st["pending"] = {k: v for k, v in st.get("pending", {}).items() if v.get("date", "") >= cutoff}
     publish_approved(st)
+    if not config.DRY_RUN:
+        imagestore.swap(st, save=lambda: (save_state(st), git_push([config.STATE_FILE], "state: images moved to Blogger")))
     made_today = sum(1 for p in st["posts"] if p["date"] == TODAY and p.get("status") != "approved")
     if made_today >= config.MAX_PER_DAY:
         print("Daily limit reached; no new articles today.")
@@ -358,17 +360,22 @@ def main():
             #      + an Unsplash photo inside the article (shown from Unsplash's own URL)
             slug = compose.slug(article.get("slug_en") or trend["title"])
             article["slug_en"] = slug
-            photo = image.unsplash_photo(article.get("image_query_en"), used=st.setdefault("photos", [])[-200:])
-            if photo:
-                article["_photo"] = photo
-                st["photos"].append(photo["id"])
-                alt = editorial.photo_alt(photo.get("alt_en"), article["title_hi"])
-                if alt:                      # alt text that matches the real photo (image search + screen readers)
-                    article["image_alt"] = glossary.apply({"image_alt": alt})["image_alt"]
-                    print(f"  alt text: {article['image_alt']}")
             nums = [n for n in (article.get("key_numbers") or []) if isinstance(n, dict) and n.get("value")]
             card_rel = f"{config.IMAGE_DIR}/{NOW:%Y/%m}/{slug}-{NOW:%H%M}.jpg"
-            branded = bool(photo and brand.branded_photo(photo["url"], p["section"], card_rel))
+            # cover: AI image made for the story -> checked Unsplash photo -> our text card
+            photo = cover.pick(article, p["section"], card_rel, used=st.setdefault("photos", [])[-200:])
+            if photo:
+                article["_photo"] = photo
+                if photo.get("id"):
+                    st["photos"].append(photo["id"])
+                alt = editorial.photo_alt(photo.get("alt_en"), article["title_hi"])
+                if alt:                      # alt text that matches the real image (image search + screen readers)
+                    if photo["kind"] == "ai" and "AI" not in alt:
+                        alt = (alt + " (AI से बनी तस्वीर)")[:140]
+                    article["image_alt"] = glossary.apply({"image_alt": alt})["image_alt"]
+                    print(f"  alt text: {article['image_alt']}")
+                print(f"  cover: {photo['kind']}")
+            branded = bool(photo)
             if not branded:   # no photo, or download failed: our text card instead
                 brand.share_card(article["title_hi"], p["section"], card_rel, nums[0] if nums else None)
             sha = git_push([card_rel], f"image: {slug}") or "main"
@@ -403,6 +410,7 @@ def main():
                 post = {"url": "", "edit_url": f"out/{slug}.html"}
             else:
                 post = bl.create(slug.replace("-", " "), article["title_hi"], html, labels, publish)
+                imagestore.queue(st, card_rel, card_url, post.get("id", ""), article["title_hi"])
                 recent.append((article["title_hi"], NOW.isoformat(), labels))   # later picks in this run see it
                 descs = descriptions.add(descriptions.load(), post.get("id"), article["title_hi"],
                                          post.get("url", ""), post.get("edit_url", ""), article.get("search_description"))
