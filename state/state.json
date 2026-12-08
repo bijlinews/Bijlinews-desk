@@ -45,7 +45,24 @@
   "ripon mondol": "2026-12-07",
   "nifty": "2026-12-08",
   "cupid share": "2026-12-08",
-  "taiwan index": "2026-12-08"
+  "taiwan index": "2026-12-08",
+  "ಬಿಗ್ ಬಾಸ್ ಕನ್ನಡ": "2026-12-08",
+  "నిపా వైరస్": "2026-12-08",
+  "लॉरेंस बिश्नोई": "2026-12-08",
+  "बिहार: उर्दू स्कूलों में शुक्रवार नहीं बल्कि अब इस दिन होगी छुट्टी": "2026-12-08",
+  "मणिपुर में अब पड़ोसियों ने एकदूसरे पर हथियार ताने: सबकी अपनी फौज, हाथ में खुखरी; एस्कॉर्ट के बिना एंट्री नहीं": "2026-12-08",
+  "रिहैब सेंटर से भागा टाइगर 24 घंटे बाद ही दिखा, लेकिन अब तक नहीं पकड़ा गया, जानिए वजह": "2026-12-08",
+  "76 साल का सबसे ताकतवर अल नीनो, गर्मी जल्दी आएगी: अगला मानसून कमजोर रहेगा; पिछले 16 अल नीनो में 7 बार भारत म...": "2026-12-08",
+  "बिहार में पूर्व cm लालू यादव और राबड़ी देवी की बढ़ी सुरक्षा, कैटेगरी हुई z+": "2026-12-08",
+  "पीएम मोदी गुरुवार से चार देशों के दौरे पर, भारत-ईयू मेगा ट्रेड डील पर लगेगी मुहर?": "2026-12-08",
+  "पंजाब में चुनावी शंखनाद, 6 साल बाद एक मंच पर दिखेंगे pm मोदी और सुखबीर बादल; रैली में जुटेंगे 2 लाख लोग": "2026-12-08",
+  "nipah virus : इंसानों में कैसे फैलता है निपाह वायरस, क्यों मरीज की जान बचना मुश्किल, डॉक्टर ने बताया": "2026-12-08",
+  "पहले दीपक पर विवाद, अब मंदिर के पवित्र पेड़ पर चांद वाला झंडा! तमिलनाडु की तिरुपरनकुंड्रम पहाड़ी पर फिर बवा": "2026-12-08",
+  "हिमाचल-उत्तराखंड में भारी बर्फबारी, कश्मीर के सोनमर्ग में पारा -10.6°c: राजस्थान में पारा 6.2°c; मध्य प्रदे...": "2026-12-08",
+  "ईरान बोला- अमेरिका 7 शर्तें माने तो होर्मुज खोल देंगे: 2 दिन का वक्त दिया, कहा- अब गेंद अमेरिका के पाले में": "2026-12-08",
+  "युद्ध और अमेरिकी प्रतिबंधों से चरमराई ईरान की अर्थव्यवस्था, शीर्ष सुरक्षा अधिकारी बोले- इतिहास के सबसे कठिन दौर में देश": "2026-12-08",
+  "ब्राजील के समुद्र में मिला दुनिया का सबसे बड़ा समुद्री जंगल, 14500 वर्ग किमी में फैला है अनोखा ईकोसिस्टम": "2026-12-08",
+  "ईरान में महिलाओं को मिली बाइक चलाने की इजाज़त, लेकिन पहनना होगा हिजाब": "2026-12-08"
  },
  "posts": [
   {
@@ -1663,6 +1680,29 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/taiwan-taiex-drop-nvidia-shipments.html",
    "why": []
+  },
+  {
+   "date": "2026-12-08",
+   "trend": "Nipah Virus : इंसानों में कैसे फैलता है निपाह वायरस, क्यों मरीज की जान बचना मुश्किल, डॉक्टर ने बताया",
+   "title": "जगतियाल में 4 मौतें, 2 में निपाह वायरस की पुष्टि, टोडी पर रोक",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "trend": "पीएम मोदी गुरुवार से चार देशों के दौरे पर, भारत-ईयू मेगा ट्रेड डील पर लगेगी मुहर?",
+   "title": "PM मोदी 10 दिसंबर से दौरा, 16 दिसंबर को ब्रुसेल्स में भारत‑EU समझौता",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए",
+    "कुछ संख्याएँ स्रोतों में नहीं मिलीं",
+    "कुछ नाम/संक्षिप्त रूप स्रोतों से मेल नहीं खाते"
+   ]
   }
  ],
  "photos": [
@@ -1812,9 +1852,11 @@
   "XqFeVprJ3jQ",
   "-zRNvl3EUdw",
   "y-XZf_TNRms",
-  "0LaBRkmH4fM"
+  "0LaBRkmH4fM",
+  "G_gK4GxIn_A",
+  "faEfWCdOKIg"
  ],
- "groq_turn": 3,
+ "groq_turn": 1,
  "pending": {
   "641795208175815405": {
    "article": {
@@ -2967,6 +3009,78 @@
    "section": "शेयर बाजार",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@a94289861956f2a55bdb2433b7738f366bf204fd/images/2026/12/sensex-boost-2026-1612.jpg",
    "date": "2026-12-07"
+  },
+  "1033082445671016160": {
+   "article": {
+    "title_hi": "जगतियाल में 4 मौतें, 2 में निपाह वायरस की पुष्टि, टोडी पर रोक",
+    "slug_en": "jagtial-nipah-virus-deaths",
+    "summary": [
+     "जगतियाल जिले में 8 दिसंबर को चार मौतें हुईं, जिनमें से दो में निपाह वायरस की पुष्टि हुई।",
+     "सरकार ने टोडी की कटाई और सेवन पर रोक लगाई है और 12 संदिग्ध मरीजों को अलग किया गया है।"
+    ],
+    "key_numbers": [
+     {
+      "value": "4",
+      "label": "जगतियाल में दर्ज मौतें"
+     },
+     {
+      "value": "2",
+      "label": "निपाह पॉज़िटिव मृतक"
+     }
+    ],
+    "_photo": {
+     "id": "G_gK4GxIn_A",
+     "url": "https://images.unsplash.com/photo-1791182171373-cf6dd9c795a1?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8MXx8aG9zcGl0YWwlMjBpc29sYXRpb24lMjB3YXJkfGVufDF8MHx8fDE3OTY3MjA3NTV8MA&ixlib=rb-4.1.0&w=1200&h=675&fit=crop&crop=entropy&q=80&fm=jpg",
+     "raw": "https://images.unsplash.com/photo-1791182171373-cf6dd9c795a1?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8MXx8aG9zcGl0YWwlMjBpc29sYXRpb24lMjB3YXJkfGVufDF8MHx8fDE3OTY3MjA3NTV8MA&ixlib=rb-4.1.0",
+     "alt_en": "A person in silhouette against a bright window in a dark room with beds",
+     "credit_name": "Radin Damandan",
+     "credit_url": "https://unsplash.com/@radindamandan?utm_source=bijlinews&utm_medium=referral",
+     "unsplash_url": "https://unsplash.com/?utm_source=bijlinews&utm_medium=referral"
+    }
+   },
+   "section": "हेल्थ",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@0fe696cb1dc8c5e151bb13c7e645f6b61fc1a518/images/2026/12/jagtial-nipah-virus-deaths-1434.jpg",
+   "date": "2026-12-08"
+  },
+  "6265000423022040010": {
+   "article": {
+    "title_hi": "PM मोदी 10 दिसंबर से दौरा, 16 दिसंबर को ब्रुसेल्स में भारत‑EU समझौता",
+    "slug_en": "modi-december-tour-eu-deal",
+    "summary": [
+     "PM मोदी 10 दिसंबर से चार‑देशीय दौरा शुरू करेंगे",
+     "दौरे में चेक, कनाडा, यूएस और बेल्जियम शामिल हैं, और 16 दिसंबर को ब्रुसेल्स में भारत‑EU समझौता साइन होगा",
+     "कनाडा के साथ व्यापार समझौता भी घोषित किया जाएगा"
+    ],
+    "key_numbers": [
+     {
+      "value": "10 दिसंबर",
+      "label": "दौरा शुरू होने की तिथि"
+     },
+     {
+      "value": "16 दिसंबर",
+      "label": "ब्रुसेल्स में समझौता तिथि"
+     },
+     {
+      "value": "10‑17 दिसंबर",
+      "label": "दौरे की अवधि"
+     }
+    ],
+    "_photo": {
+     "id": "faEfWCdOKIg",
+     "url": "https://images.unsplash.com/photo-1573164574572-cb89e39749b4?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8MXx8Z292ZXJubWVudCUyMG1lZXRpbmd8ZW58MXwwfHx8MTc5NjcyMDg2N3ww&ixlib=rb-4.1.0&w=1200&h=675&fit=crop&crop=entropy&q=80&fm=jpg",
+     "raw": "https://images.unsplash.com/photo-1573164574572-cb89e39749b4?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8MXx8Z292ZXJubWVudCUyMG1lZXRpbmd8ZW58MXwwfHx8MTc5NjcyMDg2N3ww&ixlib=rb-4.1.0",
+     "alt_en": "group of people sitting beside rectangular wooden table with laptops",
+     "credit_name": "Christina @ wocintechchat.com M",
+     "credit_url": "https://unsplash.com/@wocintechchat?utm_source=bijlinews&utm_medium=referral",
+     "unsplash_url": "https://unsplash.com/?utm_source=bijlinews&utm_medium=referral"
+    }
+   },
+   "section": "दुनिया",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@d2b99b9e5d6845efccecd74b1bc68c0946436855/images/2026/12/modi-december-tour-eu-deal-1434.jpg",
+   "date": "2026-12-08"
   }
- }
+ },
+ "topics": [
+  "मोदी विदेश यात्रा"
+ ]
 }
