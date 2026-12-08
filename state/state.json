@@ -44,7 +44,8 @@
   "who won ticket to finale in bigg boss 20": "2026-12-07",
   "ripon mondol": "2026-12-07",
   "nifty": "2026-12-08",
-  "cupid share": "2026-12-08"
+  "cupid share": "2026-12-08",
+  "taiwan index": "2026-12-08"
  },
  "posts": [
   {
@@ -1654,6 +1655,14 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/cupid-share-surge-2026.html",
    "why": []
+  },
+  {
+   "date": "2026-12-08",
+   "trend": "taiwan index",
+   "title": "टाइएक्स सूचकांक 5% गिरा, टाइवान ने AI सर्वर जांच में US के साथ सहयोग किया",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/taiwan-taiex-drop-nvidia-shipments.html",
+   "why": []
   }
  ],
  "photos": [
@@ -1805,7 +1814,7 @@
   "y-XZf_TNRms",
   "0LaBRkmH4fM"
  ],
- "groq_turn": 2,
+ "groq_turn": 3,
  "pending": {
   "641795208175815405": {
    "article": {
