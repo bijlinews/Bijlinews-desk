@@ -69,7 +69,12 @@ Reject it (ok=false) if ANY of these is true:
 - it shows a recognisable face in close-up, or people in sinister face masks;
 - it looks clearly foreign when the story is about India;
 - it has obvious AI defects (extra fingers, melted or distorted objects, warped vehicles, impossible scenes);
-- it is unrelated to the story, misleading about what happened, graphic or disturbing.
+- it is unrelated to the story's subject, misleading about what happened, graphic or disturbing;
+- it shows sick patients, victims or injured people (for illness, death, crime or accident stories).
+This is a SYMBOLIC illustration: the real people in the story are never shown, and that is correct.
+A setting that matches the story's subject is a GOOD fit: a cricket ground for a cricket story, a hospital for a
+health story, police vehicles for a security story, a trading screen for a markets story (score 6-8; 9-10 only if
+it is also specific to this story). "Unrelated" means the subject does not match (e.g. a street market for a cricket story).
 Return only JSON: {{"ok": true or false, "score": 0-10 for how well it fits the story, "reason": "short"}}"""
     body = {"messages": [{"role": "user", "content": [{"type": "text", "text": prompt},
                                                       {"type": "image_url", "image_url": {"url": _small(img_bytes)}}]}],
@@ -96,8 +101,13 @@ Section: {section}
 
 Return JSON:
 - "headline_en": the headline in plain English.
-- "scene_en": ONE sentence describing a symbolic news photo for this story that an AI will draw: a concrete
-   scene with places, objects, vehicles or crowds in India (name the city or state if the story does).
+- "scene_en": ONE sentence describing a symbolic news photo for this story that an AI will draw: the most
+   natural, obvious setting of the story's subject, as a news photographer would shoot it, e.g. cricket -> an
+   Indian cricket ground with players far away; health -> a hospital ward or corridor; markets -> trading screens
+   in an office; security -> police vehicles or commandos far away; politics -> a crowd at a rally seen from behind.
+   No gimmicks (no clocks, memorabilia, symbols), and name a city or state ONLY if the story names it.
+   For illness, death, crime or accident stories: never patients, victims, injured people or bodies; use a
+   building exterior, an empty corridor, an ambulance or police tape seen from a distance instead.
    NEVER a real or named person, never a specific real event shown as if photographed (no "the protest at X"),
    no text, signs or logos, and no specific famous building or landmark (the AI draws them wrongly; use a
    typical street, office, market or setting of that city instead). Example: "Indian police escort vehicles with beacon lights driving on a tree-lined road in Patna at dusk".
@@ -116,6 +126,13 @@ Return JSON:
     return {"headline": str(data.get("headline_en") or article["title_hi"]),
             "scenes": [s for s in (data.get("scene_en"), data.get("scene2_en")) if s],
             "queries": q}
+
+
+def _use_unsplash(p, section, out_path):
+    image.unsplash_ping(p)
+    if brand.branded_photo(p["url"], section, out_path, credit={"ai": False, "creator": p["credit_name"]}):
+        return dict(p, kind="unsplash")
+    return None
 
 
 def pick(article, section, out_path, used=()):
@@ -145,25 +162,38 @@ def pick(article, section, out_path, used=()):
             if ok is None:
                 break                       # checker unavailable: don't publish an unchecked AI image
 
-    # 2) Unsplash, India-first words; every candidate checked
-    checks = 0
+    # 2) Unsplash, India-first words. Every photo is checked (2 per search word, 6 in all); if none reaches the
+    #    score, the best photo the checker accepted is used. Unchecked photos are used only if the checker is down.
+    checks, best, checker_down = 0, None, not enabled()
     for q in b["queries"]:
+        per_q = 0
         for p in image.unsplash_candidates(q, used=used):
             if FOREIGN.search(p.get("alt_en", "")):
                 print(f"  skip Unsplash photo: '{p['alt_en'][:60]}'")
                 continue
-            if enabled() and checks < 5:
+            if not checker_down:
+                if checks >= 6 or per_q >= 2:
+                    break
                 try:
                     thumb = requests.get(p["raw"] + "&w=768&q=70&fm=jpg", timeout=30).content
                     ok, score, why = check(thumb, b["headline"], "stock photo")
                 except Exception as e:  # noqa: BLE001
                     ok, score, why = None, 0, str(e)
                 checks += 1
+                per_q += 1
                 print(f"  Unsplash check '{q}': ok={ok} score={score} ({why})")
-                if ok is False or (ok and score < config.MIN_IMAGE_SCORE - 1):
+                if ok is None:
+                    checker_down = True     # use the word filter only, like before
+                elif not ok:
                     continue
-            image.unsplash_ping(p)
-            if brand.branded_photo(p["url"], section, out_path,
-                                   credit={"ai": False, "creator": p["credit_name"]}):
-                return dict(p, kind="unsplash")
+                elif score < config.MIN_IMAGE_SCORE - 1:
+                    if not best or score > best[0]:
+                        best = (score, p)
+                    continue
+            return _use_unsplash(p, section, out_path)
+        if checks >= 6:
+            break
+    if best:
+        print(f"  using best checked Unsplash photo (score {best[0]})")
+        return _use_unsplash(best[1], section, out_path)
     return None
