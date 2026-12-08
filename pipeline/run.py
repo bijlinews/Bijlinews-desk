@@ -154,7 +154,8 @@ STOP = set("के की का को में से पर और है �
 GENERIC = set("""भारत भारतीय देश सरकार हराया जीता हारा जीत हार विकेट रन मैच टेस्ट वनडे टी20 सीरीज़ सीरीज
 शेयर बाजार बाज़ार सेंसेक्स निफ्टी अंक चढ़ा गिरा गिरे तेजी गिरावट रुपया रुपये रुपए करोड़ लाख हजार प्रतिशत बिलियन
 खबर नया नई नए बड़ा बड़ी बड़े पहली पहला आज कल साल महीने दिन सप्ताह घंटे लोग मौत हादसा हादसे
-कंपनी रिपोर्ट मामला मामले बयान फैसला जारी शुरू खत्म ऐलान घोषणा संभावना news india""".split())
+कंपनी रिपोर्ट मामला मामले बयान फैसला जारी शुरू खत्म ऐलान घोषणा संभावना news india
+जनवरी फरवरी फ़रवरी मार्च अप्रैल मई जून जुलाई अगस्त सितंबर सितम्बर अक्टूबर नवंबर नवम्बर दिसंबर दिसम्बर""".split())
 
 
 def _terms(title):
@@ -164,24 +165,32 @@ def _terms(title):
             and (len(w.strip(".-")) >= 3 or w.strip(".-").isdigit())}
 
 
-def similar_exists(title, recent):
-    """Same story already covered? recent: [(title, iso_date or "")]. Compares only posts from the last 48 hours,
-    so daily reports (Sensex today vs yesterday) are not treated as duplicates."""
+def similar_exists(title, recent, topic=None):
+    """Same story already covered (published OR draft)? recent: [(title, iso_date, labels)].
+    - word overlap with a post from the last 48 hours (daily reports like Sensex today vs yesterday don't match);
+    - or the same topic label as a post from the last 24 hours plus at least one shared distinctive word
+      (catches the same story written with different words, e.g. two previews of one PM tour)."""
     mine = _terms(title)
-    if len(mine) < 3:
-        return False
-    cutoff = NOW - dt.timedelta(hours=48)
+    cutoff, cutoff_topic = NOW - dt.timedelta(hours=48), NOW - dt.timedelta(hours=24)
     for item in recent:
-        other, when = (item, "") if isinstance(item, str) else item
+        if isinstance(item, str):
+            other, when, labels = item, "", []
+        else:
+            other, when = item[0], item[1]
+            labels = item[2] if len(item) > 2 else []
         try:
-            if when and dt.datetime.fromisoformat(str(when).replace("Z", "+00:00")) < cutoff:
-                continue
+            t = dt.datetime.fromisoformat(str(when).replace("Z", "+00:00")) if when else None
         except ValueError:
-            pass
+            t = None
+        if t and t < cutoff:
+            continue
         theirs = _terms(other)
         shared = mine & theirs
-        if len(shared) >= 3 and len(shared) / max(1, min(len(mine), len(theirs))) >= 0.5:
+        if len(mine) >= 3 and len(shared) >= 3 and len(shared) / max(1, min(len(mine), len(theirs))) >= 0.5:
             print(f"  same story as: {other[:70]}")
+            return True
+        if topic and topic in labels and (t is None or t >= cutoff_topic) and shared:
+            print(f"  same topic '{topic}' and story as: {other[:70]}")
             return True
     return False
 
@@ -297,6 +306,10 @@ def main():
         trend = trends[p["index"]]
         print(f"\n=== {trend['title']} ({trend['traffic']}+) -> {p['section']}")
         try:
+            topic0 = topic_label(p.get("topic"), trend["title"], trend["title"])
+            if similar_exists(trend["title"], recent, topic0):
+                print("  skip: we already have this story (published or draft)")
+                continue
             srcs, n_outlets, n_full = research(trend, p.get("query"))
             if n_outlets < config.MIN_OUTLETS or n_full < config.MIN_FULLTEXT:
                 print(f"  skip: {n_outlets} outlets, {n_full} readable in full (need {config.MIN_OUTLETS}/{config.MIN_FULLTEXT})")
@@ -308,7 +321,8 @@ def main():
                 continue
 
             article = glossary.apply(editorial.write(trend["title"], p["section"], facts, event_en, srcs))
-            if similar_exists(article["title_hi"], recent):
+            if similar_exists(article["title_hi"], recent,
+                              topic_label(p.get("topic"), article["title_hi"], trend["title"])):
                 print("  skip: we already have a similar post")
                 continue
 
@@ -389,6 +403,7 @@ def main():
                 post = {"url": "", "edit_url": f"out/{slug}.html"}
             else:
                 post = bl.create(slug.replace("-", " "), article["title_hi"], html, labels, publish)
+                recent.append((article["title_hi"], NOW.isoformat(), labels))   # later picks in this run see it
                 descs = descriptions.add(descriptions.load(), post.get("id"), article["title_hi"],
                                          post.get("url", ""), post.get("edit_url", ""), article.get("search_description"))
                 descriptions.save(descs)
