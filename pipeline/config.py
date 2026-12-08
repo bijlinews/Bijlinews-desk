@@ -50,7 +50,8 @@ PUBLISH_MODE = env("PUBLISH_MODE", "auto")
 DRY_RUN = env("DRY_RUN", "0") == "1"          # do everything except touch Blogger / send email
 MAX_PER_RUN = int(env("MAX_PER_RUN", "1"))
 MAX_PER_DAY = int(env("MAX_PER_DAY", "6"))
-MIN_TRAFFIC = int(env("MIN_TRAFFIC", "2000"))  # Google Trends "approx traffic" threshold
+MIN_TRAFFIC = int(env("MIN_TRAFFIC", "500"))   # Google Trends "approx traffic" threshold
+TOP_STORIES = env("TOP_STORIES", "1") == "1"   # also use Google News top stories as topics
 MIN_OUTLETS = int(env("MIN_OUTLETS", "3"))    # independent news outlets needed before writing
 MIN_FULLTEXT = int(env("MIN_FULLTEXT", "2"))  # articles we could actually read in full
 MIN_FACTS = int(env("MIN_FACTS", "6"))        # verified facts needed before writing

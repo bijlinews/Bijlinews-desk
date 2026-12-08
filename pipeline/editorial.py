@@ -48,7 +48,8 @@ def triage(trends, known_topics=None):
     lines = []
     for i, t in enumerate(trends):
         heads = " | ".join(f"{n['title']} ({n['source']})" for n in t["news"][:3])
-        lines.append(f"{i}. \"{t['title']}\" — searches: {t['traffic']}+ — news: {heads}")
+        how = "Google News top story" if t.get("from") == "news" else f"searches: {t['traffic']}+"
+        lines.append(f"{i}. \"{t['title']}\" — {how} — news: {heads}")
     prompt = f"""You are the news editor of बिजली न्यूज़ (bijlinews.com), a Hindi news website for readers in India.
 Today is {today()}. Below are topics trending on Google in India right now, with the headlines that explain them.
 
@@ -56,14 +57,17 @@ Today is {today()}. Below are topics trending on Google in India right now, with
 
 For EACH topic decide:
 - "relevant": true only if a Hindi-speaking reader in India would care, there is a real news event
-  behind it, AND it fits our beats. We are a small site that wants to be the best Hindi source on a few beats:
+  behind it, AND it fits our beats:
   money and markets (शेयर बाजार, बिजनेस, personal finance, taxes, banks, RBI, prices that affect households),
-  Indian cricket (खेल: ONLY cricket involving Indian national, IPL, women's or domestic teams/players),
-  and national India news (भारत: government decisions, schemes, exam/job announcements, weather warnings,
-  major events that affect readers).
-  Mark relevant=false for: other sports (football, tennis, F1, MotoGP...), foreign news with no direct
-  India impact, celebrity gossip, films/OTT/box office, video games, live scores, match schedules or
-  previews, lottery or result pages, daily price/rate lookups, a generic word, or a brand name with no news.
+  खेल (Indian cricket first; also big Indian wins in other sports, e.g. Olympic/world events, badminton, chess),
+  national India news (भारत: government decisions, schemes, exam/job announcements, weather warnings,
+  major events that affect readers), दुनिया (big world events that matter to Indians: trade, visas,
+  Indians abroad, wars or disasters with India impact), टेक्नोलॉजी (launches, outages, rules that affect
+  Indian users), हेल्थ (public-health advisories, outbreaks, medicine prices/approvals) and मनोरंजन
+  (major film/OTT releases and box-office news of big Indian films; NOT gossip or personal lives).
+  Mark relevant=false for: celebrity gossip, foreign news with no India angle, club football/tennis/F1
+  without an Indian angle, video games, live blogs, live scores, match schedules or previews, lottery or
+  result pages, daily price/rate lookups, a generic word, or a brand name with no news.
   Also false when the headlines do not all point to ONE specific event from the last 48 hours (e.g. a trend
   like "odi" or "ind vs eng" whose headlines are about different matches or days).
 - "section": exactly one of [{SECTIONS}] or null.

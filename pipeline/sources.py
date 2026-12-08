@@ -75,6 +75,43 @@ def google_news(query, lang="hi", limit=10):
     return items
 
 
+def top_stories(limit=40):
+    """Google News 'Top stories' for India (Hindi + English editions): the big stories many outlets cover.
+    Used as extra topics when Google Trends has little to offer. Returns trend-like dicts."""
+    out, seen = [], set()
+    for hl, ceid in (("hi", "IN:hi"), ("en-IN", "IN:en")):
+        url = "https://news.google.com/rss?" + urllib.parse.urlencode({"hl": hl, "gl": "IN", "ceid": ceid})
+        try:
+            root = ET.fromstring(_get(url))
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! google news top stories failed ({hl}): {e}")
+            continue
+        for it in root.iter("item"):
+            src = it.find("source")
+            source = (src.text or "").strip() if src is not None else ""
+            title = html.unescape((it.findtext("title") or "").strip())
+            if source and title.endswith(" - " + source):
+                title = title[: -len(" - " + source)]
+            title = title.strip()
+            # the description lists the same story from other outlets: use them as the trend's news
+            news = [{"title": title, "url": (it.findtext("link") or "").strip(), "source": source}]
+            desc = html.unescape(it.findtext("description") or "")
+            for a_url, a_title, a_src in re.findall(
+                    r'<a href="([^"]+)"[^>]*>([^<]+)</a>(?:&nbsp;|\s)*<font[^>]*>([^<]+)</font>', desc):
+                if a_title.strip() != title:
+                    news.append({"title": html.unescape(a_title.strip()), "url": a_url, "source": a_src.strip()})
+            key = re.sub(r"\W+", " ", title.lower()).strip()
+            if not title or key in seen:
+                continue
+            seen.add(key)
+            out.append({"title": title, "traffic": 0, "news": news[:4], "from": "news",
+                        "published": it.findtext("pubDate") or ""})
+            if len(out) >= limit:
+                return out
+        time.sleep(2)
+    return out
+
+
 class _PText(HTMLParser):
     def __init__(self):
         super().__init__()

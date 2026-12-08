@@ -249,9 +249,30 @@ def main():
             kept.append(t)
     trends = kept
     print(f"{len(trends)} fresh trends above {config.MIN_TRAFFIC}+ searches after filtering")
+    trends = sorted(trends, key=lambda t: -t["traffic"])[:15]
+    # Google Trends gives only ~10 topics an hour; top up with the big stories in Google News
+    if len(trends) < 15 and config.TOP_STORIES:
+        bl_recent = []
+        try:
+            if not config.DRY_RUN:
+                bl_recent = blogger.Blogger().recent_titles()
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! could not read recent posts: {e}")
+        added = 0
+        for t in sources.top_stories():
+            if len(trends) >= 15:
+                break
+            k = norm(t["title"])
+            if k in st["seen"] or topics.skip_reason(t["title"]):
+                continue
+            if similar_exists(t["title"], bl_recent):
+                st["seen"][k] = TODAY
+                continue
+            trends.append(t)
+            added += 1
+        print(f"+ {added} Google News top stories added as topics")
     if not trends:
         return
-    trends = sorted(trends, key=lambda t: -t["traffic"])[:15]
 
     try:
         picks = editorial.triage(trends, st.get("topics", [])[-60:])
