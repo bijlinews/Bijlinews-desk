@@ -152,7 +152,24 @@
   "afghanistan claims retaliatory raids in pakistan after border strikes": "2026-12-09",
   "aap, congress conspired to deny women’s quota, trapped punjab’s youth in drugs: modi": "2026-12-09",
   "india-canada trade deal talks may miss modi visit deadline": "2026-12-09",
-  "temple runs by akhilesh and rahul due to political compulsions, not faith: bjp": "2026-12-09"
+  "temple runs by akhilesh and rahul due to political compulsions, not faith: bjp": "2026-12-09",
+  "పులి": "2026-12-09",
+  "భానుప్రియ": "2026-12-09",
+  "vandalur zoo": "2026-12-09",
+  "ola electric share price": "2026-12-09",
+  "clat 2027": "2026-12-09",
+  "wwe bronson reed": "2026-12-09",
+  "चक्रवाती तूफ़ान 'कानी' के शाम तक गंभीर रूप लेने के आसार, कहां मचा सकता है तबाही": "2026-12-09",
+  "हिंद महासागर में चक्रवाती तूफान कानी एक्टिव: कश्मीर और हिमाचल में बर्फबारी; राजस्थान-यूपी में अगले 2 दिन बा...": "2026-12-09",
+  "'गंगा जल संधि' पर कहां फंस रहा पेच? बांग्लादेश ने बताई भारत के साथ तनाव की वजह": "2026-12-09",
+  "ममता बनर्जी को बिन बताए राहुल गांधी से मिलने पहुंचे कल्याण बनर्जी, क्या हुई बातचीत?": "2026-12-09",
+  "nda में शामिल होगी शरद पवार की पार्टी? mla उत्तमराव जानकर का दावा- आज फैसला लेंगी सुप्रिया सुले": "2026-12-09",
+  "26/11 हमला: हाफिज सईद, लखवी समेत 7 घोषित अपराधी": "2026-12-09",
+  "बाघ के लापता होते ही हजारों सवाल dmk के ai वीडियो से तमिलनाडु में बवाल, विजय सरकार": "2026-12-09",
+  "सियासी महत्वाकांक्षाओं के आगे दम तोड़ती विपक्षी एकजुटता": "2026-12-09",
+  "ईरान में फ्यूल का संकट, सरकारी दफ्तर बंद: स्कूल-कॉलेज ऑनलाइन; दुनिया का तीसरा सबसे बड़ा तेल भंडार होने पर भ...": "2026-12-09",
+  "तालिबान सरकार ने बलूचिस्तान के आईएसआई मुख्यालय पर हमले का किया दावा": "2026-12-09",
+  "एआई ने बीबीसी को बताया कैसे बम तैयार हो और कैसे विस्फोट किया जाए": "2026-12-09"
  },
  "posts": [
   {
@@ -1918,6 +1935,22 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/ipl-2027-mini-auction-uncapped-bids.html",
    "why": []
+  },
+  {
+   "date": "2026-12-09",
+   "trend": "चक्रवाती तूफ़ान 'कानी' के शाम तक गंभीर रूप लेने के आसार, कहां मचा सकता है तबाही",
+   "title": "कानी शाम तक गंभीर चक्रवाती तूफ़ान, 11 दिसंबर को मालदीव पर 130 किमी/घंटा की हवाएँ",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/cyclone-kaani-maldives-warning.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-09",
+   "trend": "26/11 हमला: हाफिज सईद, लखवी समेत 7 घोषित अपराधी",
+   "title": "NIA कोर्ट ने 26/11 हमले के सात आरोपी को भगोड़े घोषित किया",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/nia-court-26-11-fugitives.html",
+   "why": []
   }
  ],
  "photos": [
@@ -2079,7 +2112,7 @@
   "O6iN5l1cIwE",
   "QQTIW_90qWk"
  ],
- "groq_turn": 2,
+ "groq_turn": 3,
  "pending": {
   "8300775129365850005": {
    "article": {
@@ -3265,7 +3298,8 @@
   "रिकॉर्ड तूफान",
   "IPL 2027",
   "दिल्ली शराब नीति",
-  "IPL 2027 ऑक्शन"
+  "IPL 2027 ऑक्शन",
+  "चक्रवात कानी"
  ],
  "img_queue": [
   {
@@ -3305,6 +3339,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@a44106d2dfce2f79e5038cf6a81645544b8d865d/images/2026/12/ipl-2027-mini-auction-uncapped-bids-0824.jpg",
    "post_id": "1992689814286119434",
    "title": "IPL 2027 मिनी‑ऑक्शन 16 दिसंबर को गोवा में, 5 अनकैप्ड धुरंधरों पर बिडिंग वार",
+   "date": "2026-12-09",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/cyclone-kaani-maldives-warning-1026.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@37084efc91b530600a68bc9ee7be405a9ca64570/images/2026/12/cyclone-kaani-maldives-warning-1026.jpg",
+   "post_id": "3347312427381905602",
+   "title": "कानी शाम तक गंभीर चक्रवाती तूफ़ान, 11 दिसंबर को मालदीव पर 130 किमी/घंटा की हवाएँ",
+   "date": "2026-12-09",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/nia-court-26-11-fugitives-1026.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@d45a1ad2638cc85b736f7406e17f92113aadf22a/images/2026/12/nia-court-26-11-fugitives-1026.jpg",
+   "post_id": "3575757649984171435",
+   "title": "NIA कोर्ट ने 26/11 हमले के सात आरोपी को भगोड़े घोषित किया",
    "date": "2026-12-09",
    "done": ""
   }
