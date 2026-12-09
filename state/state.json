@@ -138,7 +138,21 @@
   "frank miller death news: बैटमैन को नई पहचान देने वाले फ्रैंक मिलर का 69 की उम्र में निधन, कॉमिक्स की दुनिया में छाया मातम": "2026-12-09",
   "'विनोद खन्ना के पीछे थीं स्मिता पाटिल, राज बब्बर ने भी दिया दर्द', प्रह्लाद कक्कड़ का दावा- बदकिस्मती थी": "2026-12-09",
   "इस एक्ट्रेस के दीवाने थे dharmendra, 6 मील दूर पैदल चलकर जाते थे थिएटर; 40 बार देखी थी एक ही फिल्म": "2026-12-09",
-  "box office: मंडे को ईठा बनी नंबर 1, मातृभूमि को लगा झटका, जानें- रामायण- वृषकर्मा का हाल": "2026-12-09"
+  "box office: मंडे को ईठा बनी नंबर 1, मातृभूमि को लगा झटका, जानें- रामायण- वृषकर्मा का हाल": "2026-12-09",
+  "ऑस्ट्रेलिया बनाम न्यूजीलैंड": "2026-12-09",
+  "दिल्ली में शराब 25% तक महंगी होगी: होटल-रेस्टोरेंट महीने में 12 दिन रात 3 बजे तक खुलेंगे; नई आबकारी नीति मं...": "2026-12-09",
+  "8 दिसंबर 2026 का राशिफल: वृषभ-कन्या समेत 4 राशियों का मजबूत होगा आर्थिक पक्ष, सिंह के बढ़ेंगे खर्च और मीन व": "2026-12-09",
+  "'धार्मिक आस्था को दबाया नहीं जा सकता', तिरुपरंकुंद्रम विवाद पर पीएम मोदी के साथ खड़े हुए अमित शाह": "2026-12-09",
+  "सिंगल चार्ज में दिल्ली से लखनऊ, फीचर्स हैं बवाल! अंदर से देखें xev 9e stiluxe": "2026-12-09",
+  "ipl ऑक्शन में इन 5 अनकैप्ड धुरंधरों पर बरसेगा पैसा ही पैसा! दिग्गज ने की बड़ी भविष्यवाणी, आखिर किसकी चमकेगी किस्मत": "2026-12-09",
+  "ceat cricket awards 2026: यशस्वी- ईशान का जलवा, शाई होप बने साल के सर्वश्रेष्ठ क्रिकेटर; देखें पूरी अवॉर्ड लिस्ट": "2026-12-09",
+  "5 घंटे तक संघर्ष, 68 चालों में जीत... डी गुकेश ने वर्ल्ड चेस चैंपियनशिप में की जोरदार वापसी": "2026-12-09",
+  "saudi coalition says riyadh tower damaged in houthi attack, 2 missiles intercepted": "2026-12-09",
+  "nia court issues proclamation against hafiz saeed, lakhvi and five others in headley case": "2026-12-09",
+  "afghanistan claims retaliatory raids in pakistan after border strikes": "2026-12-09",
+  "aap, congress conspired to deny women’s quota, trapped punjab’s youth in drugs: modi": "2026-12-09",
+  "india-canada trade deal talks may miss modi visit deadline": "2026-12-09",
+  "temple runs by akhilesh and rahul due to political compulsions, not faith: bjp": "2026-12-09"
  },
  "posts": [
   {
@@ -1888,6 +1902,22 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/akhilesh-yadav-ram-temple-visit-attack.html",
    "why": []
+  },
+  {
+   "date": "2026-12-09",
+   "trend": "दिल्ली में शराब 25% तक महंगी होगी: होटल-रेस्टोरेंट महीने में 12 दिन रात 3 बजे तक खुलेंगे; नई आबकारी नीति मं...",
+   "title": "दिल्ली में शराब की कीमतें 20‑25 % बढ़ेंगी, नई नीति 1 अप्रैल 2027 से लागू",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/delhi-liquor-price-hike-policy.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-09",
+   "trend": "IPL ऑक्शन में इन 5 अनकैप्ड धुरंधरों पर बरसेगा पैसा ही पैसा! दिग्गज ने की बड़ी भविष्यवाणी, आखिर किसकी चमकेगी किस्मत",
+   "title": "IPL 2027 मिनी‑ऑक्शन 16 दिसंबर को गोवा में, 5 अनकैप्ड धुरंधरों पर बिडिंग वार",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/ipl-2027-mini-auction-uncapped-bids.html",
+   "why": []
   }
  ],
  "photos": [
@@ -2046,9 +2076,10 @@
   "IM6t12LL7KM",
   "ZSo4axN3ZXI",
   "5477L9Z5eqI",
-  "O6iN5l1cIwE"
+  "O6iN5l1cIwE",
+  "QQTIW_90qWk"
  ],
- "groq_turn": 1,
+ "groq_turn": 2,
  "pending": {
   "8300775129365850005": {
    "article": {
@@ -3232,7 +3263,9 @@
   "ऋषभ पंत",
   "Eetha फिल्म",
   "रिकॉर्ड तूफान",
-  "IPL 2027"
+  "IPL 2027",
+  "दिल्ली शराब नीति",
+  "IPL 2027 ऑक्शन"
  ],
  "img_queue": [
   {
@@ -3256,6 +3289,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@1df2d1483f979a8ab1edb5b4629e553d82908760/images/2026/12/akhilesh-yadav-ram-temple-visit-attack-0802.jpg",
    "post_id": "4114969890983943007",
    "title": "अखिलेश यादव‑डिम्पल ने राम मंदिर में प्रार्थना की, काफिले पर हमला",
+   "date": "2026-12-09",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/delhi-liquor-price-hike-policy-0824.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@0dc7eb25ece76e2b45458ea80964a00f27d44159/images/2026/12/delhi-liquor-price-hike-policy-0824.jpg",
+   "post_id": "6004618764876343677",
+   "title": "दिल्ली में शराब की कीमतें 20‑25 % बढ़ेंगी, नई नीति 1 अप्रैल 2027 से लागू",
+   "date": "2026-12-09",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/ipl-2027-mini-auction-uncapped-bids-0824.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@a44106d2dfce2f79e5038cf6a81645544b8d865d/images/2026/12/ipl-2027-mini-auction-uncapped-bids-0824.jpg",
+   "post_id": "1992689814286119434",
+   "title": "IPL 2027 मिनी‑ऑक्शन 16 दिसंबर को गोवा में, 5 अनकैप्ड धुरंधरों पर बिडिंग वार",
    "date": "2026-12-09",
    "done": ""
   }
