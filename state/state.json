@@ -184,7 +184,23 @@
   "ज्यादा गंभीर न..., बिना नाम लिए सुनील गावस्कर ने ली चुटकी, देखें video": "2026-12-09",
   "श्रीलंका के खिलाफ प्लेइंग 11 से बाहर होंगे श्रेयस अय्यर? ईशान किशन को मिलेगा मौका, सिराज पर भी सस्पेंस": "2026-12-09",
   "afghanistan says retaliatory strikes on pakistan intelligence site killed or wounded 24": "2026-12-09",
-  "tiger on the run near chennai, dmk uses ai video to target vijay": "2026-12-09"
+  "tiger on the run near chennai, dmk uses ai video to target vijay": "2026-12-09",
+  "ঘূর্ণিঝড়": "2026-12-09",
+  "scorpio horoscope today": "2026-12-09",
+  "nothing ear note": "2026-12-09",
+  "exclusive: india seeks canada investment pledge in return for market access in trade deal, envoy says": "2026-12-09",
+  "no hunting of elusive tiger without tranquilisation efforts: madras high court to tamil nadu forest department": "2026-12-09",
+  "afghanistan strikes pakistan facility in balochistan province; 24 ‘killed or wounded’": "2026-12-09",
+  "supriya sule for maharashtra cm? ncp (sp)'s pitch to bjp after backing delimitation bills": "2026-12-09",
+  "two die of nipah in southern india, 2 more deaths likely linked": "2026-12-09",
+  "88% of businesses admitted to paying bribes over last year, most to municipal corporation officials": "2026-12-09",
+  "curious case of missing pens: bjp leader and ex top cop alleges lapses at pm's punjab rally": "2026-12-09",
+  "houthi missile attack on riyadh’s kingdom tower in saudi arabia injures 13": "2026-12-09",
+  "far-right party will lead german state for first time since nazi era": "2026-12-09",
+  "\"i'm not giving up\": netanyahu as he calls for protest rally against eisenkot": "2026-12-09",
+  "openai seeks to dismiss school shooting lawsuits as judge rejects bid to seal chatgpt conversations": "2026-12-09",
+  "trump demands rate cut in reported email appeal to fed governors": "2026-12-09",
+  "india has given spicejet time to reorganise operations, minister says": "2026-12-09"
  },
  "posts": [
   {
@@ -1985,6 +2001,24 @@
     "fact-check FIX",
     "कुछ दावे पुष्ट नहीं हुए"
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "trend": "Two die of Nipah in southern India, 2 more deaths likely linked",
+   "title": "तेलंगाना में निपाह से 6 मौतें, 350-400 लोगों को क्वारंटीन",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "trend": "Afghanistan strikes Pakistan facility in Balochistan province; 24 ‘killed or wounded’",
+   "title": "अफगानिस्तान ने बलूचिस्तान में ISI‑लिंक्ड सुविधा पर हवाई हमला किया, 24 सैनिक या खुफिया कर्मी मारे या घायल",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/afghanistan-pakistan-balochistan-strike.html",
+   "why": []
   }
  ],
  "photos": [
@@ -2147,7 +2181,7 @@
   "QQTIW_90qWk",
   "j5bRXs1iFy0"
  ],
- "groq_turn": 1,
+ "groq_turn": 2,
  "pending": {
   "8300775129365850005": {
    "article": {
@@ -3353,6 +3387,36 @@
    "section": "मनोरंजन",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@2b6c95ba7517f1ff6d6bf1bb591b24c2463ffebc/images/2026/12/manoj-kumar-bhatia-death-cintaa-1043.jpg",
    "date": "2026-12-09"
+  },
+  "2632888017483107924": {
+   "article": {
+    "title_hi": "तेलंगाना में निपाह से 6 मौतें, 350-400 लोगों को क्वारंटीन",
+    "slug_en": "telangana-nipah-outbreak-deaths",
+    "summary": [
+     "जगतियाल और करिमनगर में निपाह वायरस से कुल छह लोगों की मृत्यु हुई।",
+     "संक्रमण रोकने के लिए लगभग 350-400 लोगों को क्वारंटीन किया गया है।",
+     "पाम टॉडी पर प्रतिबंध लगाया गया और राष्ट्रीय टीम तैनात की गई।"
+    ],
+    "key_numbers": [
+     {
+      "value": "6",
+      "label": "कुल मृत्यु संख्या"
+     },
+     {
+      "value": "350-400",
+      "label": "क्वारंटीन किए गए लोग"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "Exterior of a government health office with a fenced perimeter and ambulances parked nearby in Telangana",
+     "alt_en": "Exterior of a government health office with a fenced perimeter and ambulances parked nearby in Telangana"
+    }
+   },
+   "section": "हेल्थ",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@0b8a4cf7099949e4a6138ce3d364ba54fe79454c/images/2026/12/telangana-nipah-outbreak-deaths-1231.jpg",
+   "date": "2026-12-09"
   }
  },
  "topics": [
@@ -3438,6 +3502,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@2b6c95ba7517f1ff6d6bf1bb591b24c2463ffebc/images/2026/12/manoj-kumar-bhatia-death-cintaa-1043.jpg",
    "post_id": "3313293483855014835",
    "title": "टीवी एक्टर मनोज कुमार भाटिया का निधन, CINTAA ने दी श्रद्धांजलि",
+   "date": "2026-12-09",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/telangana-nipah-outbreak-deaths-1231.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@0b8a4cf7099949e4a6138ce3d364ba54fe79454c/images/2026/12/telangana-nipah-outbreak-deaths-1231.jpg",
+   "post_id": "2632888017483107924",
+   "title": "तेलंगाना में निपाह से 6 मौतें, 350-400 लोगों को क्वारंटीन",
+   "date": "2026-12-09",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/afghanistan-pakistan-balochistan-strike-1231.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@560fb03e7d3864c31048e936f7707bc550d947e3/images/2026/12/afghanistan-pakistan-balochistan-strike-1231.jpg",
+   "post_id": "153289177321077688",
+   "title": "अफगानिस्तान ने बलूचिस्तान में ISI‑लिंक्ड सुविधा पर हवाई हमला किया, 24 सैनिक या खुफिया कर्मी मारे या घायल",
    "date": "2026-12-09",
    "done": ""
   }
