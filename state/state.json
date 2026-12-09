@@ -200,7 +200,23 @@
   "\"i'm not giving up\": netanyahu as he calls for protest rally against eisenkot": "2026-12-09",
   "openai seeks to dismiss school shooting lawsuits as judge rejects bid to seal chatgpt conversations": "2026-12-09",
   "trump demands rate cut in reported email appeal to fed governors": "2026-12-09",
-  "india has given spicejet time to reorganise operations, minister says": "2026-12-09"
+  "india has given spicejet time to reorganise operations, minister says": "2026-12-09",
+  "cyclone kaani live": "2026-12-09",
+  "महाराष्ट्र में राजनीतिक हलचल बढ़ी, सुप्रिया सुले को cm बनाने की मांग, ncp (शरद पवार) की बैठक आज": "2026-12-09",
+  "हिंद महासागर में तूफान कानी एक्टिव: शाम तक गंभीर चक्रवाती तूफान में बदलेगा; कश्मीर-हिमाचल में बर्फबारी; राज...": "2026-12-09",
+  "ईरान में लगा 'लॉकडाउन', सरकारी दफ्तर और स्कूल किए गए बंद, एक दिन की छुट्टी घोषित, जानें वजह": "2026-12-09",
+  "cjp में नए ‘कॉकरोच’ की एंट्री, अभिजीत दीपके ने किया स्वागत; आते ही अनीश गावंडे ने किया प्रोजेक्ट 850 का ऐलान": "2026-12-09",
+  "कैमरे में दिखा 5 दिन से 'लापता' 12 साल का बाघ, 300 लोगों की टीम भी नहीं पकड़ पाई; अब बुलाए गए दो हाथी": "2026-12-09",
+  "परिसीमन बिल की कड़वाहट भूले mk स्टालिन, सोनिया गांधी को कहा-हैप्पी बर्थडे, pm मोदी ने भी दी जन्मदिन की बधाई": "2026-12-09",
+  "'दूसरे के घर पर पत्थर फेंकेंगे तो...', आसिम मुनीर को बलोचिस्तान पर pak नेता ने दिखाया आईना": "2026-12-09",
+  "stock market rally: फेड के फैसले से पहले शेयर बाजार बमबम, nifty 26000 के पार, इन 10 स्टॉक ने दिखाया दम": "2026-12-09",
+  "सोना ₹1.50 लाख जाएगा या ₹1 लाख तक गिरेगा? इस एक फैसले से होगा तय": "2026-12-09",
+  "बॉक्स ऑफिस पर थमने का नाम नहीं ले रही eetha, 5वें दिन श्रद्धा कपूर की बायोग्राफिकल ड्रामा ने मचाया तहलका": "2026-12-09",
+  "गीतकार जावेद अख्तर को uae का वीजा नहीं मिला, कार्यक्रम रद्द": "2026-12-09",
+  "कितने बजे शुरू होगा भारत बनाम श्रीलंका पहला वनडे, नोट कीजिए दोपहर का सही वक्त": "2026-12-09",
+  "विदेशी खिलाड़ियों के लिए ipl अब पहली पसंद नहीं? मार्को जानसेन समेत कई बड़े नामों ने बनाई दूरी": "2026-12-09",
+  "रवि शास्त्री ने फिर गौतम गंभीर पर कसा तंज, कहा - मुझसे कोई भी सवाल...": "2026-12-09",
+  "'show big heart': ncp(sp) mp urges bjp to make supriya sule maharashtra cm for supporting delimitation bill": "2026-12-09"
  },
  "posts": [
   {
@@ -2019,6 +2035,22 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/afghanistan-pakistan-balochistan-strike.html",
    "why": []
+  },
+  {
+   "date": "2026-12-09",
+   "trend": "Stock Market Rally: फेड के फैसले से पहले शेयर बाजार बमबम, Nifty 26000 के पार, इन 10 स्टॉक ने दिखाया दम",
+   "title": "Sensex 493 अंक बढ़ा, Nifty 26,000 के ऊपर, US Fed के पहले रैली",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/sensex-nifty-rally-fed-decision.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-09",
+   "trend": "महाराष्ट्र में राजनीतिक हलचल बढ़ी, सुप्रिया सुले को CM बनाने की मांग, NCP (शरद पवार) की बैठक आज",
+   "title": "NCP के MP ने सुप्रिया सुले को महाराष्ट्र की पहली महिला सीएम बनाने की मांग की",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/sule-cm-demand-maharashtra.html",
+   "why": []
   }
  ],
  "photos": [
@@ -2181,7 +2213,7 @@
   "QQTIW_90qWk",
   "j5bRXs1iFy0"
  ],
- "groq_turn": 2,
+ "groq_turn": 3,
  "pending": {
   "8300775129365850005": {
    "article": {
@@ -3430,7 +3462,8 @@
   "दिल्ली शराब नीति",
   "IPL 2027 ऑक्शन",
   "चक्रवात कानी",
-  "भारत बनाम श्रीलंका"
+  "भारत बनाम श्रीलंका",
+  "Nifty 26000"
  ],
  "img_queue": [
   {
@@ -3518,6 +3551,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@560fb03e7d3864c31048e936f7707bc550d947e3/images/2026/12/afghanistan-pakistan-balochistan-strike-1231.jpg",
    "post_id": "153289177321077688",
    "title": "अफगानिस्तान ने बलूचिस्तान में ISI‑लिंक्ड सुविधा पर हवाई हमला किया, 24 सैनिक या खुफिया कर्मी मारे या घायल",
+   "date": "2026-12-09",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/sensex-nifty-rally-fed-decision-1252.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@c92e21af063fa4e6e5ca8857f0648182e6c5f54d/images/2026/12/sensex-nifty-rally-fed-decision-1252.jpg",
+   "post_id": "2326686434918770871",
+   "title": "Sensex 493 अंक बढ़ा, Nifty 26,000 के ऊपर, US Fed के पहले रैली",
+   "date": "2026-12-09",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/sule-cm-demand-maharashtra-1252.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@13c3249088a9f8824cb90d0a4fb519c935b170ab/images/2026/12/sule-cm-demand-maharashtra-1252.jpg",
+   "post_id": "8205873090091390311",
+   "title": "NCP के MP ने सुप्रिया सुले को महाराष्ट्र की पहली महिला सीएम बनाने की मांग की",
    "date": "2026-12-09",
    "done": ""
   }
