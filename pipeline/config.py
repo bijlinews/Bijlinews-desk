@@ -44,6 +44,10 @@ CF_IMAGE_MODEL = env("CF_IMAGE_MODEL", "@cf/black-forest-labs/flux-2-klein-4b")
 CF_CHECK_MODEL = env("CF_CHECK_MODEL", "@cf/meta/llama-4-scout-17b-16e-instruct")   # the AI photo editor
 MIN_IMAGE_SCORE = int(env("MIN_IMAGE_SCORE", "6"))   # 0-10: how well the image must fit the story
 
+# --- Sharing on our own channels ---
+TELEGRAM_BOT_TOKEN = env("TELEGRAM_BOT_TOKEN")
+TELEGRAM_CHANNEL = env("TELEGRAM_CHANNEL")       # e.g. @bijlinews (the bot must be an admin of it)
+
 # --- Email (Gmail SMTP with an App Password) ---
 SMTP_HOST = env("SMTP_HOST", "smtp.gmail.com")
 SMTP_PORT = int(env("SMTP_PORT", "465"))

@@ -7,7 +7,7 @@ import subprocess
 import time
 import traceback
 
-from . import blogger, brand, compose, cover, imagestore, config, descriptions, editorial, glossary, image, llm, notify, search, sources, stories, topics
+from . import blogger, brand, compose, cover, imagestore, social, config, descriptions, editorial, glossary, image, llm, notify, search, sources, stories, topics
 
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 NOW = dt.datetime.now(IST)
@@ -236,6 +236,7 @@ def publish_approved(st):
             data = st.get("pending", {}).pop(post["id"], None)
             if data and live.get("url"):
                 make_story(st, data, live["url"], post["id"])
+                social.share(data["article"], live["url"], data.get("card_url"), data.get("section", ""))
             st["posts"].append({"date": TODAY, "trend": "(approved draft)", "title": live.get("title", ""),
                                 "status": "approved", "url": live.get("url", ""), "why": []})
             notify.send("[प्रकाशित] " + live.get("title", "")[:80],
@@ -448,6 +449,7 @@ def main():
                 descriptions.save(descs)
                 if publish and post.get("url"):
                     make_story(st, story_data, post["url"], post.get("id", ""))
+                    social.share(article, post["url"], card_url, p["section"])
                 elif post.get("id"):
                     st.setdefault("pending", {})[post["id"]] = story_data   # story is made when you approve it
 
