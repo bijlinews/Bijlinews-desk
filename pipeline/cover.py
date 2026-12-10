@@ -117,6 +117,7 @@ Return JSON:
    Never a person's name, brand, party or team name."""
     try:
         data, _ = llm.ask(prompt, providers=("groq", "groq_alt"), temperature=0.3, max_tokens=600)
+        data = llm.as_dict(data)
     except llm.AIUnavailable as e:
         print(f"  ! image brief: AI unavailable ({e})")
         data = {}

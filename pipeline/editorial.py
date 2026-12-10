@@ -162,6 +162,9 @@ def write(topic, section, facts, event_en, sources=None):
         try:
             article, _ = llm.ask(_write_prompt(topic, facts, event_en, sources), providers=(p,),
                                  temperature=0.3, max_tokens=4000)
+            article = llm.as_dict(article)    # some models wrap the article in a list
+            if not article:
+                raise llm.AIUnavailable(f"{p}: writer reply was not an article")
             article["_writer"] = p
             return article
         except llm.AIUnavailable as e:
@@ -300,6 +303,8 @@ Return ONLY JSON:
 PASS only if every statement is supported. FIX if the corrections fully solve the problems. Otherwise FAIL."""
         try:
             result, judge = llm.ask(prompt, providers=order, temperature=0.0, max_tokens=3000)
+            result = llm.as_dict(result) or {"verdict": "UNAVAILABLE", "claims": [], "corrections": [],
+                                              "notes": "fact-checker reply was not readable"}
             break
         except llm.TooLarge:
             continue
@@ -380,6 +385,7 @@ ARTICLE JSON:
 {json.dumps({k: article.get(k) for k in ('title_hi', 'slug_en', 'summary', 'body_html', 'search_description', 'image_alt', 'image_query_en', 'claims_en', 'key_numbers', 'timeline', 'faq', 'why_it_matters', 'facts_used')}, ensure_ascii=False)}"""
     fixed, _ = llm.ask(prompt, providers=(article.get("_writer") or config.WRITER, _backup(article.get("_writer") or config.WRITER)),
                        temperature=0.0, max_tokens=4000)
+    fixed = llm.as_dict(fixed)          # an unreadable reply leaves the article unchanged
     for k, v in article.items():
         fixed.setdefault(k, v)
     return fixed

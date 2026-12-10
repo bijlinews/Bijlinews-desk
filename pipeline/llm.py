@@ -180,6 +180,13 @@ def _next_groq_key():
     return False
 
 
+def as_dict(x):
+    """Some models wrap the JSON object in a list: return the object, or {} if there is none."""
+    if isinstance(x, list):
+        x = next((a for a in x if isinstance(a, dict)), None)
+    return x if isinstance(x, dict) else {}
+
+
 def ask(prompt, providers=("groq", "groq_alt"), temperature=0.4, max_tokens=4000):
     """Try providers in order. Returns (result_dict, provider_used)."""
     errors = []
