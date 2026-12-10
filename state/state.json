@@ -281,7 +281,25 @@
   "2026 में इंटरनेट से मची सबसे बड़ी खलबली, microsoft ने तोड़ा आउटेज का रिकॉर्ड": "2026-12-10",
   "विराट कोहली के पास महेला जयवर्धने और कुमार संगाकारा को पछाड़ने का मौका, तीसरे नंबर पर पहुंच जाएंगे": "2026-12-10",
   "दिल्ली कैपिटल्स में जाते-जाते रह गए जायसवाल, इन 2 खिलाड़ियों के बदले ट्रेड": "2026-12-10",
-  "canada’s mark carney to skip indian pm modi’s rally in toronto": "2026-12-10"
+  "canada’s mark carney to skip indian pm modi’s rally in toronto": "2026-12-10",
+  "ಲಕ್ಷ್ಮಿ ಹೆಬ್ಬಾಳ್ಕರ್": "2026-12-10",
+  "ജോജു ജോര്ജ്": "2026-12-10",
+  "पंजाब के पूर्व मंत्री लालजीत सिंह भुल्लर ने अमृतसर सेंट्रल जेल में किया सुसाइड, राज्य में आधे दिन के शोक की": "2026-12-10",
+  "khan sir": "2026-12-10",
+  "khan sir accident": "2026-12-10",
+  "swiggy share price": "2026-12-10",
+  "eviction": "2026-12-10",
+  "फ़ेडरल रिज़र्व के फ़ैसले पर ट्रंप ने क्यों बताया 'अमेरिकी अर्थव्यवस्था को बर्बाद' करने की कोशिश": "2026-12-10",
+  "bjp ने 5 राज्यों के विधानसभा चुनाव प्रभारियों का किया ऐलान, up की जिम्मेदारी भूपेंद्र": "2026-12-10",
+  "जापान में दिखी भारत आने वाली बुलेट ट्रेन... रेड e5 शिंकानसेन का हो रहा ट्रायल, 320 kmph होगी रफ्तार": "2026-12-10",
+  "श्रद्धा कपूर की 'ईठा' का बॉक्स ऑफिस पर जलवा बरकरार, 5वें दिन दुनिया भर में कमाए 56.83 करोड़": "2026-12-10",
+  "नफीसा अली पर अब काम नहीं कर रही कीमोथेरेपी: लिवर तक पहुंचा कैंसर, अस्पताल से तस्वीर शेयर कर कहा- मुझे दुआ क...": "2026-12-10",
+  "रिपोर्ट- केएल राहुल बनेंगे दिल्ली कैपिटल्स के कप्तान: अक्षर पटेल की जगह संभालेंगे जिम्मेदारी; फ्रेंचाइजी ने...": "2026-12-10",
+  "nipah virus kills five in india, puts nearly 700 in quarantine — what makes it so deadly?": "2026-12-10",
+  "israel's eisenkot set to oust netanyahu after sealing deal with religious party": "2026-12-10",
+  "'zero truth': rajinikanth shoots down presidential rumors": "2026-12-10",
+  "popular educator khan sir injured in car crash in bihar's arrah district": "2026-12-10",
+  "ghaziabad woman holds sister down as fiance slits her throat, then burns body": "2026-12-10"
  },
  "posts": [
   {
@@ -2200,6 +2218,22 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/rajinikanth-denies-president-rumors.html",
    "why": []
+  },
+  {
+   "date": "2026-12-10",
+   "trend": "BJP ने 5 राज्यों के विधानसभा चुनाव प्रभारियों का किया ऐलान, UP की जिम्मेदारी भूपेंद्र",
+   "title": "BJP ने पाँच राज्यों के चुनाव प्रभारी घोषित, UP में भूपेंद्र यादव, पंजाब में सीआर पाटिल",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/bjp-election-incharges-five-states.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-10",
+   "trend": "रिपोर्ट- केएल राहुल बनेंगे दिल्ली कैपिटल्स के कप्तान: अक्षर पटेल की जगह संभालेंगे जिम्मेदारी; फ्रेंचाइजी ने...",
+   "title": "KL राहुल बने दिल्ली कैपिटल्स के नए कप्तान, अक्सर पटेल ने पदत्याग किया",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/kl-rahul-delhi-capitals-captain.html",
+   "why": []
   }
  ],
  "photos": [
@@ -2363,7 +2397,7 @@
   "j5bRXs1iFy0",
   "YuQgNYku1M8"
  ],
- "groq_turn": 2,
+ "groq_turn": 3,
  "pending": {
   "1909424262175360882": {
    "article": {
@@ -3477,7 +3511,8 @@
   "Nifty 26000",
   "वांडलुर बाघ",
   "Fed rate hike",
-  "टाटा संस IPO"
+  "टाटा संस IPO",
+  "दिल्ली कैपिटल्स"
  ],
  "img_queue": [
   {
@@ -3673,6 +3708,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@9c1ddf8d3c0fc6d48fd40effe4e9e9d0569839e9/images/2026/12/rajinikanth-denies-president-rumors-1235.jpg",
    "post_id": "4815006102645809114",
    "title": "राजीनिकांत ने राष्ट्रपति पद की अटकलों को झूठा कहा, शून्य सत्य",
+   "date": "2026-12-10",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/bjp-election-incharges-five-states-1255.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@fcaad91d1fd84bc7c94a2981b378c033e5cf9d65/images/2026/12/bjp-election-incharges-five-states-1255.jpg",
+   "post_id": "2305020982710603455",
+   "title": "BJP ने पाँच राज्यों के चुनाव प्रभारी घोषित, UP में भूपेंद्र यादव, पंजाब में सीआर पाटिल",
+   "date": "2026-12-10",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/kl-rahul-delhi-capitals-captain-1255.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@ba6c5d25d495a4d9d3183d540e6826dbac039129/images/2026/12/kl-rahul-delhi-capitals-captain-1255.jpg",
+   "post_id": "6435841124947580",
+   "title": "KL राहुल बने दिल्ली कैपिटल्स के नए कप्तान, अक्सर पटेल ने पदत्याग किया",
    "date": "2026-12-10",
    "done": ""
   }
