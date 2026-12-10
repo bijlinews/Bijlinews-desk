@@ -158,6 +158,23 @@ GENERIC = set("""भारत भारतीय देश सरकार ह�
 जनवरी फरवरी फ़रवरी मार्च अप्रैल मई जून जुलाई अगस्त सितंबर सितम्बर अक्टूबर नवंबर नवम्बर दिसंबर दिसम्बर""".split())
 
 
+MIN_WORDS = 80    # shorter than this is never published (a broken AI reply); real short news is ~110+ words
+
+
+def article_problem(article):
+    """Why this article must not be posted, or '' if it looks complete."""
+    title = str(article.get("title_hi") or "").strip()
+    body = re.sub(r"<[^>]+>", " ", str(article.get("body_html") or ""))
+    words = len(body.split())
+    if len(title) < 15:
+        return f"headline missing or too short ({len(title)} characters)"
+    if words < MIN_WORDS:
+        return f"article too short ({words} words, need {MIN_WORDS})"
+    if not [b for b in (article.get("summary") or []) if str(b).strip()]:
+        return "30-second summary missing"
+    return ""
+
+
 def _terms(title):
     t = norm(title).replace(",", "")
     words = re.split(r"[\s,।!?:;\"'()\[\]{}–—/|‘’“”]+", t)
@@ -323,6 +340,10 @@ def main():
                 continue
 
             article = glossary.apply(editorial.write(trend["title"], p["section"], facts, event_en, srcs))
+            bad = article_problem(article)
+            if bad:
+                print(f"  skip: the written article is broken ({bad})")
+                continue
             if similar_exists(article["title_hi"], recent,
                               topic_label(p.get("topic"), article["title_hi"], trend["title"])):
                 print("  skip: we already have a similar post")
@@ -332,11 +353,21 @@ def main():
             for rnd in range(config.FIX_ROUNDS):     # fix and re-check (up to FIX_ROUNDS times)
                 if check.get("verdict") != "FIX":
                     break
-                article = glossary.apply(editorial.revise(article, check, facts))
+                fixed = glossary.apply(editorial.revise(article, check, facts))
+                bad = article_problem(fixed)
+                if bad:                  # a broken fix never replaces a complete article
+                    print(f"  fix round {rnd + 1}: fixed version is broken ({bad}), keeping the earlier one")
+                    break
+                article = fixed
                 check = editorial.fact_check(article, facts, srcs)
                 print(f"  fix round {rnd + 1}: {check.get('verdict')}")
             print(f"  fact-check: {check.get('verdict')} | {check.get('notes','')[:160]}")
             check["facts_rejected"] = len(rejected)
+
+            bad = article_problem(article)
+            if bad:                      # last safety net: never post an empty or half-written article
+                print(f"  skip: article not complete ({bad})")
+                continue
 
             # ---- decide: publish or hold as draft
             reasons = []
