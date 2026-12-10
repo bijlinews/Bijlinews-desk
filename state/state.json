@@ -260,7 +260,28 @@
   "vandalur tiger trail: key updates as massive search is on to capture gfd-22 near chennai": "2026-12-10",
   "authorities race to contain spread of nipah virus in southern india": "2026-12-10",
   "ganga water treaty should not become a casualty of india-bangladesh political differences: deve gowda": "2026-12-10",
-  "after judicial overhaul strife, eisenkot’s government set to prioritize constitutional reform": "2026-12-10"
+  "after judicial overhaul strife, eisenkot’s government set to prioritize constitutional reform": "2026-12-10",
+  "ధర": "2026-12-10",
+  "పాము": "2026-12-10",
+  "రజినీకాంత్": "2026-12-10",
+  "யானை": "2026-12-10",
+  "அமெரிக்க டாலர்": "2026-12-10",
+  "पंजाब के पूर्व मंत्री लालजीत सिंह भुल्लर की अमृतसर सेंट्रल जेल में संदिग्ध परिस्थितियों में मौत, सुसाइड की": "2026-12-10",
+  "अभिजीत दिपके": "2026-12-10",
+  "crypto exchange binance": "2026-12-10",
+  "राष्ट्रपति पद की रेस में होने की अटकलों पर रजनीकांत क्या बोले": "2026-12-10",
+  "क्या भारत और बांग्लादेश के बीच गंगा के पानी को लेकर बढ़ेगी टेंशन?": "2026-12-10",
+  "हिमाचल में बर्फबारी, 4 इंच बर्फ जमी, कई सड़कें बंद: उत्तराखंड-हरियाणा में बारिश, up-राजस्थान में भी आसार; m...": "2026-12-10",
+  "डिप्टी nsa पवन कपूर होंगे नए विदेश सचिव, विक्रम मिस्री की जगह संभालेंगे कमान": "2026-12-10",
+  "दरगाह के अंदर फहरेगा झंडा या बाहर? तिरुपरनकुंद्रम पर sc में चल रही जोरदार बहस": "2026-12-10",
+  "iphone छिपाने से थी नाराज, गाजियाबाद में मंगेतर के साथ मिलकर बड़ी बहन का किया मर्डर; पेट्रोल डालकर जलाई लाश": "2026-12-10",
+  "dar-e-nijaat: 'एकदम फालतू है...' अमान गुज्जर की पहली बीवी जुलेखा ने बेला को दिया ऐसा 'फर्स्ट नाइट रिव्यू', वायरल हो गया सीन": "2026-12-10",
+  "189 मिलियन डॉलर के शेयर छोड़े, बोनस भी बंद... अब nvidia ceo को मिलेगी महज 1 डॉलर सैलरी": "2026-12-10",
+  "टाटा संस ipo में क्या होगा, कौन बेचेगा शेयर और किसके पास कितना हिस्सा? rbi को इस हफ्ते मिल जाएगा पूरा प्लान": "2026-12-10",
+  "2026 में इंटरनेट से मची सबसे बड़ी खलबली, microsoft ने तोड़ा आउटेज का रिकॉर्ड": "2026-12-10",
+  "विराट कोहली के पास महेला जयवर्धने और कुमार संगाकारा को पछाड़ने का मौका, तीसरे नंबर पर पहुंच जाएंगे": "2026-12-10",
+  "दिल्ली कैपिटल्स में जाते-जाते रह गए जायसवाल, इन 2 खिलाड़ियों के बदले ट्रेड": "2026-12-10",
+  "canada’s mark carney to skip indian pm modi’s rally in toronto": "2026-12-10"
  },
  "posts": [
   {
@@ -2163,6 +2184,22 @@
     "कुछ दावे पुष्ट नहीं हुए",
     "कुछ नाम/संक्षिप्त रूप स्रोतों से मेल नहीं खाते"
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "trend": "टाटा संस IPO में क्या होगा, कौन बेचेगा शेयर और किसके पास कितना हिस्सा? RBI को इस हफ्ते मिल जाएगा पूरा प्लान",
+   "title": "RBI ने टाटा सन्स को 11 दिसंबर तक IPO योजना भेजने को कहा",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/tata-sons-ipo-plan-rbi-deadline.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-10",
+   "trend": "राष्ट्रपति पद की रेस में होने की अटकलों पर रजनीकांत क्या बोले",
+   "title": "राजीनिकांत ने राष्ट्रपति पद की अटकलों को झूठा कहा, शून्य सत्य",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/rajinikanth-denies-president-rumors.html",
+   "why": []
   }
  ],
  "photos": [
@@ -2326,7 +2363,7 @@
   "j5bRXs1iFy0",
   "YuQgNYku1M8"
  ],
- "groq_turn": 1,
+ "groq_turn": 2,
  "pending": {
   "1909424262175360882": {
    "article": {
@@ -3439,7 +3476,8 @@
   "भारत बनाम श्रीलंका",
   "Nifty 26000",
   "वांडलुर बाघ",
-  "Fed rate hike"
+  "Fed rate hike",
+  "टाटा संस IPO"
  ],
  "img_queue": [
   {
@@ -3619,6 +3657,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@d11db321c833f0579581ae56c2359552399d40a8/images/2026/12/akhilesh-yadav-24hr-ultimatum-1058.jpg",
    "post_id": "4292959184387746326",
    "title": "अखिलेश यादव ने 24 घंटे में फॉर्म‑9 बूथवार सूची और डुप्लीकेट वोटरों का हिसाब मांगा",
+   "date": "2026-12-10",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/tata-sons-ipo-plan-rbi-deadline-1235.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@bfce0ff7b3321107736da1fd11ecd7a1e2780999/images/2026/12/tata-sons-ipo-plan-rbi-deadline-1235.jpg",
+   "post_id": "3590390050352732712",
+   "title": "RBI ने टाटा सन्स को 11 दिसंबर तक IPO योजना भेजने को कहा",
+   "date": "2026-12-10",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/rajinikanth-denies-president-rumors-1235.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@9c1ddf8d3c0fc6d48fd40effe4e9e9d0569839e9/images/2026/12/rajinikanth-denies-president-rumors-1235.jpg",
+   "post_id": "4815006102645809114",
+   "title": "राजीनिकांत ने राष्ट्रपति पद की अटकलों को झूठा कहा, शून्य सत्य",
    "date": "2026-12-10",
    "done": ""
   }
