@@ -235,7 +235,17 @@
   "vaibhav sooryavanshi bihar captain: वैभव सूर्यवंशी को फ‍िर मिली एक और बड़ी जिम्मेदारी, अब व‍िजय हजारे ट्रॉफी में होंगे बिहार के कप्तान": "2026-12-10",
   "गौतम गंभीर के बयान पर बढ़ा विवाद, कपिल देव के बाद रवि शास्त्री ने भी दिया करारा जवाब": "2026-12-10",
   "भारत का रेड-बॉल अनुभव और साउथ अफ़्रीका की घरेलू मैदान पर वापसी की महत्वाकांक्षा": "2026-12-10",
-  "canada pm mark carney to skip modi rally in toronto": "2026-12-10"
+  "canada pm mark carney to skip modi rally in toronto": "2026-12-10",
+  "vandalur zoo tiger": "2026-12-10",
+  "laljit singh bhullar": "2026-12-10",
+  "aquarius horoscope today": "2026-12-10",
+  "incred ipo gmp": "2026-12-10",
+  "पंजाब के पूर्व कैबिनेट मंत्री लालजीत भुल्लर ने अमृतसर जेल में की खुदकुशी, मॉर्निंग वॉक के बाद उठाया खौफनाक कदम": "2026-12-10",
+  "कश्मीर में माइनस 8.5° तापमान, हिमाचल में आज से बर्फबारी: mp के चिड़ियाघर में हीटर लगे; पंजाब-छत्तीगढ़ में घ...": "2026-12-10",
+  "बाघ कब आदमखोर बन जाता है और यह बात कितनी सच है कि वह घास खाता है?": "2026-12-10",
+  "यूरोपीय संघ की कैबिनेट ने दी 'मदर ऑफ ऑल डील्स' को मंजूरी, 16 दिसंबर को भारत-ईयू fta पर साइन करेंगे पीएम मोदी": "2026-12-10",
+  "इसराइल में अति-रूढ़िवादी यहूदी पार्टियों का गठबंधन जो नेतन्याहू को सत्ता से बेदखल कर सकता है": "2026-12-10",
+  "कोलंबिया के राष्ट्रपति पर ड्रोन अटैक, मार्को रुबियो ने आतंकी हमला करार दिया": "2026-12-10"
  },
  "posts": [
   {
@@ -2102,6 +2112,22 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/fed-interest-rate-hike-2026.html",
    "why": []
+  },
+  {
+   "date": "2026-12-10",
+   "trend": "laljit singh bhullar",
+   "title": "",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/laljit-singh-bhullar-jail-suicide.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-10",
+   "trend": "पंजाब के पूर्व कैबिनेट मंत्री लालजीत भुल्लर ने अमृतसर जेल में की खुदकुशी, मॉर्निंग वॉक के बाद उठाया खौफनाक कदम",
+   "title": "लालजीत सिंह भुल्लर की अमृतसर सेंट्रल जेल में आत्महत्या, पुलिस ने पुष्टि की",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/laljit-bhullar-suicide-amritsar-jail.html",
+   "why": []
   }
  ],
  "photos": [
@@ -2265,7 +2291,7 @@
   "j5bRXs1iFy0",
   "YuQgNYku1M8"
  ],
- "groq_turn": 2,
+ "groq_turn": 3,
  "pending": {
   "1909424262175360882": {
    "article": {
@@ -3501,6 +3527,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@84787ade6ba4a32df9eef04bd8635515d023c791/images/2026/12/fed-interest-rate-hike-2026-0858.jpg",
    "post_id": "5013316653697523086",
    "title": "Fed ने ब्याज दर 25 बेसिस पॉइंट बढ़ाई, नई रेंज 4.00%-4.25%",
+   "date": "2026-12-10",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/laljit-singh-bhullar-jail-suicide-1038.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@7ff2c83a6ea6a458aa5c15ffb5ad08656b6878b7/images/2026/12/laljit-singh-bhullar-jail-suicide-1038.jpg",
+   "post_id": "7509463673403627996",
+   "title": "",
+   "date": "2026-12-10",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/laljit-bhullar-suicide-amritsar-jail-1038.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@c1f9b524dd1d43294f011f0835282754acd32943/images/2026/12/laljit-bhullar-suicide-amritsar-jail-1038.jpg",
+   "post_id": "4012298600588021732",
+   "title": "लालजीत सिंह भुल्लर की अमृतसर सेंट्रल जेल में आत्महत्या, पुलिस ने पुष्टि की",
    "date": "2026-12-10",
    "done": ""
   }
