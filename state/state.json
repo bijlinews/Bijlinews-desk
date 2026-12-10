@@ -199,7 +199,24 @@
   "कितने बजे शुरू होगा भारत बनाम श्रीलंका पहला वनडे, नोट कीजिए दोपहर का सही वक्त": "2026-12-09",
   "विदेशी खिलाड़ियों के लिए ipl अब पहली पसंद नहीं? मार्को जानसेन समेत कई बड़े नामों ने बनाई दूरी": "2026-12-09",
   "रवि शास्त्री ने फिर गौतम गंभीर पर कसा तंज, कहा - मुझसे कोई भी सवाल...": "2026-12-09",
-  "'show big heart': ncp(sp) mp urges bjp to make supriya sule maharashtra cm for supporting delimitation bill": "2026-12-09"
+  "'show big heart': ncp(sp) mp urges bjp to make supriya sule maharashtra cm for supporting delimitation bill": "2026-12-09",
+  "aus vs nz live": "2026-12-10",
+  "nz w vs ban w": "2026-12-10",
+  "vandalur": "2026-12-10",
+  "pm modi canada: कनाडा में कितने हो जाते हैं भारत के 1000 रुपये, pm मोदी करेंगे दौरा": "2026-12-10",
+  "चक्रवाती तूफ़ान 'कानी' के गंभीर रूप लेने के आसार, देश के इन हिस्सों में होगी भारी बारिश": "2026-12-10",
+  "'50 प्रतिशत सामान्य कोटे से ही मिले 10 फीसदी आरक्षण', ews को लेकर सुप्रीम कोर्ट की अहम टिप्पणी": "2026-12-10",
+  "rjd-कांग्रेस में कलह के बीच बड़ी खबर, मुकेश सहनी भी हो सकते हैं गठबंधन से अलग": "2026-12-10",
+  "खौफ में बॉलीवुड, 7 एक्टर्स ने मांगी बुलेटप्रूफ कार: टाइगर पर फायरिंग, धमकियों के बाद कितनी बदली अमिताभ, सलम...": "2026-12-10",
+  "दिनभर: पूरा दिन,पूरी ख़बर (dinbhar) akhilesh yadav के ram मंदिर जाने पर हंगामा क्यों?": "2026-12-10",
+  "आलोचना के बाद रेलवे ने बदला फैसला, वंदे भारत ट्रेनों में यात्रियों को मिलेगा meal opt out का ऑप्शन": "2026-12-10",
+  "g20 समिट में भारत-us ट्रेड डील का नहीं होगा ऐलान, रुबियो ने बताया कितनी आगे बढ़ी बातचीत": "2026-12-10",
+  "राजस्थान: फर्जी डिग्री से 33 साल नौकरी, सेवानिवृत्ति से सात दिन पहले बर्खास्त; अब गिरफ्तार": "2026-12-10",
+  "खाने में कॉकरोच, एक्सपायर्ड सामान और गंदगी... पुणे में 9 फूड आउटलेट पर fda का एक्शन": "2026-12-10",
+  "पहले अल-फैसलियाह अब किंगडम टावर... सऊदी की शान पर मिसाइलें दाग रहे हैं हूती विद्रोही": "2026-12-10",
+  "इजरायल में बड़ा सियासी उलटफेर, नेतन्याहू के दोस्त ने मिलाया आइजेनकोट से हाथ,": "2026-12-10",
+  "जर्मनी में 81 बरस बाद जागा नाजियों का 'जिन्न', घोर दक्षिणपंथी पार्टी के हाथ में राज्य की सत्ता": "2026-12-10",
+  "फेड की ब्याज दर वृद्धि और आगे सख्ती की उम्मीद से सोने में गिरावट": "2026-12-10"
  },
  "posts": [
   {
@@ -2034,6 +2051,22 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/sule-cm-demand-maharashtra.html",
    "why": []
+  },
+  {
+   "date": "2026-12-10",
+   "trend": "पहले अल-फैसलियाह अब किंगडम टावर... सऊदी की शान पर मिसाइलें दाग रहे हैं हूती विद्रोही",
+   "title": "हौथी की मिसाइल ने किंगडम टावर पर दागी, 13 घायल",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/houthi-missile-kingdom-tower-attack.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-10",
+   "trend": "vandalur",
+   "title": "वंडलुर के रेस्क्यू सेंटर से बाघ भाग गया, छह गांवों में अलर्ट",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/vandalur-tiger-escape-tamil-nadu.html",
+   "why": []
   }
  ],
  "photos": [
@@ -2194,9 +2227,10 @@
   "5477L9Z5eqI",
   "O6iN5l1cIwE",
   "QQTIW_90qWk",
-  "j5bRXs1iFy0"
+  "j5bRXs1iFy0",
+  "YuQgNYku1M8"
  ],
- "groq_turn": 3,
+ "groq_turn": 1,
  "pending": {
   "1909424262175360882": {
    "article": {
@@ -3282,7 +3316,8 @@
   "IPL 2027 ऑक्शन",
   "चक्रवात कानी",
   "भारत बनाम श्रीलंका",
-  "Nifty 26000"
+  "Nifty 26000",
+  "वांडलुर बाघ"
  ],
  "img_queue": [
   {
@@ -3400,6 +3435,22 @@
    "date": "2026-12-09",
    "done": "2026-12-10",
    "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgl-oeiTLKebeSA8BYkMxgtomaMKZ25Xbj7ti6whzeRDZUnBFHk59mSWseibobEfCV0LJRklGxi_T1RCELaE9uaPKPQC40eoCFojf2CfQxUk39Dp4LAsh4YK4BLbl94huA3CqeeuUA-zBoQT_wBYkr_X645F4nehbDUjwVdkWrY_7JQCqyCgZayyzYZ9g5i/s1600/sule-cm-demand-maharashtra-1252.jpg"
+  },
+  {
+   "file": "images/2026/12/houthi-missile-kingdom-tower-attack-0839.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@181565f7bfc0caa927d3ba485d20492f198cfb71/images/2026/12/houthi-missile-kingdom-tower-attack-0839.jpg",
+   "post_id": "8016743855682635758",
+   "title": "हौथी की मिसाइल ने किंगडम टावर पर दागी, 13 घायल",
+   "date": "2026-12-10",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/vandalur-tiger-escape-tamil-nadu-0839.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@e8a6d4ec249294bfaac1914c2d86059bb83ef197/images/2026/12/vandalur-tiger-escape-tamil-nadu-0839.jpg",
+   "post_id": "1221722324286912004",
+   "title": "वंडलुर के रेस्क्यू सेंटर से बाघ भाग गया, छह गांवों में अलर्ट",
+   "date": "2026-12-10",
+   "done": ""
   }
  ]
 }
