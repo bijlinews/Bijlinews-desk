@@ -355,7 +355,23 @@
   "differences in india bloc: congress eyes rjd, ncp(sp) exit; cpi(m) pushes for unity | india news": "2026-12-11",
   "‘move aside or i’ll run you over’: son of woman killed in delhi road rage recounts horror | india news": "2026-12-11",
   "alliance with rjd tottering, bihar congress leader meets prashant kishor": "2026-12-11",
-  "‘pakistan should be next’: nigel farage backs uk’s eritrea visa suspension, demands wider action": "2026-12-11"
+  "‘pakistan should be next’: nigel farage backs uk’s eritrea visa suspension, demands wider action": "2026-12-11",
+  "सोना चांदी का भाव": "2026-12-11",
+  "चाँदी": "2026-12-11",
+  "bcci defuses tensions gautam gambhir": "2026-12-11",
+  "हवामान": "2026-12-11",
+  "rahul gandhi": "2026-12-11",
+  "priyanka gandhi": "2026-12-11",
+  "escaped vandalur tiger spotted inside forest on day 6; search operation to resume with kumki elephants": "2026-12-11",
+  "ganga: india-bangladesh water treaty set to expire with no deal in sight": "2026-12-11",
+  "modi heads to europe, canada for mega trade deals under trump tariff shadow": "2026-12-11",
+  "christian, muslim leaders in karnataka welcome repeal of anti-conversion law": "2026-12-11",
+  "'alexa, play ... ': cm vijay dozes off at nobel event; eps takes musical dig at tvk chief": "2026-12-11",
+  "thai pm anutin charnvirakul survives no-confidence vote": "2026-12-11",
+  "us house backs resolution to end iran war, four republicans break ranks": "2026-12-11",
+  "sam altman, world leaders' passport data exposed in security flaws across 6 countries": "2026-12-11",
+  "trump says us will extend trade truce with china": "2026-12-11",
+  "nvidia shares fall as jensen huang faces fresh scrutiny over ai chip smuggling to china": "2026-12-11"
  },
  "posts": [
   {
@@ -2362,6 +2378,22 @@
     "fact-check FIX",
     "कुछ दावे पुष्ट नहीं हुए"
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "trend": "चाँदी",
+   "title": "फेडरल रिज़र्व ने 0.25% बढ़ोतरी की, विश्व में चाँदी की कीमत गिर गई",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/us-rate-hike-silver-price-drop.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-11",
+   "trend": "Ganga: India-Bangladesh water treaty set to expire with no deal in sight",
+   "title": "गंगा जल समझौता 12 दिसंबर 2026 को समाप्त, नवीनीकरण का कोई संकेत नहीं",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/ganga-water-treaty-expiry.html",
+   "why": []
   }
  ],
  "photos": [
@@ -2526,7 +2558,7 @@
   "YuQgNYku1M8",
   "xf5Qn2-GaJQ"
  ],
- "groq_turn": 1,
+ "groq_turn": 2,
  "pending": {
   "8575103455974764879": {
    "article": {
@@ -3542,7 +3574,8 @@
   "भारत-EU व्यापार",
   "मोदी विदेश यात्रा",
   "शेयर बाजार गिरावट",
-  "हरमनप्रीत कौर टेस्ट शतक"
+  "हरमनप्रीत कौर टेस्ट शतक",
+  "गंगा जल समझौता"
  ],
  "img_queue": [
   {
@@ -3828,6 +3861,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@ecd8341e3c1c477c0dc4050127533091e8e9bc4b/images/2026/12/burari-road-accident-saroj-rahul-1052.jpg",
    "post_id": "8699387131091865358",
    "title": "बुरारी रिंग रोड पर 60 साल की सारोज की मौत, 30 साल के राहुल को गिरफ्तार",
+   "date": "2026-12-11",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/us-rate-hike-silver-price-drop-1231.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@9335875f5fb3e2e6e00733fc35a34be65409b44d/images/2026/12/us-rate-hike-silver-price-drop-1231.jpg",
+   "post_id": "2692556364093516775",
+   "title": "फेडरल रिज़र्व ने 0.25% बढ़ोतरी की, विश्व में चाँदी की कीमत गिर गई",
+   "date": "2026-12-11",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/ganga-water-treaty-expiry-1231.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@dce2b9cea7221b1c4c78ac873cd34844f88aaa2e/images/2026/12/ganga-water-treaty-expiry-1231.jpg",
+   "post_id": "2069434064664777001",
+   "title": "गंगा जल समझौता 12 दिसंबर 2026 को समाप्त, नवीनीकरण का कोई संकेत नहीं",
    "date": "2026-12-11",
    "done": ""
   }
