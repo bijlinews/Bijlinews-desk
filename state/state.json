@@ -1,10 +1,5 @@
 {
  "seen": {
-  "தினகரன்": "2026-12-06",
-  "jackpot result": "2026-12-06",
-  "dhurandhar movie": "2026-12-06",
-  "shaik rasheed": "2026-12-06",
-  "safvan patel": "2026-12-06",
   "8th pay commission salary": "2026-12-07",
   "బంగారం": "2026-12-07",
   "hang seng index": "2026-12-07",
@@ -2399,200 +2394,6 @@
  ],
  "groq_turn": 3,
  "pending": {
-  "1909424262175360882": {
-   "article": {
-    "title_hi": "Sensex 500 अंक गिरा, Nifty भी गिरावट, आज EAS परीक्षण सफल",
-    "slug_en": "stock-market-drop-eas-test",
-    "summary": [
-     "Sensex ने 500.38 अंक गिरकर 82,031.81 पर बंद किया, Nifty भी गिरा।",
-     "आज राष्ट्रीय आपातकालीन अलर्ट सिस्टम का परीक्षण हुआ और सफल रहा।",
-     "स्पॉट गोल्ड 3.2% गिरकर $3,726.19 प्रति औंस हो गया।"
-    ],
-    "key_numbers": [
-     {
-      "value": "500.38 अंक",
-      "label": "Sensex गिरावट"
-     },
-     {
-      "value": "82,031.81",
-      "label": "Sensex बंद मूल्य"
-     },
-     {
-      "value": "$3,726.19",
-      "label": "स्पॉट गोल्ड कीमत"
-     }
-    ],
-    "_photo": {
-     "id": "N__BnvQ_w18",
-     "url": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8M3x8c3RvY2slMjBtYXJrZXQlMjBhbGVydCUyMHN5c3RlbXxlbnwxfDB8fHwxNzk1MDYyMjgyfDA&ixlib=rb-4.1.0&w=1200&h=675&fit=crop&crop=entropy&q=80&fm=jpg",
-     "raw": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8M3x8c3RvY2slMjBtYXJrZXQlMjBhbGVydCUyMHN5c3RlbXxlbnwxfDB8fHwxNzk1MDYyMjgyfDA&ixlib=rb-4.1.0",
-     "credit_name": "Nick Chong",
-     "credit_url": "https://unsplash.com/@nick604?utm_source=bijlinews&utm_medium=referral",
-     "unsplash_url": "https://unsplash.com/?utm_source=bijlinews&utm_medium=referral"
-    }
-   },
-   "section": "शेयर बाजार",
-   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@bced64d3a317385c3d6a35829e2c48206155af89/images/2026/11/stock-market-drop-eas-test-0952.jpg",
-   "date": "2026-11-19"
-  },
-  "5900016105810430732": {
-   "article": {
-    "title_hi": "मजबूत डॉलर और कम मांग से सोने की कीमत में गिरावट",
-    "slug_en": "gold-price-falls-strong-dollar",
-    "summary": [
-     "सोने की कीमत 2% से अधिक गिर गई और एमसीएक्स पर 3000 रुपये से अधिक गिरा।",
-     "रिपोर्ट्स के मुताबिक मजबूत डॉलर और शादी का सीजन न शुरू होने से मांग घट रही है।",
-     "आगे सोने की कीमत में और गिरावट या स्थिरता देखी जा सकती है, क्योंकि लगातार छठे सत्र में सस्ता हुआ।"
-    ],
-    "key_numbers": [
-     {
-      "value": "₹1,35,800",
-      "label": "24 कैरेट सोने का भाव 10 ग्राम पर"
-     },
-     {
-      "value": "2%",
-      "label": "कीमत गिरावट"
-     },
-     {
-      "value": "3000 रुपये",
-      "label": "एमसीएक्स पर गिरावट"
-     }
-    ],
-    "_photo": {
-     "id": "bN3KYPiAd8k",
-     "url": "https://images.unsplash.com/photo-1624365169364-0640dd10e180?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8Mnx8Z29sZCUyMG1hcmtldHxlbnwxfDB8fHwxNzk1MDY2MTg5fDA&ixlib=rb-4.1.0&w=1200&h=675&fit=crop&crop=entropy&q=80&fm=jpg",
-     "raw": "https://images.unsplash.com/photo-1624365169364-0640dd10e180?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8Mnx8Z29sZCUyMG1hcmtldHxlbnwxfDB8fHwxNzk1MDY2MTg5fDA&ixlib=rb-4.1.0",
-     "credit_name": "Zlaťáky.cz",
-     "credit_url": "https://unsplash.com/@zlataky?utm_source=bijlinews&utm_medium=referral",
-     "unsplash_url": "https://unsplash.com/?utm_source=bijlinews&utm_medium=referral"
-    }
-   },
-   "section": "बिजनेस",
-   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@87b07747f73c18e2bf5dfc94359c47849224130d/images/2026/11/gold-price-falls-strong-dollar-1059.jpg",
-   "date": "2026-11-19"
-  },
-  "6290255797830234366": {
-   "article": {
-    "title_hi": "चक्रवात अकवां का टकराव गुपालपुर (ओडिशा) के पास 20 नवंबर को, बड़े निकासी कार्य",
-    "slug_en": "cyclone-akvan-odisha-landfall",
-    "summary": [
-     "चक्रवात अकवां का अनुमानित टकराव गुपालपुर (ओडिशा) के पास 20 नवंबर को हुआ।",
-     "प्राधिकरणों ने यात्रा सलाह और अलर्ट जारी किए, कई जिलों में भारी बारिश और तेज़ हवाओं की आशंका है।",
-     "ओडिशा में 1 लाख से अधिक लोग सुरक्षित स्थानों पर शिफ्ट किए गए, स्कूल बंद, ट्रेन रद्द और समुद्री तट क्षरण की स्थिति है।"
-    ],
-    "key_numbers": [
-     {
-      "value": "1 लाख",
-      "label": "सुरक्षित स्थानों पर शिफ्ट किए गए लोग"
-     },
-     {
-      "value": "90‑100 किमी/घंटा",
-      "label": "हवा की गति सीमा"
-     }
-    ],
-    "_photo": {
-     "id": "3tk-1pXqruo",
-     "url": "https://images.unsplash.com/photo-1722698732767-4334a16076e1?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8MXx8Y3ljbG9uZSUyMGNvYXN0JTIwSW5kaWF8ZW58MXwwfHx8MTc5NTA5NTg3NXww&ixlib=rb-4.1.0&w=1200&h=675&fit=crop&crop=entropy&q=80&fm=jpg",
-     "raw": "https://images.unsplash.com/photo-1722698732767-4334a16076e1?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8MXx8Y3ljbG9uZSUyMGNvYXN0JTIwSW5kaWF8ZW58MXwwfHx8MTc5NTA5NTg3NXww&ixlib=rb-4.1.0",
-     "credit_name": "Ashish AB",
-     "credit_url": "https://unsplash.com/@true_reflection_s?utm_source=bijlinews&utm_medium=referral",
-     "unsplash_url": "https://unsplash.com/?utm_source=bijlinews&utm_medium=referral"
-    }
-   },
-   "section": "भारत",
-   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@2528deda0e1b6a55ac92922b492ba852d355e3bd/images/2026/11/cyclone-akvan-odisha-landfall-1913.jpg",
-   "date": "2026-11-19"
-  },
-  "6369230662358632230": {
-   "article": {
-    "title_hi": "छत्तीसगढ़ में चार IAS अधिकारियों की पदोन्नति, सुबोध सिंह और निहारिका बारिक को नई जिम्मेदारियाँ",
-    "slug_en": "chhattisgarh-ias-promotion",
-    "summary": [
-     "चार IAS अधिकारियों को पदोन्नति मिली।",
-     "सुबोध सिंह और निहारिका बारिक को प्रमुख पदों पर नियुक्त किया गया।"
-    ],
-    "key_numbers": [
-     {
-      "value": "4",
-      "label": "पदोन्नत IAS अधिकारी"
-     },
-     {
-      "value": "1997",
-      "label": "बैच वर्ष"
-     }
-    ],
-    "_photo": {
-     "id": "XU93D-JThyE",
-     "url": "https://images.unsplash.com/photo-1570941144223-7e4f5d0624ee?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8MXx8Z292ZXJubWVudCUyMGNlcmVtb255JTIwYnVpbGRpbmd8ZW58MXwwfHx8MTc5NTEwNTcyOXww&ixlib=rb-4.1.0&w=1200&h=675&fit=crop&crop=entropy&q=80&fm=jpg",
-     "raw": "https://images.unsplash.com/photo-1570941144223-7e4f5d0624ee?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8MXx8Z292ZXJubWVudCUyMGNlcmVtb255JTIwYnVpbGRpbmd8ZW58MXwwfHx8MTc5NTEwNTcyOXww&ixlib=rb-4.1.0",
-     "credit_name": "Alejandro Barba",
-     "credit_url": "https://unsplash.com/@albrb?utm_source=bijlinews&utm_medium=referral",
-     "unsplash_url": "https://unsplash.com/?utm_source=bijlinews&utm_medium=referral"
-    }
-   },
-   "section": "भारत",
-   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@b98895f38e61f56cd6432cb71b0e6d23df8731a4/images/2026/11/chhattisgarh-ias-promotion-2153.jpg",
-   "date": "2026-11-19"
-  },
-  "3069311059369707016": {
-   "article": {
-    "title_hi": "गोरखपुर में 14 साल के छात्र की मौत, योगी ने 5 लाख सहायता की घोषणा",
-    "slug_en": "gorakhpur-boy-death-yogi-aid",
-    "summary": [
-     "गोरखपुर में 14 साल के छात्र की एक्सकेवेटर से टकराव से मौत",
-     "माँ ने अखिलेश यादव को जिम्मेदार ठहराया, योगी ने इसे निर्मरम हत्या कहा",
-     "योगी ने परिवार को 5 लाख रुपये की सहायता की घोषणा की और कड़ी सजा की बात की"
-    ],
-    "key_numbers": [
-     {
-      "value": "14",
-      "label": "वर्ष की आयु"
-     },
-     {
-      "value": "5 लाख रुपये",
-      "label": "परिवार को सहायता राशि"
-     }
-    ],
-    "_photo": {
-     "id": "eKY6_9W_iqY",
-     "url": "https://images.unsplash.com/photo-1575281923032-f40d94ef6160?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8MXx8Y29uc3RydWN0aW9uJTIwc2l0ZSUyMGFjY2lkZW50fGVufDF8MHx8fDE3OTUxMTE5MTZ8MA&ixlib=rb-4.1.0&w=1200&h=675&fit=crop&crop=entropy&q=80&fm=jpg",
-     "raw": "https://images.unsplash.com/photo-1575281923032-f40d94ef6160?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8MXx8Y29uc3RydWN0aW9uJTIwc2l0ZSUyMGFjY2lkZW50fGVufDF8MHx8fDE3OTUxMTE5MTZ8MA&ixlib=rb-4.1.0",
-     "credit_name": "Troy Mortier",
-     "credit_url": "https://unsplash.com/@troyscanon?utm_source=bijlinews&utm_medium=referral",
-     "unsplash_url": "https://unsplash.com/?utm_source=bijlinews&utm_medium=referral"
-    }
-   },
-   "section": "भारत",
-   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@4bd88adfee5fa6327bbe06b492839cffe72a1154/images/2026/11/gorakhpur-boy-death-yogi-aid-2341.jpg",
-   "date": "2026-11-19"
-  },
-  "1354637336392478522": {
-   "article": {
-    "title_hi": "सोरोज बरजतिया की नई फिल्म 'येह प्रेम मोल लिया' का ट्रेलर रिलीज",
-    "slug_en": "sooraj-barjatya-yeh-prem-mol-liya-trailer",
-    "summary": [
-     "सोरोज बरजतिया ने 'येह प्रेम मोल लिया' की घोषणा की, जिसमें आयुष्मान खुराना और शार्वरी हैं।",
-     "फिल्म पारंपरिक मूल्यों के साथ प्रगतिशील रिश्ते दिखाती है और पारिवारिक मनोरंजन लाने की कोशिश कर रही है।"
-    ],
-    "key_numbers": [
-     {
-      "value": "30-दिन",
-      "label": "शूट की अवधि"
-     }
-    ],
-    "_photo": {
-     "id": "M6we0b1vruE",
-     "url": "https://images.unsplash.com/photo-1659352787906-f809a3b9e86e?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8MXx8aW5kaWFuJTIwZmFtaWx5JTIwZHJhbWElMjBmaWxtJTIwc2V0fGVufDF8MHx8fDE3OTUxMTIwNDl8MA&ixlib=rb-4.1.0&w=1200&h=675&fit=crop&crop=entropy&q=80&fm=jpg",
-     "raw": "https://images.unsplash.com/photo-1659352787906-f809a3b9e86e?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8MXx8aW5kaWFuJTIwZmFtaWx5JTIwZHJhbWElMjBmaWxtJTIwc2V0fGVufDF8MHx8fDE3OTUxMTIwNDl8MA&ixlib=rb-4.1.0",
-     "credit_name": "Fotos",
-     "credit_url": "https://unsplash.com/@fotospk?utm_source=bijlinews&utm_medium=referral",
-     "unsplash_url": "https://unsplash.com/?utm_source=bijlinews&utm_medium=referral"
-    }
-   },
-   "section": "मनोरंजन",
-   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@bcb7afcb43fb1515bd4e84c478937901390478a9/images/2026/11/sooraj-barjatya-yeh-prem-mol-liya-trailer-2341.jpg",
-   "date": "2026-11-19"
-  },
   "8575103455974764879": {
    "article": {
     "title_hi": "हांगकांग ओपन में लक्ष्य सेन सेमीफ़ाइनल, राक्षीता क्वार्टरफ़ाइनल, श्रीकांत क्वार्टर में",
@@ -3637,7 +3438,8 @@
    "post_id": "8016743855682635758",
    "title": "हौथी की मिसाइल ने किंगडम टावर पर दागी, 13 घायल",
    "date": "2026-12-10",
-   "done": ""
+   "done": "2026-12-11",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEji0vut8Fasl9ZN4-NwGUrnPWULXqehqUIUIHaACdpZjlDMMlt4FG-A5twbFKtDsJIhevPyM4va-M7LpiohKH8wMFbJk1A3krddes7FVAZt_gDetH8RUq9lKpjoWML-l8-xFZHbGR1jn8VEiu-1ceDRdtYxpdr3NtqHZzzyn6Fr0IsfAiWozFjdpqC-BoDn/s1600/houthi-missile-kingdom-tower-attack-0839.jpg"
   },
   {
    "file": "images/2026/12/vandalur-tiger-escape-tamil-nadu-0839.jpg",
@@ -3645,7 +3447,8 @@
    "post_id": "1221722324286912004",
    "title": "वंडलुर के रेस्क्यू सेंटर से बाघ भाग गया, छह गांवों में अलर्ट",
    "date": "2026-12-10",
-   "done": ""
+   "done": "2026-12-11",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqEkrxc1N9WVqnpirKPW6qS68oQdvXlF7kI55nk_zBgFUcBOsgjnXfsehDK8qEYr3UjwRMBhdflwxDyOsc56K4z3cpWy52Dj1t3LdHijtcMVlfA3ZMnuyQy3OYgO1E021D9R6HZTD-T5Ipc-iZXCYRZcrqsx_J3NajiQ4VbVJMb7wJlap2pDmuIJyDLi4W/s1600/vandalur-tiger-escape-tamil-nadu-0839.jpg"
   },
   {
    "file": "images/2026/12/ews-reservation-general-category-0858.jpg",
@@ -3653,7 +3456,8 @@
    "post_id": "2413846499212009693",
    "title": "EWS का 10% कोटा 50% अनरिज़र्व्ड से निकाला, SC/ST/OBC को नहीं मिलेगा",
    "date": "2026-12-10",
-   "done": ""
+   "done": "2026-12-11",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirXz4JY3Eo9WEfT7FZcJD0czTE4Xomu0vn0rLtT4fnhIFeMChWecALlpCPxUzxW-53GtY_JevKXI0_QZnwkyHX7x2TftkcdVpTWgHFQ8-mIBsaO9xrLIw_QK95Hd2z22CdnNCyLKcQt6PMyjF-A9_pZU_RzkuIFCqY7duSnkQe88kTT-U3owNc69gvbD7V/s1600/ews-reservation-general-category-0858.jpg"
   },
   {
    "file": "images/2026/12/fed-interest-rate-hike-2026-0858.jpg",
@@ -3661,7 +3465,8 @@
    "post_id": "5013316653697523086",
    "title": "Fed ने ब्याज दर 25 बेसिस पॉइंट बढ़ाई, नई रेंज 4.00%-4.25%",
    "date": "2026-12-10",
-   "done": ""
+   "done": "2026-12-11",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYxz-3a6uuRC9ea7QDGqTFAmtNMGO085pZB-v5ArPt5BtEFDUr5fmXyn9mMoggWjv2yqrM37Xny-PD3CtSXRs1wGHRE7N5Ma0YxrKtYl3wL3yZRkmcBS3FNtjLJnq0y9UnPzP8KygG7MpenNYzP3X10B6wEbUlNN57TxTVAD82GhAiTlLFCPvYJXmQQAep/s1600/fed-interest-rate-hike-2026-0858.jpg"
   },
   {
    "file": "images/2026/12/laljit-singh-bhullar-jail-suicide-1038.jpg",
@@ -3669,7 +3474,7 @@
    "post_id": "7509463673403627996",
    "title": "",
    "date": "2026-12-10",
-   "done": ""
+   "done": "post deleted"
   },
   {
    "file": "images/2026/12/laljit-bhullar-suicide-amritsar-jail-1038.jpg",
@@ -3677,7 +3482,8 @@
    "post_id": "4012298600588021732",
    "title": "लालजीत सिंह भुल्लर की अमृतसर सेंट्रल जेल में आत्महत्या, पुलिस ने पुष्टि की",
    "date": "2026-12-10",
-   "done": ""
+   "done": "2026-12-11",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhr8n3lSCmjfCebhdeolm1ZMXPMeUdFFYMGcjpvVErplp-CHy_O4yZAcUH_amBIOh8g0EuSKMe9QKc7HoSiQIcpCOLLlBfX4ZH-HfqtQOMeXmuyI0XmSlwqhtlGbRvn9gu9GAfbTVz1gHnLBvl8DqELk5Smao15PNpb619A_Ys6ZCUEWcyzXH06RDBNlyC7/s1600/laljit-bhullar-suicide-amritsar-jail-1038.jpg"
   },
   {
    "file": "images/2026/12/ayodhya-sp-vehicles-vandalism-1058.jpg",
@@ -3685,7 +3491,8 @@
    "post_id": "3093775090987386258",
    "title": "अयोध्या में 8 दिसंबर को सपा कार्यकर्ताओं की गाड़ियों को तोड़फोड़, अखिलेश ने बीजेपी‑यूपी सरकार पर साज़िश का आरोप",
    "date": "2026-12-10",
-   "done": ""
+   "done": "2026-12-11",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiz3ahaqwnAmCzQXvRRAtCdrokdnqSNQl8iiYL-sRTY_ZndUNjvOvjp1GlG7aCiYfhdbtFBPVnc10lNki5cWo5QSYHaZ_bkUeCynVi3QC0b3oOy2TGva5cE-0f46s_mkeGvrAVbO-VN9LwGfB09iByjnUpAMdq3vFQf9_ueCXj4rtwuJYK_6e0Ykz6L_bIn/s1600/ayodhya-sp-vehicles-vandalism-1058.jpg"
   },
   {
    "file": "images/2026/12/akhilesh-yadav-24hr-ultimatum-1058.jpg",
@@ -3693,7 +3500,7 @@
    "post_id": "4292959184387746326",
    "title": "अखिलेश यादव ने 24 घंटे में फॉर्म‑9 बूथवार सूची और डुप्लीकेट वोटरों का हिसाब मांगा",
    "date": "2026-12-10",
-   "done": ""
+   "done": "post deleted"
   },
   {
    "file": "images/2026/12/tata-sons-ipo-plan-rbi-deadline-1235.jpg",
@@ -3701,7 +3508,8 @@
    "post_id": "3590390050352732712",
    "title": "RBI ने टाटा सन्स को 11 दिसंबर तक IPO योजना भेजने को कहा",
    "date": "2026-12-10",
-   "done": ""
+   "done": "2026-12-11",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBSyZS8pk7ZZpFbL-ZosmAzsTJjoslyZ_Lq4QLp_jYt18kIdNlFaaETeuRMjc1r19dT5ucwz3XV6eCq818rnAA8JFCopIosIPgb9CqXRleAEidgOX9h6vrnwRiPuczSEx_7HTHRoJw27Q-7NT0O0t4sxm7x2df_vtzflbdhRVjOVbqsO5_lbFWv34uzLuy/s1600/tata-sons-ipo-plan-rbi-deadline-1235.jpg"
   },
   {
    "file": "images/2026/12/rajinikanth-denies-president-rumors-1235.jpg",
@@ -3709,7 +3517,8 @@
    "post_id": "4815006102645809114",
    "title": "राजीनिकांत ने राष्ट्रपति पद की अटकलों को झूठा कहा, शून्य सत्य",
    "date": "2026-12-10",
-   "done": ""
+   "done": "2026-12-11",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh59AKkJql5ILKaEHuPmb6g0smTScwP9TCxMfW-tCibhkOYCA3a43X4Nt4Sc-j1WcfYdly3znhODCft_7dfF9Hp4HZMLvF8KdhbFtWI54pqon3mykTq4wYx4BZM1GSnSKSB0ZJk5CwU3t1PchAnch9UYuxkH0R2vG-Z2qzdKep-RxaXHYw3XfK-J-U7U8Ve/s1600/rajinikanth-denies-president-rumors-1235.jpg"
   },
   {
    "file": "images/2026/12/bjp-election-incharges-five-states-1255.jpg",
@@ -3717,7 +3526,8 @@
    "post_id": "2305020982710603455",
    "title": "BJP ने पाँच राज्यों के चुनाव प्रभारी घोषित, UP में भूपेंद्र यादव, पंजाब में सीआर पाटिल",
    "date": "2026-12-10",
-   "done": ""
+   "done": "2026-12-11",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-_xyYfRrywGhi18OG-JDO9KM0fSUQOSg9aI4uSwY3eCdwCo4fBKG0FyZzflq5ZFJp4S2tDryEx2HR8OgIQIPMGolEbRZdL3H4gltvr-HIe8nEct66rJSgKtBA8SJkdhLEqWaYM5M-erGDnQg6wOuRKU2XlQFixxkaKQupMeZjMYkvX1N285DUfCL2hrpa/s1600/bjp-election-incharges-five-states-1255.jpg"
   },
   {
    "file": "images/2026/12/kl-rahul-delhi-capitals-captain-1255.jpg",
@@ -3725,7 +3535,8 @@
    "post_id": "6435841124947580",
    "title": "KL राहुल बने दिल्ली कैपिटल्स के नए कप्तान, अक्सर पटेल ने पदत्याग किया",
    "date": "2026-12-10",
-   "done": ""
+   "done": "2026-12-11",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjMjIjnNwQLOu0NORMhmxVCQko40x1qvhuNaLBnrgp8Rh6baatMoF0Brrxd69LhQ-5CJvFdXnAn3_ywFj12Zhm_HC6zcaGaXmCUaobFVVpA42Yx011Zfe9DZ4czRW-fTsbZ6Xivkr69A9ZSwLqjFlbMcyRoxizJw_rgn_pIQAY8jwNDgY39TrDPbmgaDIHt/s1600/kl-rahul-delhi-capitals-captain-1255.jpg"
   }
  ]
 }
