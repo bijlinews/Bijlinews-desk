@@ -294,7 +294,19 @@
   "israel's eisenkot set to oust netanyahu after sealing deal with religious party": "2026-12-10",
   "'zero truth': rajinikanth shoots down presidential rumors": "2026-12-10",
   "popular educator khan sir injured in car crash in bihar's arrah district": "2026-12-10",
-  "ghaziabad woman holds sister down as fiance slits her throat, then burns body": "2026-12-10"
+  "ghaziabad woman holds sister down as fiance slits her throat, then burns body": "2026-12-10",
+  "nba": "2026-12-11",
+  "नेतन्याहू का शासन ख़त्म, गादी आइज़नकोट बने इसराइल के नए प्रधानमंत्री, पूर्व सेना प्रमुख कैसे पहुंचे इस पद तक?": "2026-12-11",
+  "प्राग में pm मोदी का भव्य स्वागत, भारत-चेक गणराज्य के घनिष्ठ संबंधों को दर्शाने के लिए गूंजा 'ये दोस्ती' गा": "2026-12-11",
+  "ख़ान सर सड़क हादसे में घायल, अब तक क्या पता है": "2026-12-11",
+  "भारत-यूरोप के बीच मदर ऑफ ऑल डील्स को मंजूरी: 90% सामान पर टैरिफ खत्म होगा; bmw-मर्सिडीज कारों की कीमतें आधी...": "2026-12-11",
+  "'rjd का साथ छोड़ना हमारी मजबूरी', कांग्रेस के बयान पर भड़की लालू की पार्टी, कहा- नुकसान तुम्हारा होगा!": "2026-12-11",
+  "'जिसकी लाठी उसकी भैंस का कानून चलेगा क्या?' नोबेल विजेता ने अमेरिका, रूस और चीन पर लगाया icc को कुचलने का आरोप": "2026-12-11",
+  "राफेल में लगेंगे 'मेड-इन-इंडिया' हथियार, फ्रांस की मंजूरी से 114 लड़ाकू विमानों की महाडील का रास्ता साफ": "2026-12-11",
+  "कृष्ण नगरी मथुरा से आज चुनावी शंखनाद करेंगे राहुल गांधी, रैली में 50 हजार लोगों की भीड़ जुटाने की तैयारी": "2026-12-11",
+  "केदारनाथ से कश्मीर तक बर्फबारी, अगले 24 घंटे भारी स्नोफॉल का अलर्ट; पहाड़ी रास्तों पर बढ़ी सतर्कता": "2026-12-11",
+  "'मॉस्को आएं, सेफ्टी की गारंटी मेरी, लेकिन मीटिंग की जगह नहीं चुन सकते', जेलेंस्की को पुतिन का मैसेज": "2026-12-11",
+  "पाकिस्तान पैसे लेकर बेचता है राष्ट्रीय पशु को मारने का परमिट! लाखों डॉलर देकर विदेशी कर रहे शिकार": "2026-12-11"
  },
  "posts": [
   {
@@ -2229,6 +2241,25 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/kl-rahul-delhi-capitals-captain.html",
    "why": []
+  },
+  {
+   "date": "2026-12-11",
+   "trend": "भारत-यूरोप के बीच मदर ऑफ ऑल डील्स को मंजूरी: 90% सामान पर टैरिफ खत्म होगा; BMW-मर्सिडीज कारों की कीमतें आधी...",
+   "title": "EU परिषद ने भारत‑EU मुक्त व्यापार समझौते को मंजूरी, 90% वस्तुओं पर टैरिफ घटेगा",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/india-eu-free-trade-agreement.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-11",
+   "trend": "प्राग में PM मोदी का भव्य स्वागत, भारत-चेक गणराज्य के घनिष्ठ संबंधों को दर्शाने के लिए गूंजा 'ये दोस्ती' गा",
+   "title": "प्राग में मोदी ने चार‑देशीय यात्रा की शुरुआत, 'ये दोस्ती' प्रस्तुत किया गया, जिसमें 45‑सदस्यीय चेक फ़िलहार्मोनिक ऑर्केस्ट्रा ने संगीत प्रदान किया",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए"
+   ]
   }
  ],
  "photos": [
@@ -2392,7 +2423,7 @@
   "j5bRXs1iFy0",
   "YuQgNYku1M8"
  ],
- "groq_turn": 3,
+ "groq_turn": 1,
  "pending": {
   "8575103455974764879": {
    "article": {
@@ -3295,10 +3326,42 @@
    "section": "भारत",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@d11db321c833f0579581ae56c2359552399d40a8/images/2026/12/akhilesh-yadav-24hr-ultimatum-1058.jpg",
    "date": "2026-12-10"
+  },
+  "4583538449174688980": {
+   "article": {
+    "title_hi": "प्राग में मोदी ने चार‑देशीय यात्रा की शुरुआत, 'ये दोस्ती' प्रस्तुत किया गया, जिसमें 45‑सदस्यीय चेक फ़िलहार्मोनिक ऑर्केस्ट्रा ने संगीत प्रदान किया",
+    "slug_en": "modi-prague-welcome-tour",
+    "summary": [
+     "मोदी ने प्राग में चार‑देशीय यात्रा की शुरुआत की और बॉलीवुड गीत ‘ये दोस्ती’ की प्रस्तुति हुई।",
+     "यह यात्रा द्विपक्षीय सहयोग को बढ़ाने के उद्देश्य से आठ‑दिन की है।"
+    ],
+    "key_numbers": [
+     {
+      "value": "45‑सदस्यीय",
+      "label": "सदस्यीय ऑर्केस्ट्रा"
+     },
+     {
+      "value": "आठ‑दिन",
+      "label": "यात्रा अवधि"
+     },
+     {
+      "value": "चार‑देशीय",
+      "label": "यात्रा का प्रकार"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "A press conference stage in a Prague conference hall with Indian and Czech flags flanking a microphone, and a seated orchestra in the background",
+     "alt_en": "A press conference stage in a Prague conference hall with Indian and Czech flags flanking a microphone, and a seated orchestra in the background"
+    }
+   },
+   "section": "भारत",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@4d0edbb4000cf83e9523ef8f9193e4e61025efe1/images/2026/12/modi-prague-welcome-tour-0835.jpg",
+   "date": "2026-12-11"
   }
  },
  "topics": [
-  "मोदी विदेश यात्रा",
   "AMCA प्रोजेक्ट",
   "दिल्ली क्रिकेट",
   "ऋषभ पंत",
@@ -3313,7 +3376,9 @@
   "वांडलुर बाघ",
   "Fed rate hike",
   "टाटा संस IPO",
-  "दिल्ली कैपिटल्स"
+  "दिल्ली कैपिटल्स",
+  "भारत-EU व्यापार",
+  "मोदी विदेश यात्रा"
  ],
  "img_queue": [
   {
@@ -3537,6 +3602,22 @@
    "date": "2026-12-10",
    "done": "2026-12-11",
    "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjMjIjnNwQLOu0NORMhmxVCQko40x1qvhuNaLBnrgp8Rh6baatMoF0Brrxd69LhQ-5CJvFdXnAn3_ywFj12Zhm_HC6zcaGaXmCUaobFVVpA42Yx011Zfe9DZ4czRW-fTsbZ6Xivkr69A9ZSwLqjFlbMcyRoxizJw_rgn_pIQAY8jwNDgY39TrDPbmgaDIHt/s1600/kl-rahul-delhi-capitals-captain-1255.jpg"
+  },
+  {
+   "file": "images/2026/12/india-eu-free-trade-agreement-0835.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@cf025c2644c6e93c96e472f7346782209b934f93/images/2026/12/india-eu-free-trade-agreement-0835.jpg",
+   "post_id": "1605028558632594831",
+   "title": "EU परिषद ने भारत‑EU मुक्त व्यापार समझौते को मंजूरी, 90% वस्तुओं पर टैरिफ घटेगा",
+   "date": "2026-12-11",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/modi-prague-welcome-tour-0835.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@4d0edbb4000cf83e9523ef8f9193e4e61025efe1/images/2026/12/modi-prague-welcome-tour-0835.jpg",
+   "post_id": "4583538449174688980",
+   "title": "प्राग में मोदी ने चार‑देशीय यात्रा की शुरुआत, 'ये दोस्ती' प्रस्तुत किया गया, जिसमें 45‑सदस्यीय चेक फ़िलहार्मोनिक ऑर्केस्ट्रा ने संगीत प्रदान किया",
+   "date": "2026-12-11",
+   "done": ""
   }
  ]
 }
