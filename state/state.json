@@ -321,7 +321,25 @@
   "qazi touqeer के लिए कश्मीर एकजुट! उमर अब्दुल्ला के बाद bjp नेता की अपील, मौलवियों से कही ये बात": "2026-12-11",
   "याशर पार्टी के नेता गादी आइज़नकोट बने इसराइल के नए प्रधानमंत्री, पीएम मोदी ने दी बधाई": "2026-12-11",
   "हरमनप्रीत कौर ने टेस्ट में जड़ा पहला शतक, तीनों फॉर्मेट में सेंचुरी लगाने वाली बनी सिर्फ दूसरी भारतीय महिला": "2026-12-11",
-  "भारत दौरे पर 15 दिन में 8 मैच खेलेगी श्रीलंका टीम, 13 दिसंबर को पहला मुकाबला जानें शेड्यूल": "2026-12-11"
+  "भारत दौरे पर 15 दिन में 8 मैच खेलेगी श्रीलंका टीम, 13 दिसंबर को पहला मुकाबला जानें शेड्यूल": "2026-12-11",
+  "குடும்ப அட்டை": "2026-12-11",
+  "gold rate today in chennai": "2026-12-11",
+  "పింఛను": "2026-12-11",
+  "trident share price": "2026-12-11",
+  "eternal share price": "2026-12-11",
+  "खान सर की गाड़ी का भयानक एक्सीडेंट, फॉर्च्यूनर बुरी तरह क्षतिग्रस्त; आंख और सिर में लगी गंभीर चोट": "2026-12-11",
+  "पीएम मोदी के कनाडा दौरे से वहां के ख़ालिस्तानी एक्टिविस्ट क्यों चिंतित हैं?": "2026-12-11",
+  "कांग्रेस का पंजाब, उत्तराखंड और उत्तर प्रदेश में चुनावी आगाज, 11 दिसंबर से राहुल गांधी करेंगे बड़ी रैलियां": "2026-12-11",
+  "चेन्नई: बाघ को पकड़ने के लिए लाए गए 'कुमकी' हाथी ने वन अधिकारी पर किया हमला, सर्च ऑपरेशन आज भी जारी": "2026-12-11",
+  "ब्रह्मोस से तेज 'ब्रह्मास्त्र' मिसाइल से कांपेंगे दुश्मन, 1 मिनट में 120 km की होगी रफ्तार": "2026-12-11",
+  "इब्राहिम अली खान ने ओरी को कहा 'इर्रेलेवेंट', सारा अली खान का छलका दर्द, अमृता सिंह से माफी की मांग पर भड़क": "2026-12-11",
+  "संजय लीला भंसाली की love and war का ट्रेलर देख भड़के यूजर्स, सोशल मीडिया पर आई मीम्स की बाढ़": "2026-12-11",
+  "रोहित-विराट को मिलेगी विदाई, श्रीलंका के खिलाफ बेंगलुरू में खेलेंगे आखिरी मैच!": "2026-12-11",
+  "श्रेयस ने श्रीलंका सीरीज से पहले प्रैक्टिस का वीडियो डाला: वनडे की उपकप्तानी छिनी थी, अब नंबर-4 बैटिंग पोजि...": "2026-12-11",
+  "सचिन तेंदुलकर के वर्ल्ड रिकॉर्ड पर खतरा, विराट कोहली ind vs sl सीरीज में रच सकते हैं इतिहास": "2026-12-11",
+  "world reacts as eisenkot ousts netanyahu as israeli pm": "2026-12-11",
+  "kumki operation to capture escaped tiger in vandalur put on hold until compound wall work is complete": "2026-12-11",
+  "higher wage rule for h-1bs clears white house review; indian workers to face tougher job market": "2026-12-11"
  },
  "posts": [
   {
@@ -2291,6 +2309,24 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/harmanpreet-kaur-test-century.html",
    "why": []
+  },
+  {
+   "date": "2026-12-11",
+   "trend": "रोहित-विराट को मिलेगी विदाई, श्रीलंका के खिलाफ बेंगलुरू में खेलेंगे आखिरी मैच!",
+   "title": "रोहित‑विराट का संभावित अंतिम ODI, बेंगलुरु में 15 दिसंबर को",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "trend": "खान सर की गाड़ी का भयानक एक्सीडेंट, फॉर्च्यूनर बुरी तरह क्षतिग्रस्त; आंख और सिर में लगी गंभीर चोट",
+   "title": "खान सर की टोयोटा फॉर्च्यूनर टर्रक से टकराई, गंभीर चोटें और गाड़ी बुरी तरह क्षतिग्रस्त",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/khan-sir-accident-fortuner-damage.html",
+   "why": []
   }
  ],
  "photos": [
@@ -2454,7 +2490,7 @@
   "j5bRXs1iFy0",
   "YuQgNYku1M8"
  ],
- "groq_turn": 2,
+ "groq_turn": 3,
  "pending": {
   "8575103455974764879": {
    "article": {
@@ -3390,6 +3426,35 @@
    "section": "भारत",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@4d0edbb4000cf83e9523ef8f9193e4e61025efe1/images/2026/12/modi-prague-welcome-tour-0835.jpg",
    "date": "2026-12-11"
+  },
+  "1815944697667510490": {
+   "article": {
+    "title_hi": "रोहित‑विराट का संभावित अंतिम ODI, बेंगलुरु में 15 दिसंबर को",
+    "slug_en": "rohit-virat-final-odi-bengaluru",
+    "summary": [
+     "KSCA दोनों खिलाड़ियों के लिए विशेष विदाई योजना बना रहा है",
+     "मैच के बाद दोनों की फिर से साथ खेलने की संभावना कम है"
+    ],
+    "key_numbers": [
+     {
+      "value": "14 दिसंबर",
+      "label": "KSCA समिति का निर्णय तिथि"
+     },
+     {
+      "value": "2025",
+      "label": "स्टेडियम हादसे का वर्ष"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "An empty cricket stadium in Bengaluru with the pitch and stands visible, conveying a farewell mood",
+     "alt_en": "An empty cricket stadium in Bengaluru with the pitch and stands visible, conveying a farewell mood"
+    }
+   },
+   "section": "खेल",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@19b59dee7b29173b0ea79f4df2597a386dca062b/images/2026/12/rohit-virat-final-odi-bengaluru-1031.jpg",
+   "date": "2026-12-11"
   }
  },
  "topics": [
@@ -3665,6 +3730,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@c926fb9316aec04e11492342e548137a89d426df/images/2026/12/harmanpreet-kaur-test-century-0853.jpg",
    "post_id": "3829996455552600090",
    "title": "हर्मनप्रीत कौर ने 180 गेंदों में लगाया पहला टेस्ट शतक, बनी दूसरी भारतीय महिला",
+   "date": "2026-12-11",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/rohit-virat-final-odi-bengaluru-1031.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@19b59dee7b29173b0ea79f4df2597a386dca062b/images/2026/12/rohit-virat-final-odi-bengaluru-1031.jpg",
+   "post_id": "1815944697667510490",
+   "title": "रोहित‑विराट का संभावित अंतिम ODI, बेंगलुरु में 15 दिसंबर को",
+   "date": "2026-12-11",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/khan-sir-accident-fortuner-damage-1031.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@262af6eccd66a4612dabb80451e18d781faf6a73/images/2026/12/khan-sir-accident-fortuner-damage-1031.jpg",
+   "post_id": "4349092309391665105",
+   "title": "खान सर की टोयोटा फॉर्च्यूनर टर्रक से टकराई, गंभीर चोटें और गाड़ी बुरी तरह क्षतिग्रस्त",
    "date": "2026-12-11",
    "done": ""
   }
