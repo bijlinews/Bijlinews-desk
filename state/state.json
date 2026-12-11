@@ -339,7 +339,23 @@
   "सचिन तेंदुलकर के वर्ल्ड रिकॉर्ड पर खतरा, विराट कोहली ind vs sl सीरीज में रच सकते हैं इतिहास": "2026-12-11",
   "world reacts as eisenkot ousts netanyahu as israeli pm": "2026-12-11",
   "kumki operation to capture escaped tiger in vandalur put on hold until compound wall work is complete": "2026-12-11",
-  "higher wage rule for h-1bs clears white house review; indian workers to face tougher job market": "2026-12-11"
+  "higher wage rule for h-1bs clears white house review; indian workers to face tougher job market": "2026-12-11",
+  "ચાંદી": "2026-12-11",
+  "जिलाधिकारी": "2026-12-11",
+  "बैंक": "2026-12-11",
+  "आदमखोर टाइगर cctv में छठी बार दिखा: तमिलनाडु के मंत्री का दावा- जंगल में ही मौजूद; छठे दिन भी तलाश जारी": "2026-12-11",
+  "दो लड़कों की मौत के लिए परिवारों ने चैटजीपीटी को ठहराया ज़िम्मेदार, डॉक्टरों ने एआई को लेकर दी चेतावनी": "2026-12-11",
+  "box office: ईठा 50 करोड़ के पार, जानें- मातृभूमि और रामायण की की कमाई": "2026-12-11",
+  "राहुल गांधी ने टाटा संस के मामले में कॉरपोरेट पर ख़ामोश रहने का लगाया आरोप": "2026-12-11",
+  "सुनील गावस्कर ने गौतम गंभीर पर ली चुटकी, बोले- खुश रहो गंभीर मत बनो": "2026-12-11",
+  "'राधे-राधे'... विराट कोहली का अंदाज देखिए, विशाखापत्तनम में तो बल्ले से लिखते हैं अलग कहानी": "2026-12-11",
+  "muslims to protest outside mosques on december 11 against sc verdict on flag hoisting at dargah": "2026-12-11",
+  "as canada welcomes indian pm modi, sikh activists say they feel abandoned": "2026-12-11",
+  "inside india newsletter: modi is turning trump’s trade war into trade deals for india": "2026-12-11",
+  "differences in india bloc: congress eyes rjd, ncp(sp) exit; cpi(m) pushes for unity | india news": "2026-12-11",
+  "‘move aside or i’ll run you over’: son of woman killed in delhi road rage recounts horror | india news": "2026-12-11",
+  "alliance with rjd tottering, bihar congress leader meets prashant kishor": "2026-12-11",
+  "‘pakistan should be next’: nigel farage backs uk’s eritrea visa suspension, demands wider action": "2026-12-11"
  },
  "posts": [
   {
@@ -2327,6 +2343,25 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/khan-sir-accident-fortuner-damage.html",
    "why": []
+  },
+  {
+   "date": "2026-12-11",
+   "trend": "दो लड़कों की मौत के लिए परिवारों ने चैटजीपीटी को ठहराया ज़िम्मेदार, डॉक्टरों ने एआई को लेकर दी चेतावनी",
+   "title": "परिवार ने 12 मई 2026 को OpenAI के खिलाफ व्रॉन्गफुल‑डैथ मुकदमा दायर किया",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/families-sue-openai-chatgpt.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-11",
+   "trend": "‘Move aside or I’ll run you over’: Son of woman killed in Delhi road rage recounts horror | India News",
+   "title": "बुरारी रिंग रोड पर 60 साल की सारोज की मौत, 30 साल के राहुल को गिरफ्तार",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए"
+   ]
   }
  ],
  "photos": [
@@ -2488,9 +2523,10 @@
   "O6iN5l1cIwE",
   "QQTIW_90qWk",
   "j5bRXs1iFy0",
-  "YuQgNYku1M8"
+  "YuQgNYku1M8",
+  "xf5Qn2-GaJQ"
  ],
- "groq_turn": 3,
+ "groq_turn": 1,
  "pending": {
   "8575103455974764879": {
    "article": {
@@ -3455,6 +3491,36 @@
    "section": "खेल",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@19b59dee7b29173b0ea79f4df2597a386dca062b/images/2026/12/rohit-virat-final-odi-bengaluru-1031.jpg",
    "date": "2026-12-11"
+  },
+  "8699387131091865358": {
+   "article": {
+    "title_hi": "बुरारी रिंग रोड पर 60 साल की सारोज की मौत, 30 साल के राहुल को गिरफ्तार",
+    "slug_en": "burari-road-accident-saroj-rahul",
+    "summary": [
+     "बुरारी रिंग रोड पर सारोज की कार और राहुल की वैगन R टकराई, फिर राहुल ने सारोज को सिर पर मार कर घायल किया, जिसके बाद उसकी मौत हो गई।",
+     "घटना के बाद मुआवजे को लेकर झगड़ा हुआ और राहुल के खिलाफ FIR दर्ज हुई।",
+     "राहुल को वज़ीराबाद के पास गिरफ्तार किया गया, उसकी गाड़ी जब्त की गई।"
+    ],
+    "key_numbers": [
+     {
+      "value": "60",
+      "label": "सारोज की उम्र"
+     },
+     {
+      "value": "30",
+      "label": "राहुल की उम्र"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "Police tape and a damaged car on Burari Ring Road in Delhi at dusk, with police vehicles parked nearby",
+     "alt_en": "Police tape and a damaged car on Burari Ring Road in Delhi at dusk, with police vehicles parked nearby"
+    }
+   },
+   "section": "भारत",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@ecd8341e3c1c477c0dc4050127533091e8e9bc4b/images/2026/12/burari-road-accident-saroj-rahul-1052.jpg",
+   "date": "2026-12-11"
   }
  },
  "topics": [
@@ -3746,6 +3812,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@262af6eccd66a4612dabb80451e18d781faf6a73/images/2026/12/khan-sir-accident-fortuner-damage-1031.jpg",
    "post_id": "4349092309391665105",
    "title": "खान सर की टोयोटा फॉर्च्यूनर टर्रक से टकराई, गंभीर चोटें और गाड़ी बुरी तरह क्षतिग्रस्त",
+   "date": "2026-12-11",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/families-sue-openai-chatgpt-1052.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@f2f352f696f2da64452be2fff235625aa73e4582/images/2026/12/families-sue-openai-chatgpt-1052.jpg",
+   "post_id": "301676363393657095",
+   "title": "परिवार ने 12 मई 2026 को OpenAI के खिलाफ व्रॉन्गफुल‑डैथ मुकदमा दायर किया",
+   "date": "2026-12-11",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/burari-road-accident-saroj-rahul-1052.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@ecd8341e3c1c477c0dc4050127533091e8e9bc4b/images/2026/12/burari-road-accident-saroj-rahul-1052.jpg",
+   "post_id": "8699387131091865358",
+   "title": "बुरारी रिंग रोड पर 60 साल की सारोज की मौत, 30 साल के राहुल को गिरफ्तार",
    "date": "2026-12-11",
    "done": ""
   }
