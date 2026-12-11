@@ -371,7 +371,22 @@
   "us house backs resolution to end iran war, four republicans break ranks": "2026-12-11",
   "sam altman, world leaders' passport data exposed in security flaws across 6 countries": "2026-12-11",
   "trump says us will extend trade truce with china": "2026-12-11",
-  "nvidia shares fall as jensen huang faces fresh scrutiny over ai chip smuggling to china": "2026-12-11"
+  "nvidia shares fall as jensen huang faces fresh scrutiny over ai chip smuggling to china": "2026-12-11",
+  "kospi": "2026-12-11",
+  "integris medtech nse": "2026-12-11",
+  "रिपोर्ट- bcci ने गंभीर को फटकार लगाई: कोहली को चुप रहने की सलाह दी; कोच ने गावस्कर-शास्त्री पर बयान दिया था": "2026-12-11",
+  "नेतन्याहू युग का अंत, आइज़नकोट बने इसराइल के नए पीएम": "2026-12-11",
+  "cm योगी आज यूपी की महिलाओं को देंगे खास 'तोहफा', सीएम कमल योजना की करेंगे शुरूआत": "2026-12-11",
+  "खान सर का भीषण एक्सीडेंट, चकनाचूर हो गई कार... आंख में लगी चोट, इलाज के लिए पटना लाए गए": "2026-12-11",
+  "चेन्नई: ट्रैंक्विलाइज़र लगने के बाद फरार हुआ बाघ, पकड़ने की कोशिश जारी": "2026-12-11",
+  "हिमाचल के किन्नौर और स्पीति में बर्फबारी से लौटी रौनक, लोसर के जश्न में कुदरत ने लगाए चार चांद": "2026-12-11",
+  "संभल में नमाज के ऐलान से पीछे हटे ओवैसी, अखिलेश यादव की मंदिर दर्शन की तारीख बदलने का असर?": "2026-12-11",
+  "क्यों कहा जा रहा है 2027 होगा इतिहास के सबसे घटिया सालों में से एक? ये दिया जा रहा लॉजिक": "2026-12-11",
+  "मंजूरी के 180 दिन में ipo... टाटा संस ने rbi को दिया भरोसा, लेकिन राह में ये 3 अड़चनें": "2026-12-11",
+  "दूध पीते विलेन ज्यादा डरावने क्यों लगते हैं? सिनेमा में मासूमियत और क्रूरता का खेल": "2026-12-11",
+  "sai durgha tej married: चिरंजीवी के भांजे साई दुर्गा तेज ने की शादी, दुल्हन को मंडप पर किया kiss, पहुंचे अल्लू अर्जुन-राम चरण": "2026-12-11",
+  "गुलशन देवैया ने एक्स वाइफ से की दोबारा शादी, 6 साल पहले हुआ था तलाक": "2026-12-11",
+  "डी. गुकेश नहीं बचा पाए अपना खिताब, जावोखिर सिंदारोव ने एक बाजी बाकी रहते जीती वर्ल्ड चेस चैम्पियनशिप": "2026-12-11"
  },
  "posts": [
   {
@@ -2394,6 +2409,22 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/ganga-water-treaty-expiry.html",
    "why": []
+  },
+  {
+   "date": "2026-12-11",
+   "trend": "रिपोर्ट- BCCI ने गंभीर को फटकार लगाई: कोहली को चुप रहने की सलाह दी; कोच ने गावस्कर-शास्त्री पर बयान दिया था",
+   "title": "BCCI ने विराट कोहली को सार्वजनिक टिप्पणी न करने की सलाह दी, गंभीर के बयानों पर माफी माँगी",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/bcci-advises-kohli-stay-silent.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-11",
+   "trend": "खान सर का भीषण एक्सीडेंट, चकनाचूर हो गई कार... आंख में लगी चोट, इलाज के लिए पटना लाए गए",
+   "title": "खान सर की टोल प्लाज़ा के पास टकराव, सिर‑आँख में चोट, सर्जरी के लिए दिल्ली भेजे गए",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/khan-sir-accident-patna-transfer.html",
+   "why": []
   }
  ],
  "photos": [
@@ -2558,7 +2589,7 @@
   "YuQgNYku1M8",
   "xf5Qn2-GaJQ"
  ],
- "groq_turn": 2,
+ "groq_turn": 3,
  "pending": {
   "8575103455974764879": {
    "article": {
@@ -3575,7 +3606,8 @@
   "मोदी विदेश यात्रा",
   "शेयर बाजार गिरावट",
   "हरमनप्रीत कौर टेस्ट शतक",
-  "गंगा जल समझौता"
+  "गंगा जल समझौता",
+  "गौतम गंभीर"
  ],
  "img_queue": [
   {
@@ -3877,6 +3909,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@dce2b9cea7221b1c4c78ac873cd34844f88aaa2e/images/2026/12/ganga-water-treaty-expiry-1231.jpg",
    "post_id": "2069434064664777001",
    "title": "गंगा जल समझौता 12 दिसंबर 2026 को समाप्त, नवीनीकरण का कोई संकेत नहीं",
+   "date": "2026-12-11",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/bcci-advises-kohli-stay-silent-1250.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@3a33cf7ce269ea911fa5aa9d2d52ab8ccaa8f547/images/2026/12/bcci-advises-kohli-stay-silent-1250.jpg",
+   "post_id": "1338457943217488484",
+   "title": "BCCI ने विराट कोहली को सार्वजनिक टिप्पणी न करने की सलाह दी, गंभीर के बयानों पर माफी माँगी",
+   "date": "2026-12-11",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/khan-sir-accident-patna-transfer-1250.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@cd49dcba350d7ca5b02eb7953a4b3b9703035e75/images/2026/12/khan-sir-accident-patna-transfer-1250.jpg",
+   "post_id": "4167588386036097336",
+   "title": "खान सर की टोल प्लाज़ा के पास टकराव, सिर‑आँख में चोट, सर्जरी के लिए दिल्ली भेजे गए",
    "date": "2026-12-11",
    "done": ""
   }
