@@ -447,7 +447,24 @@
   "\"too many mlas\", a new delimitation worry: why flat 50% increase in assembly seats is troubling some states": "2026-12-12",
   "us congress passes funding bill to avert christmas shutdown": "2026-12-12",
   "india news: us raises h-1b visa wage requirements, indian professionals likely to be affected": "2026-12-12",
-  "iran's oil trade faces a fresh wave of u.s. sanctions": "2026-12-12"
+  "iran's oil trade faces a fresh wave of u.s. sanctions": "2026-12-12",
+  "மு. க. ஸ்டாலின்": "2026-12-12",
+  "gold price silver price": "2026-12-12",
+  "बॉक्स ऑफिस रिपोर्ट": "2026-12-12",
+  "टोरंटो में pm मोदी ने गिनवाईं बड़ी उपलब्धियां, कहा- '2047 तक भारत विकसित देश बन जाएगा'": "2026-12-12",
+  "इसराइल: सत्ता गंवाने के फ़ौरन बाद वापसी की योजना बनाने वाले नेतन्याहू का अब क्या होगा?": "2026-12-12",
+  "भारत वाली पगड़ी और pm मोदी के गिफ्ट वाली पोशाक पहनकर मिले आंद्रेज बाबिश, बोले- मैं": "2026-12-12",
+  "महाराष्ट्र के छत्रपति संभाजीनगर में नाइट्रिक एसिड का रिसाव, 5 मजदूरों की मौत": "2026-12-12",
+  "हैदराबाद: स्कूल में लेट पहुंचने पर जानलेवा सजा! टीचर ने लगवाई उठक-बैठक, 10वीं के छात्र की मौत": "2026-12-12",
+  "लड़कियों को स्कूटी बांटने का योगी सरकार का बड़ा प्लान, पहले चरण में 40 हजार बेटियों को मिलेगी सौगात": "2026-12-12",
+  "बेहोशी का इंजेक्शन लगने के बाद भी बाघ लापता, तमिलनाडु के वन मंत्री ने दिया ये अपडेट": "2026-12-12",
+  "पाकिस्तान को नेतन्याहू ने जमकर लताड़ा, कहा- परमाणु देश जहां इस्लामी नहीं, सैन्य शासन": "2026-12-12",
+  "बॉक्स ऑफिस पर नहीं थम रहा eetha का तूफान, 8वें दिन भी श्रद्धा कपूर की फिल्म पर हुई 'लक्ष्मी' की कृपा": "2026-12-12",
+  "avengers doomsday punjabi song: 'वेल्लियां दे सरदार...', एवेंजर्स डूम्सडे के लिए लॉन्च पंजाबी गाना, धुरंधर का है खास कनेक्शन": "2026-12-12",
+  "वही तारीख, वही श्रीलंका और वेडिंग एनिवर्सरी... रोहित शर्मा फिर देंगे पत्नी रीतिका सजदेह को खास तोहफा?": "2026-12-12",
+  "6 गेंदों पर 6 छक्के, कैंसर से जंग, 2 वर्ल्ड कप का सूरमा... युवराज सिंह की कहानी किसी फिल्म से कम नहीं": "2026-12-12",
+  "modi government ruined future of india’s youth, says rahul in poll-bound u.p.": "2026-12-12",
+  "haryana steps up surveillance after three deaths among people returning from telangana": "2026-12-12"
  },
  "posts": [
   {
@@ -2576,6 +2593,25 @@
    "why": [
     "fact-check FIX"
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "trend": "महाराष्ट्र के छत्रपति संभाजीनगर में नाइट्रिक एसिड का रिसाव, 5 मजदूरों की मौत",
+   "title": "हर्मन फिनोकेम लिमिटेड में नाइट्रिक एसिड रिसाव से 5 मृत, 8 घायल",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "trend": "हैदराबाद: स्कूल में लेट पहुंचने पर जानलेवा सजा! टीचर ने लगवाई उठक-बैठक, 10वीं के छात्र की मौत",
+   "title": "हैदराबाद: देर से आने पर स्क्वॉट्स की सजा, 10वीं छात्र की मौत",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/hyderabad-school-student-death-squats.html",
+   "why": []
   }
  ],
  "photos": [
@@ -2743,7 +2779,7 @@
   "vDTwz1zE2RI",
   "HzEbXnpPA-M"
  ],
- "groq_turn": 2,
+ "groq_turn": 3,
  "pending": {
   "1888258623030680453": {
    "article": {
@@ -3732,6 +3768,39 @@
    "section": "खेल",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@297e98c8f70b25e5b08667a17c06256609fc27d3/images/2026/12/ind-vs-sl-visakhapatnam-odi-1036.jpg",
    "date": "2026-12-12"
+  },
+  "5259976635451466128": {
+   "article": {
+    "title_hi": "हर्मन फिनोकेम लिमिटेड में नाइट्रिक एसिड रिसाव से 5 मृत, 8 घायल",
+    "slug_en": "nitric-acid-leak-harman-fino",
+    "summary": [
+     "रिपोर्टों के अनुसार इस रिसाव में 5 मजदूर मारे और 8 घायल हुए।",
+     "लगभग 15 कामगार गंभीर स्थिति में हैं, दो वेंटिलेटर पर भर्ती।"
+    ],
+    "key_numbers": [
+     {
+      "value": "5",
+      "label": "मृत मजदूर"
+     },
+     {
+      "value": "8",
+      "label": "घायल लोग"
+     },
+     {
+      "value": "15",
+      "label": "गंभीर स्थिति में कामगार"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "A fenced perimeter with police tape and emergency vehicles surrounding the exterior of an industrial chemical plant in India",
+     "alt_en": "A fenced perimeter with police tape and emergency vehicles surrounding the exterior of an industrial chemical plant in India"
+    }
+   },
+   "section": "भारत",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@0818a3287704741559bfaecdba3f66bce2aada5b/images/2026/12/nitric-acid-leak-harman-fino-1217.jpg",
+   "date": "2026-12-12"
   }
  },
  "topics": [
@@ -4155,6 +4224,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@297e98c8f70b25e5b08667a17c06256609fc27d3/images/2026/12/ind-vs-sl-visakhapatnam-odi-1036.jpg",
    "post_id": "6098460932464002772",
    "title": "विज़ाग में IND vs SL पहला ODI 13 दिसंबर को, इशान बनाम श्रेयस अय्यर",
+   "date": "2026-12-12",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/nitric-acid-leak-harman-fino-1217.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@0818a3287704741559bfaecdba3f66bce2aada5b/images/2026/12/nitric-acid-leak-harman-fino-1217.jpg",
+   "post_id": "5259976635451466128",
+   "title": "हर्मन फिनोकेम लिमिटेड में नाइट्रिक एसिड रिसाव से 5 मृत, 8 घायल",
+   "date": "2026-12-12",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/hyderabad-school-student-death-squats-1217.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@c710119362dc8fd7bb61501b04f00212718d86df/images/2026/12/hyderabad-school-student-death-squats-1217.jpg",
+   "post_id": "1634448703365371895",
+   "title": "हैदराबाद: देर से आने पर स्क्वॉट्स की सजा, 10वीं छात्र की मौत",
    "date": "2026-12-12",
    "done": ""
   }
