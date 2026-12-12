@@ -432,7 +432,22 @@
   "pm मोदी की चार देशों की यात्रा पर बोले शशि थरूर, मुझे बहुत खुशी हो रही है कि...": "2026-12-12",
   "परिसीमन बिल के कानून बनने का रास्ता साफ, 14 की जरूरत थी और 17 राज्यों की विधानसभा से समर्थन का प्रस्ताव पास": "2026-12-12",
   "16 लाख की कार जीतने के लिए कभी चम्मच पर गेंद तो कभी गिलास का बैलेंस, अब बचे सिर्फ 6 लोग!": "2026-12-12",
-  "'लिव-इन और शादी से इनकार' के कारण बढ़ रहे दुष्कर्म के मामले', गोवा cm प्रमोद सावंत के बयान पर मचा बवाल": "2026-12-12"
+  "'लिव-इन और शादी से इनकार' के कारण बढ़ रहे दुष्कर्म के मामले', गोवा cm प्रमोद सावंत के बयान पर मचा बवाल": "2026-12-12",
+  "राहुल गांधी ने मथुरा में 'पप्पू चाट वाले' की दुकान पर चखी चाट, फिर बांके बिहारी मंदिर में किए दर्शन": "2026-12-12",
+  "यूपी से लेकर एमपी तक, किस राज्य में कब से शुरू हो रही सर्दियों की छुट्टियां? इतने दिन बंद रहेंगे स्कूल": "2026-12-12",
+  "जयपुर में रॉयल वेडिंग, अडानी सहित देश-विदेश के उद्योगपति पहुंचे: एयरटेल मालिक के भतीजे और pvr फाउंडर की बेट...": "2026-12-12",
+  "salman khan apologized shraddha kapoor: 'सॉरी! नहीं पता था...', सलमान की मातृभूमि से टकराई श्रद्धा कपूर की 'ईठा', भाईजान ने खुद किया फोन": "2026-12-12",
+  "ind vs sl: ईशान किशन या श्रेयस अय्यर... व‍िशाखापत्तनम वनडे में टीम इंडिया के नंबर-4 पर सस्पेंस? स‍िराज-जडेजा-नीतीश का क्या होगा": "2026-12-12",
+  "धोनी, कोहली, सचिन...पर नहीं लिया रोहित का नाम! शुभमन गिल को पसंद है ये ऑस्ट्रेलियाई दिग्गज, सामने आया video": "2026-12-12",
+  "what next after lapse of ganga water treaty? | explained": "2026-12-12",
+  "face-to-face talks to facetime calls: how centre got dmk to back delimitation-linked bills | india news": "2026-12-12",
+  "3 deaths during train journey from telangana trigger nipah scare in haryana; 4 high-risk contacts shifted to pgims rohtak, 19 samples sent to pune for testing": "2026-12-12",
+  "nirmala sitharaman arrives in sikkim for public sector banks review meeting": "2026-12-12",
+  "assam mob attack: tabliqi jamaat link suspected; 28 held, 44 detained": "2026-12-12",
+  "\"too many mlas\", a new delimitation worry: why flat 50% increase in assembly seats is troubling some states": "2026-12-12",
+  "us congress passes funding bill to avert christmas shutdown": "2026-12-12",
+  "india news: us raises h-1b visa wage requirements, indian professionals likely to be affected": "2026-12-12",
+  "iran's oil trade faces a fresh wave of u.s. sanctions": "2026-12-12"
  },
  "posts": [
   {
@@ -2538,6 +2553,29 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/modi-toronto-rally.html",
    "why": []
+  },
+  {
+   "date": "2026-12-12",
+   "trend": "3 deaths during train journey from Telangana trigger Nipah scare in Haryana; 4 high-risk contacts shifted to PGIMS Rohtak, 19 samples sent to Pune for testing",
+   "title": "हरियाणा ने तीन सिरसा मृतकों के बाद राज्यव्यापी निपाह अलर्ट जारी",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FAIL",
+    "कुछ दावे पुष्ट नहीं हुए",
+    "कुछ संख्याएँ स्रोतों में नहीं मिलीं",
+    "कुछ नाम/संक्षिप्त रूप स्रोतों से मेल नहीं खाते"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "trend": "IND vs SL: ईशान किशन या श्रेयस अय्यर... व‍िशाखापत्तनम वनडे में टीम इंडिया के नंबर-4 पर सस्पेंस? स‍िराज-जडेजा-नीतीश का क्या होगा",
+   "title": "विज़ाग में IND vs SL पहला ODI 13 दिसंबर को, इशान बनाम श्रेयस अय्यर",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX"
+   ]
   }
  ],
  "photos": [
@@ -2705,7 +2743,7 @@
   "vDTwz1zE2RI",
   "HzEbXnpPA-M"
  ],
- "groq_turn": 1,
+ "groq_turn": 2,
  "pending": {
   "1888258623030680453": {
    "article": {
@@ -3631,6 +3669,69 @@
    "section": "हेल्थ",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@3e4ad2e028d83ec67b7591dcb7bbedcaeb9f6f77/images/2026/12/haryana-nipah-warning-quarantine-0829.jpg",
    "date": "2026-12-12"
+  },
+  "1254048528513721315": {
+   "article": {
+    "title_hi": "हरियाणा ने तीन सिरसा मृतकों के बाद राज्यव्यापी निपाह अलर्ट जारी",
+    "slug_en": "haryana-nipah-alert-three-deaths",
+    "summary": [
+     "तीन सिरसा निवासी तेलंगाना से ट्रेन यात्रा के बाद मर गए।",
+     "राज्य ने निपाह के लिये राज्यव्यापी स्वास्थ्य अलर्ट जारी किया और संपर्कों को अलग‑अलग किया।",
+     "चार संदेहित रोगियों को रोहतक के पीजीआईएमएस में भर्ती किया, 19 नमूने पुणे भेजे गए।"
+    ],
+    "key_numbers": [
+     {
+      "value": "3",
+      "label": "मृतकों की संख्या"
+     },
+     {
+      "value": "19",
+      "label": "भेजे गए नमूने"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "A quiet hospital corridor in Rohtak, Haryana, with empty beds and medical equipment visible from a distance",
+     "alt_en": "A quiet hospital corridor in Rohtak, Haryana, with empty beds and medical equipment visible from a distance"
+    }
+   },
+   "section": "हेल्थ",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@b313447250f76446417622b4d4fbdc2a168f46a2/images/2026/12/haryana-nipah-alert-three-deaths-1036.jpg",
+   "date": "2026-12-12"
+  },
+  "6098460932464002772": {
+   "article": {
+    "title_hi": "विज़ाग में IND vs SL पहला ODI 13 दिसंबर को, इशान बनाम श्रेयस अय्यर",
+    "slug_en": "ind-vs-sl-visakhapatnam-odi",
+    "summary": [
+     "भारत और श्रीलंका ने 13 दिसंबर को विज़ाग में पहला ODI खेला।",
+     "हार्दिक पांड्या फिटनेस कारणों से बाहर हैं, बुमराह और गुर्नूर बरर की वापसी टीम की रणनीति को प्रभावित करेगी।"
+    ],
+    "key_numbers": [
+     {
+      "value": "13 दिसंबर 2026",
+      "label": "मैच की तिथि"
+     },
+     {
+      "value": "2 बजे IST",
+      "label": "शुरू होने का समय"
+     },
+     {
+      "value": "99‑59",
+      "label": "हैड‑टू‑हेड रिकॉर्ड"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "A wide view of the cricket stadium in Visakhapatnam showing the empty pitch and stands under stadium lights",
+     "alt_en": "A wide view of the cricket stadium in Visakhapatnam showing the empty pitch and stands under stadium lights"
+    }
+   },
+   "section": "खेल",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@297e98c8f70b25e5b08667a17c06256609fc27d3/images/2026/12/ind-vs-sl-visakhapatnam-odi-1036.jpg",
+   "date": "2026-12-12"
   }
  },
  "topics": [
@@ -4038,6 +4139,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@d28231f96a9efa9545322fa428d8a980627621d5/images/2026/12/modi-toronto-rally-1024.jpg",
    "post_id": "3669244447392941845",
    "title": "नरेंद्र मोदी ने टोरंटो के रोजर्स सेंटर में 11 दिसंबर 2026 को भारतीय प्रवासी सभा को संबोधित किया",
+   "date": "2026-12-12",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/haryana-nipah-alert-three-deaths-1036.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@b313447250f76446417622b4d4fbdc2a168f46a2/images/2026/12/haryana-nipah-alert-three-deaths-1036.jpg",
+   "post_id": "1254048528513721315",
+   "title": "हरियाणा ने तीन सिरसा मृतकों के बाद राज्यव्यापी निपाह अलर्ट जारी",
+   "date": "2026-12-12",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/ind-vs-sl-visakhapatnam-odi-1036.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@297e98c8f70b25e5b08667a17c06256609fc27d3/images/2026/12/ind-vs-sl-visakhapatnam-odi-1036.jpg",
+   "post_id": "6098460932464002772",
+   "title": "विज़ाग में IND vs SL पहला ODI 13 दिसंबर को, इशान बनाम श्रेयस अय्यर",
    "date": "2026-12-12",
    "done": ""
   }
