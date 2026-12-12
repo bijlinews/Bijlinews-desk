@@ -108,7 +108,7 @@ def extract_facts(topic, sources):
     """Returns (verified_facts, rejected_facts, provider)."""
     last = None
     for p in (config.WRITER, _backup(config.WRITER)):
-        for budget in (7000, 5000, 3500):
+        for budget in (11000, 7000, 5000, 3500):
             prompt = f"""Today is {today()}. Read the news reports below about "{topic}" and list the facts they state.
 
 RULES
@@ -127,7 +127,8 @@ REPORTS:
 
 Return JSON: {{"event_en": "one English sentence: what happened, who, when",
  "facts": [{{"fact_hi": "the fact in simple Hindi", "quote": "exact text from the report", "source": 1}}]}}
-List 8 to 25 facts, most important first."""
+List 12 to 30 facts, most important first. Include background facts the reports give
+(earlier events, who is involved, numbers, what happens next), not only the headline fact."""
             try:
                 data, used = llm.ask(prompt, providers=(p,), temperature=0.0, max_tokens=4000)
             except llm.TooLarge as e:
@@ -159,16 +160,21 @@ def _facts_block(facts, with_quotes=False, budget=9000):
 def write(topic, section, facts, event_en, sources=None):
     last = None
     for p in (config.WRITER, _backup(config.WRITER)):
-        try:
-            article, _ = llm.ask(_write_prompt(topic, facts, event_en, sources), providers=(p,),
-                                 temperature=0.3, max_tokens=4000)
-            article = llm.as_dict(article)    # some models wrap the article in a list
-            if not article:
-                raise llm.AIUnavailable(f"{p}: writer reply was not an article")
-            article["_writer"] = p
-            return article
-        except llm.AIUnavailable as e:
-            last = e
+        for room in (6000, 4500):          # room for a long article; less if the free plan refuses
+            try:
+                article, _ = llm.ask(_write_prompt(topic, facts, event_en, sources), providers=(p,),
+                                     temperature=0.3, max_tokens=room)
+                article = llm.as_dict(article)    # some models wrap the article in a list
+                if not article:
+                    raise llm.AIUnavailable(f"{p}: writer reply was not an article")
+                article["_writer"] = p
+                return article
+            except llm.TooLarge as e:
+                last = e
+                continue
+            except llm.AIUnavailable as e:
+                last = e
+                break
     raise llm.AIUnavailable(f"no writer available: {last}")
 
 
@@ -200,7 +206,8 @@ STRICT RULES (the article is checked automatically; any extra fact gets it rejec
 - Keep names of people, places, teams, companies and abbreviations exactly as in the facts. NEVER expand an
   abbreviation into words (write "TRC ग्राउंड", not a guess of what TRC stands for).
 - Simple, natural Hindi (Devanagari) for a 10th-class student. No clickbait, no opinions.
-- It is fine if the article is short. Short and correct is better than long and wrong.
+- Use ALL the useful facts, so the reader gets the full story. But never pad: no repeating a point in other
+  words, no filler lines. If the facts are few, the article is shorter. Short and correct beats long and wrong.
 
 OUTLETS:
 {_outlets_block(sources)}
@@ -215,8 +222,10 @@ Return JSON:
 - "slug_en": short English URL slug, lowercase words joined by hyphens, max 6 words, no dates.
 - "summary": exactly 3 short Hindi bullet strings: (1) क्या हुआ, (2) अभी चर्चा क्यों, (3) आगे क्या/असर.
    Only from the facts; if a point isn't in the facts, write a different true point from them.
-- "body_html": 250–500 Hindi words, HTML using only <p>, <h2>, <ul>, <li>, <strong>. An opening paragraph
-   (who, what, when, where), then 2–3 sections with <h2> headings that fit the facts.
+- "body_html": 500–800 Hindi words when the facts allow (fewer only if the facts run out), HTML using only
+   <p>, <h2>, <ul>, <li>, <strong>. An opening paragraph (who, what, when, where), then 3–5 sections with <h2>
+   headings that fit the facts, e.g. पूरा मामला क्या है / पृष्ठभूमि / किसने क्या कहा / आम लोगों पर असर / आगे क्या.
+   Skip any section the facts don't support.
 - "search_description": ONE complete Hindi sentence, 100–145 characters (never more than 145), with the single most important fact
    (who/what/how much). It is the Google/WhatsApp description, so it must make sense on its own. Only from the facts. No question, no "जानें", no "पूरी खबर", no emoji.
 - "image_alt": Hindi alt text for a generic photo about the topic.

@@ -158,7 +158,7 @@ GENERIC = set("""भारत भारतीय देश सरकार ह�
 जनवरी फरवरी फ़रवरी मार्च अप्रैल मई जून जुलाई अगस्त सितंबर सितम्बर अक्टूबर नवंबर नवम्बर दिसंबर दिसम्बर""".split())
 
 
-MIN_WORDS = 80    # shorter than this is never published (a broken AI reply); real short news is ~110+ words
+MIN_WORDS = 200   # shorter than this is never published (broken AI reply or too thin to be useful)
 
 
 def article_problem(article):
