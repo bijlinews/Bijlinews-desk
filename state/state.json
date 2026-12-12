@@ -423,7 +423,16 @@
   "how canada's carney and india's modi are mending ruptured ties": "2026-12-12",
   "u.s. mosque shooting: 19-year-old man kills one, injures another in a ‘targeted attack’": "2026-12-12",
   "rahul vows to scrap banke bihari temple acquisition law if congress wins in up": "2026-12-12",
-  "india deploys drones, elephants and special forces in the hunt for an escaped tiger": "2026-12-12"
+  "india deploys drones, elephants and special forces in the hunt for an escaped tiger": "2026-12-12",
+  "toronto": "2026-12-12",
+  "प्रधानमंत्री": "2026-12-12",
+  "एकनाथ शिंदे": "2026-12-12",
+  "indian cricket team": "2026-12-12",
+  "कनाडा के दौरे पर प्रधानमंत्री बोले- 'मोदी तो मोदी का काम करता रहेगा'": "2026-12-12",
+  "pm मोदी की चार देशों की यात्रा पर बोले शशि थरूर, मुझे बहुत खुशी हो रही है कि...": "2026-12-12",
+  "परिसीमन बिल के कानून बनने का रास्ता साफ, 14 की जरूरत थी और 17 राज्यों की विधानसभा से समर्थन का प्रस्ताव पास": "2026-12-12",
+  "16 लाख की कार जीतने के लिए कभी चम्मच पर गेंद तो कभी गिलास का बैलेंस, अब बचे सिर्फ 6 लोग!": "2026-12-12",
+  "'लिव-इन और शादी से इनकार' के कारण बढ़ रहे दुष्कर्म के मामले', गोवा cm प्रमोद सावंत के बयान पर मचा बवाल": "2026-12-12"
  },
  "posts": [
   {
@@ -2513,6 +2522,22 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/kohli-gambhir-handshake-viral.html",
    "why": []
+  },
+  {
+   "date": "2026-12-12",
+   "trend": "indian cricket team",
+   "title": "13 दिसंबर को विज़ाखपट्नम में भारत में श्रीलंका के साथ तीन‑मैच ODI श्रृंखला शुरू",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/sri-lanka-india-odi-series.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-12",
+   "trend": "toronto",
+   "title": "नरेंद्र मोदी ने टोरंटो के रोजर्स सेंटर में 11 दिसंबर 2026 को भारतीय प्रवासी सभा को संबोधित किया",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/modi-toronto-rally.html",
+   "why": []
   }
  ],
  "photos": [
@@ -2676,9 +2701,11 @@
   "j5bRXs1iFy0",
   "YuQgNYku1M8",
   "xf5Qn2-GaJQ",
-  "joDvLqrB1Yw"
+  "joDvLqrB1Yw",
+  "vDTwz1zE2RI",
+  "HzEbXnpPA-M"
  ],
- "groq_turn": 3,
+ "groq_turn": 1,
  "pending": {
   "1888258623030680453": {
    "article": {
@@ -3616,20 +3643,20 @@
   "दिल्ली शराब नीति",
   "IPL 2027 ऑक्शन",
   "चक्रवात कानी",
-  "भारत बनाम श्रीलंका",
   "Nifty 26000",
   "वांडलुर बाघ",
   "Fed rate hike",
   "टाटा संस IPO",
   "दिल्ली कैपिटल्स",
   "भारत-EU व्यापार",
-  "मोदी विदेश यात्रा",
   "शेयर बाजार गिरावट",
   "हरमनप्रीत कौर टेस्ट शतक",
   "गंगा जल समझौता",
   "गौतम गंभीर",
   "भारत-चेक रक्षा",
-  "कोहली गंभीर मिलन"
+  "कोहली गंभीर मिलन",
+  "भारत बनाम श्रीलंका",
+  "मोदी विदेश यात्रा"
  ],
  "img_queue": [
   {
@@ -3995,6 +4022,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@806c6a596317663577ba71fd9cbc06c362a32f3c/images/2026/12/kohli-gambhir-handshake-viral-0843.jpg",
    "post_id": "7580124986125615578",
    "title": "विराट कोहली-गौतम गैंबीर ने विवाद के बाद पहली बार हाथ मिलाया",
+   "date": "2026-12-12",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/sri-lanka-india-odi-series-1024.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@dba26881797e6f5fc2bb7f71b7a67f2e989ec192/images/2026/12/sri-lanka-india-odi-series-1024.jpg",
+   "post_id": "1831967368365888196",
+   "title": "13 दिसंबर को विज़ाखपट्नम में भारत में श्रीलंका के साथ तीन‑मैच ODI श्रृंखला शुरू",
+   "date": "2026-12-12",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/modi-toronto-rally-1024.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@d28231f96a9efa9545322fa428d8a980627621d5/images/2026/12/modi-toronto-rally-1024.jpg",
+   "post_id": "3669244447392941845",
+   "title": "नरेंद्र मोदी ने टोरंटो के रोजर्स सेंटर में 11 दिसंबर 2026 को भारतीय प्रवासी सभा को संबोधित किया",
    "date": "2026-12-12",
    "done": ""
   }
