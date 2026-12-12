@@ -126,7 +126,9 @@ def build_post(article, card_url, sources, section=""):
     else:  # no photo: the branded card itself is shown
         share = ""
         figure = f'<div class="separator bn-cardimg"><img src="{e(card_url)}" alt="{alt}" width="1200" height="675" /></div>'
+    hindi = str(article.get("title_hi") or "").replace("--", "—").replace(">", "")
     return f"""<!--bn-slug:{slug(article.get("slug_en") or "")}-->
+<!--bn-title:{hindi}-->
 {share}<div class="bn-summary"><b class="t">⚡ 30 सेकंड में समझें</b><ul>{bullets}</ul></div>
 <!--more-->
 {figure}

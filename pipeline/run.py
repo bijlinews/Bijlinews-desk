@@ -212,6 +212,22 @@ def similar_exists(title, recent, topic=None):
     return False
 
 
+def fix_titles(st):
+    """A held draft published with Blogger's own Publish button: put its Hindi title back, and make its
+    Web Story and Telegram post as the robot would have. Never blocks the run."""
+    if config.DRY_RUN:
+        return
+    try:
+        for live in blogger.Blogger().fix_titles():
+            print(f"Hindi title restored: {live.get('url')}")
+            data = st.get("pending", {}).pop(live["id"], None)
+            if data and live.get("url"):
+                make_story(st, data, live["url"], live["id"])
+                social.share(data["article"], live["url"], data.get("card_url"), data.get("section", ""))
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! restoring Hindi titles failed: {e}")
+
+
 def publish_approved(st):
     """Drafts you approved (label 'publish') are published with their English URL."""
     if config.DRY_RUN:
@@ -250,6 +266,7 @@ def main():
     cutoff = (NOW - dt.timedelta(days=21)).strftime("%Y-%m-%d")
     st["pending"] = {k: v for k, v in st.get("pending", {}).items() if v.get("date", "") >= cutoff}
     publish_approved(st)
+    fix_titles(st)
     if not config.DRY_RUN:
         imagestore.swap(st, save=lambda: (save_state(st), git_push([config.STATE_FILE], "state: images moved to Blogger")))
     made_today = sum(1 for p in st["posts"] if p["date"] == TODAY and p.get("status") != "approved")
