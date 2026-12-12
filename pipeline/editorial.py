@@ -241,6 +241,11 @@ Return JSON:
 - "why_it_matters": 1-2 Hindi sentences on what this means for readers (their money, exams, travel, safety,
    the team's chances) — ONLY if the facts state such an effect or consequence. Otherwise "" (empty). No guessing.
 {faq_rule}
+- "glossary_terms": 0 to 3 terms used in the article that many readers may not understand and that deserve a
+   lasting शब्दकोश (explainer) page: a concept, government scheme, law, court, agency or institution, an economic,
+   legal, science or tech term, or an abbreviation (e.g. रेपो रेट, CAPF, ज़मानत, UAPA, GST). Each
+   {{"hi": "the term as written in the article", "en": "its standard English name"}}. Never a person, company,
+   team, film, place, party or one-time event. [] if none.
 - "facts_used": list of fact numbers used, e.g. [1, 2, 5]."""
 
 

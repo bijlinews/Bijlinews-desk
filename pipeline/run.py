@@ -7,7 +7,7 @@ import subprocess
 import time
 import traceback
 
-from . import blogger, brand, compose, cover, imagestore, social, config, descriptions, editorial, glossary, image, llm, notify, search, sources, stories, topics
+from . import blogger, brand, compose, cover, imagestore, shabdkosh, social, config, descriptions, editorial, glossary, image, llm, notify, search, sources, stories, topics
 
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 NOW = dt.datetime.now(IST)
@@ -336,6 +336,8 @@ def main():
 
     bl = None if config.DRY_RUN else blogger.Blogger()
     recent = bl.recent_titles() if bl else []
+    if bl:
+        shabdkosh.load_links()      # every live शब्दकोश page becomes a link target for today's stories
     done = 0
     for p in picks:
         if done >= config.MAX_PER_RUN or made_today + done >= config.MAX_PER_DAY:
@@ -358,6 +360,7 @@ def main():
                 continue
 
             article = glossary.apply(editorial.write(trend["title"], p["section"], facts, event_en, srcs))
+            hard_terms = article.get("glossary_terms") or []     # kept here: a fix round may drop the key
             bad = article_problem(article)
             if bad:
                 print(f"  skip: the written article is broken ({bad})")
@@ -467,6 +470,11 @@ def main():
                 if publish and post.get("url"):
                     make_story(st, story_data, post["url"], post.get("id", ""))
                     social.share(article, post["url"], card_url, p["section"])
+                    if not sensitive:
+                        try:
+                            shabdkosh.run(st, hard_terms, article["title_hi"], post["url"], post.get("id"), srcs, bl)
+                        except Exception as e:  # noqa: BLE001  (a शब्दकोश problem never stops the news)
+                            print(f"  ! शब्दकोश step failed: {e}")
                 elif post.get("id"):
                     st.setdefault("pending", {})[post["id"]] = story_data   # story is made when you approve it
 
