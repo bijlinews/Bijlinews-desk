@@ -391,7 +391,22 @@
   "सर्बिया में विस्फोटक बनाने वाली फ़ैक्ट्री में भीषण धमाका, 11 लोगों की मौत और 1600 से अधिक घायल": "2026-12-13",
   "'पुतिन ने यूक्रेन में नए साल पर सीजफायर को दी मंजूरी, 3404 कैदियों की होगी अदला-बदली', ट्रंप का बड़ा दावा": "2026-12-13",
   "बेल्जियम के प्रधानमंत्री ने दिया इस्तीफा, बजट को लेकर जारी विवाद निपटाने में रहे विफल": "2026-12-13",
-  "ये बैंक दे रहा fd पर 8.6% ब्‍याज, जानें 5 लाख पर कितनी कमाई": "2026-12-13"
+  "ये बैंक दे रहा fd पर 8.6% ब्‍याज, जानें 5 लाख पर कितनी कमाई": "2026-12-13",
+  "king green": "2026-12-13",
+  "modi, carney announce india-canada trade deal and a new era in ties": "2026-12-13",
+  "\"going fine\": trump optimistic about progress in india-us trade talks": "2026-12-13",
+  "escaped vandalur tiger recaptured after eight-day search": "2026-12-13",
+  "president murmu gives assent to bills for fresh delimitation to implement women’s reservation law": "2026-12-13",
+  "‘next pm of israel’: netanyahu changes his x bio after losing power to eisenkot": "2026-12-13",
+  "haryana issues statewide nipah virus alert after 3 die during train journey from telangana": "2026-12-13",
+  "tmc's abhishek banerjee alleges bjp supporters attacked his convoy in kolkata; protestors say car ran over woman": "2026-12-13",
+  "800 people, 200 vehicles stranded on srinagar-leh highway amid heavy snowfall; rescue operation underway": "2026-12-13",
+  "brace for the big chill! temperatures across north india may drop by 5-7°c": "2026-12-13",
+  "milwaukee muslim leaders speak out after shooting: ‘faiths are in danger’": "2026-12-13",
+  "nyc subway attack: judge allows 13-year-old accused to stay at group home he can walk in and out of": "2026-12-13",
+  "all photo-op, no deal? cabinet infighting over ai chips overshadows trump’s miami g20": "2026-12-13",
+  "11 killed, over 1,600 injured in huge blast at serbian explosives factory": "2026-12-13",
+  "india tightens sim-binding rules for messaging apps like whatsapp in new setback": "2026-12-13"
  },
  "posts": [
   {
@@ -2555,6 +2570,26 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/gautam-apology-jinnah-remarks.html",
    "why": []
+  },
+  {
+   "date": "2026-12-13",
+   "trend": "Modi, Carney announce India-Canada trade deal and a new era in ties",
+   "title": "12 दिसंबर को भारत-कनाडा CEPA, 97.77% टैरिफ हटेंगे, 2030 तक $70 बिलियन लक्ष्य",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/india-canada-cep-deal.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-13",
+   "trend": "TMC's Abhishek Banerjee alleges BJP supporters attacked his convoy in Kolkata; protestors say car ran over woman",
+   "title": "अभिषेक बनर्जी के काफिले पर ईंट‑पत्थर व बांस की छड़ें, सुरक्षा नहीं, BJP के गुटों का काम कहा",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए",
+    "कुछ संख्याएँ स्रोतों में नहीं मिलीं"
+   ]
   }
  ],
  "photos": [
@@ -2722,9 +2757,11 @@
   "vDTwz1zE2RI",
   "HzEbXnpPA-M",
   "chZKNK1m7Mw",
-  "f2h77fiLu18"
+  "f2h77fiLu18",
+  "ZyFwjCJQM7E",
+  "1cBm_144Da4"
  ],
- "groq_turn": 1,
+ "groq_turn": 2,
  "pending": {
   "7594047516049074728": {
    "article": {
@@ -3678,6 +3715,45 @@
    "section": "भारत",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@0818a3287704741559bfaecdba3f66bce2aada5b/images/2026/12/nitric-acid-leak-harman-fino-1217.jpg",
    "date": "2026-12-12"
+  },
+  "2053371137588663383": {
+   "article": {
+    "title_hi": "अभिषेक बनर्जी के काफिले पर ईंट‑पत्थर व बांस की छड़ें, सुरक्षा नहीं, BJP के गुटों का काम कहा",
+    "slug_en": "abhishek-banerjee-convoy-attack-kolkata",
+    "summary": [
+     "जॉका में अभिषेक बनर्जी के काफिले पर ईंट‑पत्थर, बांस की छड़ें और अंडे फेंके गए, कार की खिड़कियां टूट गईं।",
+     "बनर्जी ने इसे बीजेपी के गुटों का काम कहा, जबकि प्रदर्शनकारियों ने महिला टक्कर का दावा किया।",
+     "ड्राइवर और सुरक्षा सहायक गिरफ्तार हुए, 20 लोगों को बुक किया गया, पुलिस लाल दागों की जांच कर रही है।"
+    ],
+    "key_numbers": [
+     {
+      "value": "11.30",
+      "label": "हमले का समय (सुबह)"
+     },
+     {
+      "value": "1 किलोमीटर",
+      "label": "पुलिस कार्यालय से दूरी"
+     },
+     {
+      "value": "20",
+      "label": "बुक किए गए लोगों की संख्या"
+     }
+    ],
+    "_photo": {
+     "id": "1cBm_144Da4",
+     "url": "https://images.unsplash.com/photo-1701964473202-9aa4780a932d?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8MXx8am9rYSUyMGtvbGthdGElMjBzdHJlZXQlMjBwcm90ZXN0fGVufDF8MHx8fDE3OTcxMzMwODN8MA&ixlib=rb-4.1.0&w=1200&h=675&fit=crop&crop=entropy&q=80&fm=jpg",
+     "raw": "https://images.unsplash.com/photo-1701964473202-9aa4780a932d?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8MXx8am9rYSUyMGtvbGthdGElMjBzdHJlZXQlMjBwcm90ZXN0fGVufDF8MHx8fDE3OTcxMzMwODN8MA&ixlib=rb-4.1.0",
+     "download_location": "https://api.unsplash.com/photos/1cBm_144Da4/download?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8MXx8am9rYSUyMGtvbGthdGElMjBzdHJlZXQlMjBwcm90ZXN0fGVufDF8MHx8fDE3OTcxMzMwODN8MA",
+     "alt_en": "a large group of people standing in the middle of a street",
+     "credit_name": "Dibakar Roy",
+     "credit_url": "https://unsplash.com/@dibakar16roy?utm_source=bijlinews&utm_medium=referral",
+     "unsplash_url": "https://unsplash.com/?utm_source=bijlinews&utm_medium=referral",
+     "kind": "unsplash"
+    }
+   },
+   "section": "भारत",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@6495bc0a222f21e854f92ba494f72261c9a9971f/images/2026/12/abhishek-banerjee-convoy-attack-kolkata-0900.jpg",
+   "date": "2026-12-13"
   }
  },
  "topics": [
@@ -3703,7 +3779,8 @@
   "भारत-चेक रक्षा",
   "कोहली गंभीर मिलन",
   "भारत बनाम श्रीलंका",
-  "मोदी विदेश यात्रा"
+  "मोदी विदेश यात्रा",
+  "भारत-Canada व्यापार"
  ],
  "img_queue": [
   {
@@ -4156,6 +4233,32 @@
    "title": "राजेंद्र पाल गौतम ने जिन्ना टिप्पणी पर माफी, असली इरादा अब्दुल ग़फ़्फ़ार ख़ान",
    "date": "2026-12-13",
    "done": ""
+  },
+  {
+   "file": "images/2026/12/india-canada-cep-deal-0900.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@1c0a27800bd72a9989e77595316dc33e535b8fd1/images/2026/12/india-canada-cep-deal-0900.jpg",
+   "post_id": "4035238587192515072",
+   "title": "12 दिसंबर को भारत-कनाडा CEPA, 97.77% टैरिफ हटेंगे, 2030 तक $70 बिलियन लक्ष्य",
+   "date": "2026-12-13",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/abhishek-banerjee-convoy-attack-kolkata-0900.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@6495bc0a222f21e854f92ba494f72261c9a9971f/images/2026/12/abhishek-banerjee-convoy-attack-kolkata-0900.jpg",
+   "post_id": "2053371137588663383",
+   "title": "अभिषेक बनर्जी के काफिले पर ईंट‑पत्थर व बांस की छड़ें, सुरक्षा नहीं, BJP के गुटों का काम कहा",
+   "date": "2026-12-13",
+   "done": ""
+  }
+ ],
+ "shabdkosh": [
+  {
+   "date": "2026-12-13",
+   "term": "Comprehensive Economic Partnership Agreement",
+   "hi": "CEPA",
+   "status": "new",
+   "url": "https://www.bijlinews.com/p/cepa-kya-hai.html",
+   "title": "व्यापक आर्थिक साझेदारी समझौता (CEPA) क्या है? आसान भाषा में"
   }
  ]
 }
