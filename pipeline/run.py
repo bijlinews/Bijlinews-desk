@@ -493,7 +493,7 @@ def main():
             notify.run_failed(f"Topic: {trend['title']}\n\n{err}")
 
     save_state(st)
-    git_push([config.STATE_FILE] + ([descriptions.PATH] if os.path.exists(descriptions.PATH) else []),
+    git_push([config.STATE_FILE] + [x for x in (descriptions.PATH, descriptions.PAGES_PATH) if os.path.exists(x)],
              f"state: {NOW:%Y-%m-%d %H:%M} IST")
 
 

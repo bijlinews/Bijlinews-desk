@@ -35,6 +35,31 @@ def clean(text, limit=150):   # Blogger's Search description box takes at most 1
     return text
 
 
+PAGES_PATH = os.path.join("state", "page_descriptions.json")   # Blogger pages (शब्दकोश etc.), never trimmed
+
+
+def add_page(page, title, description):
+    """Add a Blogger page's Search description to the page list the Chrome filler also reads."""
+    try:
+        with open(PAGES_PATH, encoding="utf-8") as f:
+            items = json.load(f)
+    except (FileNotFoundError, ValueError):
+        items = []
+    desc = clean(description)
+    pid = str(page.get("id") or "")
+    if not pid or len(desc) < 40:
+        return
+    blog = re.search(r"blogs/(\d+)/", page.get("selfLink", "")) or None
+    blog_id = blog.group(1) if blog else str((page.get("blog") or {}).get("id") or "")
+    items = [i for i in items if i.get("post_id") != "page-" + pid]
+    items.insert(0, {"post_id": "page-" + pid, "kind": "page", "title": title, "url": page.get("url", ""),
+                     "edit_url": f"https://www.blogger.com/blog/page/edit/{blog_id}/{pid}", "description": desc,
+                     "added": dt.datetime.now(IST).strftime("%Y-%m-%dT%H:%M+05:30")})
+    os.makedirs(os.path.dirname(PAGES_PATH), exist_ok=True)
+    with open(PAGES_PATH, "w", encoding="utf-8") as f:
+        json.dump(items, f, ensure_ascii=False, indent=1)
+
+
 def add(items, post_id, title, url, edit_url, description):
     """Put one post at the top of the list (replacing an older entry for it). Returns the list."""
     desc = clean(description)

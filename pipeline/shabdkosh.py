@@ -15,7 +15,7 @@ import time
 
 import requests
 
-from . import blogger, config, explainers, factcheck, llm, notify, search
+from . import blogger, config, descriptions, explainers, factcheck, llm, notify, search
 
 MAX_PER_DAY = 2
 MIN_WORDS = 450
@@ -534,6 +534,10 @@ def run(st, terms, story_title, story_url, post_id, story_sources, bl):
             page = pg.publish(_slug_words(g).title(), title, html)
             url = page.get("url", "")
             entry.update(status="new", url=url, title=title)
+            try:      # the Chrome Description Filler fills the page's Search description on its next run
+                descriptions.add_page(dict(page, blog={"id": config.BLOG_ID}), title, g.get("search_description"))
+            except Exception as e:  # noqa: BLE001
+                print(f"  ! page description not listed: {e}")
             made += 1
             have |= {_norm(x) for x in g["terms"]}
             explainers.set_live({**live_map(pages), _path(url): g["terms"]})
@@ -551,7 +555,7 @@ def run(st, terms, story_title, story_url, post_id, story_sources, bl):
             notify.send(f"[शब्दकोश] नया पेज: {g['name_hi']}",
                         f'<p>नया शब्दकोश पेज प्रकाशित हुआ: <a href="{_e(url)}">{_e(title)}</a></p>'
                         f'<p>खबर: <a href="{_e(story_url)}">{_e(story_title)}</a></p>'
-                        f'<p><b>Search description (कॉपी करें):</b><br>{_e(g.get("search_description"))}</p>'
+                        f'<p><b>Search description</b> (Description Filler अगली बार अपने आप भर देगा):<br>{_e(g.get("search_description"))}</p>'
                         f'<p style="color:#666;font-size:13px">गलत लगे तो Blogger → Pages में इसे Draft कर दें।</p>')
             out.append(entry)
             break         # one new page per run keeps the hourly run short
