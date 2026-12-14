@@ -49,8 +49,8 @@
    "rejected_by_ai": false
   },
   "24‑carat gold": {
-   "date": "2026-12-01",
-   "articles": 6,
+   "date": "2026-12-14",
+   "articles": 3,
    "page": false,
    "rejected_by_ai": true
   },
@@ -217,7 +217,7 @@
    "rejected_by_ai": true
   },
   "common admission test": {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "articles": 3,
    "page": false,
    "rejected_by_ai": true
@@ -239,20 +239,128 @@
    "articles": 3,
    "page": false,
    "rejected_by_ai": true
+  },
+  "artificial intelligence": {
+   "date": "2026-12-14",
+   "articles": 43,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "toss (deciding which team bats first)": {
+   "date": "2026-12-14",
+   "articles": 9,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "trade agreement": {
+   "date": "2026-12-14",
+   "articles": 4,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "drone": {
+   "date": "2026-12-14",
+   "articles": 4,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "investment": {
+   "date": "2026-12-14",
+   "articles": 4,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "scheduled castes": {
+   "date": "2026-12-14",
+   "articles": 4,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "nipah virus": {
+   "date": "2026-12-14",
+   "articles": 4,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "board of control for cricket in india": {
+   "date": "2026-12-14",
+   "articles": 4,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "surge (price rise)": {
+   "date": "2026-12-14",
+   "articles": 4,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "defence": {
+   "date": "2026-12-14",
+   "articles": 3,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "basis point": {
+   "date": "2026-12-14",
+   "articles": 3,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "interest rate": {
+   "date": "2026-12-14",
+   "articles": 3,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "reserve bank of india": {
+   "date": "2026-12-14",
+   "articles": 3,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "scheduled tribes": {
+   "date": "2026-12-14",
+   "articles": 3,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "quarantine": {
+   "date": "2026-12-14",
+   "articles": 3,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "foreign institutional investors": {
+   "date": "2026-12-14",
+   "articles": 3,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "24‑carat (pure gold)": {
+   "date": "2026-12-14",
+   "articles": 3,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "high court (judicial body)": {
+   "date": "2026-12-14",
+   "articles": 3,
+   "page": false,
+   "rejected_by_ai": true
   }
  },
- "groq_turn": 2,
+ "groq_turn": 3,
  "last_run": {
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "posts": 150,
-  "concepts": 215,
+  "concepts": 217,
   "frequent": 24,
   "suggest": [
-   "एमसीएक्स",
-   "फ्यूचर्स",
-   "कैरेट",
-   "औंस",
-   "फेडरल रिजर्व"
+   "AI",
+   "बेसिस पॉइंट",
+   "व्यापार समझौता",
+   "SC",
+   "विदेशी संस्थागत निवेशकों"
   ]
  }
 }
