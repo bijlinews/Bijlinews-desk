@@ -443,7 +443,13 @@
   "भारत बनाम श्रीलंका: कोहली और रोहित के शतकों के बावजूद हुई भारत की हार, ये पाँच वजहें रहीं": "2026-12-14",
   "ipl 2027 auction: किसी को चाहिए रफ्तार, किसी को विस्फोटक बल्लेबाज... किस टीम की क्या है जरूरत?": "2026-12-14",
   "ipl ऑक्शन से पहले पंजाब किंग्स की बल्ले-बल्ले, bcci ने लौटाए 7 करोड़, lsg की भी जगी उम्मीद": "2026-12-14",
-  "meta platforms facebook instagram whatsapp down users report access issues": "2026-12-14"
+  "meta platforms facebook instagram whatsapp down users report access issues": "2026-12-14",
+  "ಪಿಂಚಣಿ": "2026-12-14",
+  "cm योगी ने लांच किया 'सीएम कमल योजना' का पोर्टल, 25 दिसंबर से पहले खातों में भेजेंगे 10 हजार रुपये": "2026-12-14",
+  "उदयपुर में राहुल गायरी की हत्या के बाद भारी बवाल, उग्र भीड़ ने मुस्लिम युवक को पीटा, पत्थरबाजी के बाद तनाव": "2026-12-14",
+  "भारतीय मूल की नित्या रमन ने लॉस एंजिलिस की 44वीं मेयर के रूप में शपथ ली": "2026-12-14",
+  "बॉक्स ऑफिस पर 'गेम चेंजर' बनी maatrubhumi, 10वें दिन वॉर-ड्रामा ने कमाई से पलट दी हारी हुई बाजी": "2026-12-14",
+  "koffee with karan 9: 'मैं लेस्बियन हूं...', दिशा पाटनी ने अफवाह से उठाया पर्दा, आदित्य और तारा सुतारिया संग नोरा फतेही की सरप्राइज एंट्री": "2026-12-14"
  },
  "posts": [
   {
@@ -2777,6 +2783,17 @@
     "कुछ दावे पुष्ट नहीं हुए",
     "कुछ नाम/संक्षिप्त रूप स्रोतों से मेल नहीं खाते"
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "trend": "उदयपुर में राहुल गायरी की हत्या के बाद भारी बवाल, उग्र भीड़ ने मुस्लिम युवक को पीटा, पत्थरबाजी के बाद तनाव",
+   "title": "उदयपुर में राहुल गायरी की हत्या के बाद 24 घंटे इंटरनेट बंद, 4 आरोपी गिरफ्तार",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए"
+   ]
   }
  ],
  "photos": [
@@ -2957,7 +2974,7 @@
   "lbjhd6lfG-4",
   "kxmENO2ZJvc"
  ],
- "groq_turn": 1,
+ "groq_turn": 2,
  "pending": {
   "1486400944236759017": {
    "article": {
@@ -4060,6 +4077,40 @@
    "section": "खेल",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@f920e7ce81363badb6d45aad2667d787986dd6e4/images/2026/12/ipl-2027-auction-budget-adjustments-1253.jpg",
    "date": "2026-12-14"
+  },
+  "7263609005674958563": {
+   "article": {
+    "title_hi": "उदयपुर में राहुल गायरी की हत्या के बाद 24 घंटे इंटरनेट बंद, 4 आरोपी गिरफ्तार",
+    "slug_en": "udaipur-rahul-gayri-murder-unrest",
+    "summary": [
+     "12 दिसंबर को राहुल गायरी पर चाकू व लोहे की रॉड से हमला कर हत्या कर दी गई।",
+     "हत्याकांड के बाद हाथीपोल में पथराव, लाठीचार्ज और दो दुकानों में आग लगाई गई, जिससे शहर में बड़ा बवाल हुआ।",
+     "पुलिस ने 12 थाना क्षेत्रों में 24 घंटे इंटरनेट बंद कर दिया; चार आरोपी गिरफ्तार और एक नाबालिग हिरासत में है।"
+    ],
+    "key_numbers": [
+     {
+      "value": "12 दिसंबर",
+      "label": "हत्याकांड की तिथि"
+     },
+     {
+      "value": "24 घंटे",
+      "label": "इंटरनेट बंद की अवधि"
+     },
+     {
+      "value": "4 आरोपी",
+      "label": "गिरफ्तार किए गए"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "Police tape and a shuttered internet service office on a quiet street in Udaipur, with a distant police vehicle parked nearby.",
+     "alt_en": "Police tape and a shuttered internet service office on a quiet street in Udaipur, with a distant police vehicle parked nearby."
+    }
+   },
+   "section": "भारत",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@3eaf85bcbbe2d1f607c7c145bf5f888a843226d3/images/2026/12/udaipur-rahul-gayri-murder-unrest-1315.jpg",
+   "date": "2026-12-14"
   }
  },
  "topics": [
@@ -4698,6 +4749,14 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@f920e7ce81363badb6d45aad2667d787986dd6e4/images/2026/12/ipl-2027-auction-budget-adjustments-1253.jpg",
    "post_id": "9099754074293281364",
    "title": "BCCI ने Marco Johnson की फीस वापस कर Punjab Kings का बजट 25.6 करोड़ किया",
+   "date": "2026-12-14",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/udaipur-rahul-gayri-murder-unrest-1315.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@3eaf85bcbbe2d1f607c7c145bf5f888a843226d3/images/2026/12/udaipur-rahul-gayri-murder-unrest-1315.jpg",
+   "post_id": "7263609005674958563",
+   "title": "उदयपुर में राहुल गायरी की हत्या के बाद 24 घंटे इंटरनेट बंद, 4 आरोपी गिरफ्तार",
    "date": "2026-12-14",
    "done": ""
   }
