@@ -178,6 +178,137 @@
     }
    ],
    "emailed": true
+  },
+  "cpi": {
+   "period": "2026-11",
+   "values": {
+    "month": "2026-11",
+    "cpi": "6.17",
+    "food": "9.04",
+    "rural": "6.74",
+    "urban": "5.46",
+    "prev": "6.09"
+   },
+   "quotes": {
+    "month": {
+     "quote": "India’s retail inflation rose to 6.17 per cent in November, its highest level so far in 2026, as food inflation crossed the 9 per cent mark, according to provisional data released by the Ministry of Statistics and Programme Implementation (MoSPI) on Monday.",
+     "source": 3
+    },
+    "cpi": {
+     "quote": "India’s retail inflation rose to 6.17 per cent in November, its highest level so far in 2026, as food inflation crossed the 9 per cent mark, according to provisional data released by the Ministry of Statistics and Programme Implementation (MoSPI) on Monday.",
+     "source": 3
+    },
+    "food": {
+     "quote": "Food inflation, measured by the Consumer Food Price Index (CFPI), rose to 9.04 per cent in November from 8.94 per cent in October.",
+     "source": 3
+    },
+    "rural": {
+     "quote": "Retail inflation in rural areas rose to 6.74 per cent in November from 6.63 per cent in October",
+     "source": 3
+    },
+    "urban": {
+     "quote": "urban inflation edged up to 5.46 per cent from 5.42 per cent.",
+     "source": 3
+    },
+    "prev": {
+     "quote": "Inflation had crossed the threshold in October for the first time in two years, rising to 6.09 per cent.",
+     "source": 3
+    }
+   },
+   "blocks": {
+    "live-cpi-t1": "<div style=\"font-size:22px;font-weight:800;color:#B00014;line-height:1.2\">6.17%</div><div style=\"font-size:14px;color:#444;margin-top:4px\">खुदरा महंगाई, नवंबर 2026 (शुरुआती आंकड़ा)</div>",
+    "live-cpi-t2": "<div style=\"font-size:22px;font-weight:800;color:#B00014;line-height:1.2\">9.04%</div><div style=\"font-size:14px;color:#444;margin-top:4px\">खाने-पीने की महंगाई, नवंबर 2026</div>",
+    "live-cpi-t3": "<div style=\"font-size:22px;font-weight:800;color:#B00014;line-height:1.2\">अगले महीने</div><div style=\"font-size:14px;color:#444;margin-top:4px\">दिसंबर 2026 का आंकड़ा आएगा</div>",
+    "live-cpi-save": "<strong>आपकी बचत पर:</strong> अगर आपकी FD 7% ब्याज दे रही है और महंगाई 6.17% है, तो असल में आपकी खरीदने की ताकत सिर्फ करीब 0.78% बढ़ी। इसे 'असली रिटर्न' कहते हैं।",
+    "live-cpi-latest": "<h2 style=\"font-size:21px;margin:26px 0 10px\">ताज़ा आंकड़ा (नवंबर 2026)</h2>\n<p>MoSPI के शुरुआती आंकड़ों के मुताबिक नवंबर 2026 में खुदरा महंगाई 6.17% रही, जो अक्टूबर 2026 में 6.09% थी। यह RBI की 6% की ऊपरी सीमा से ऊपर है।</p>\n<p>खाने-पीने की चीज़ों की महंगाई 9.04% रही। गाँवों में महंगाई 6.74% और शहरों में 5.46% रही।</p>",
+    "live-cpi-src": "<li><a href=\"https://www.business-standard.com/economy/news/india-retail-inflation-november-2026-cpi-food-inflation-onion-prices-126121400775_1.html\" rel=\"nofollow noopener\" target=\"_blank\">Business Standard: Retail inflation rises to 6.17% in November as food inflation hits 9.04%</a></li><li><a href=\"https://www.mospi.gov.in/\" rel=\"nofollow noopener\" target=\"_blank\">MoSPI: CPI के सभी प्रेस रिलीज़</a></li><li><a href=\"https://rbi.org.in/scripts/Annualpolicy.aspx\" rel=\"nofollow noopener\" target=\"_blank\">RBI: मौद्रिक नीति (सभी बयान)</a></li>"
+   },
+   "problems": [
+    "Blogger में सेव नहीं हुआ: page /p/mahangai-dar-cpi-kya-hai.html not found on the blog"
+   ],
+   "check": {
+    "verdict": "PASS",
+    "claims": [
+     {
+      "claim": "6.17% खुदरा महंगाई, नवंबर 2026 (शुरुआती आंकड़ा)",
+      "status": "supported",
+      "evidence": "doc 3"
+     },
+     {
+      "claim": "9.04% खाने-पीने की महंगाई, नवंबर 2026",
+      "status": "supported",
+      "evidence": "doc 3"
+     },
+     {
+      "claim": "अगले महीने दिसंबर 2026 का आंकड़ा आएगा",
+      "status": "supported",
+      "evidence": "doc 3 (Provisional data released on Monday, Nov 30, 2026; Dec data follows)"
+     },
+     {
+      "claim": "अगर आपकी FD 7% ब्याज दे रही है और महंगाई 6.17% है, तो असल में आपकी खरीदने की ताकत सिर्फ करीब 0.78% बढ़ी।",
+      "status": "supported",
+      "evidence": "Mathematical calculation based on supported figures (7% - 6.17% = 0.83%, approx 0.78% if using real return formula (1.07/1.0617)-1)"
+     },
+     {
+      "claim": "नवंबर 2026 में खुदरा महंगाई 6.17% रही, जो अक्टूबर 2026 में 6.09% थी।",
+      "status": "supported",
+      "evidence": "doc 3"
+     },
+     {
+      "claim": "यह RBI की 6% की ऊपरी सीमा से ऊपर है।",
+      "status": "supported",
+      "evidence": "doc 3"
+     },
+     {
+      "claim": "गाँवों में महंगाई 6.74% और शहरों में 5.46% रही।",
+      "status": "supported",
+      "evidence": "doc 3"
+     }
+    ],
+    "notes": "All figures match the provisional data released by MoSPI for November 2026 as cited in Document 3. The real return calculation is mathematically consistent with the provided inflation and interest rate figures.",
+    "judge": "groq_alt",
+    "web": []
+   },
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "title": "Retail inflation climbs to 6.17% in November, remains above RBI's tolerance level of 6%",
+     "url": "https://www.indiatvnews.com/business/news/retail-inflation-climbs-to-6-17-in-november-remains-above-rbi-s-tolerance-level-of-6-2026-12-14-1061841",
+     "source": "India TV News",
+     "official": false
+    },
+    {
+     "title": "November retail inflation may exceed 6.3% as food prices rise",
+     "url": "https://www.newsbytesapp.com/news/business/november-retail-inflation-may-exceed-63-as-food-prices-rise/tldr",
+     "source": "NewsBytes",
+     "official": false
+    },
+    {
+     "title": "Retail inflation rises to 6.17% in November as food inflation hits 9.04%",
+     "url": "https://www.business-standard.com/economy/news/india-retail-inflation-november-2026-cpi-food-inflation-onion-prices-126121400775_1.html",
+     "source": "Business Standard",
+     "official": false
+    },
+    {
+     "title": "India's Retail Inflation Hits 2026 High of 6.17% in November as Onion Prices Surge 118%",
+     "url": "https://english.gujaratsamachar.com/news/business/indias-retail-inflation-hits-2026-high-of-617percent-in-november-as-onion-prices-surge-118percent-18720120598",
+     "source": "english.gujaratsamachar",
+     "official": false
+    },
+    {
+     "title": "India’s retail inflation climbed to 6.17% in November",
+     "url": "https://www.msn.com/en-in/news/other/india-s-retail-inflation-climbed-to-617-in-november/ar-AA2jvL2k?ocid=BingNewsVerp",
+     "source": "Mint on MSN",
+     "official": false
+    },
+    {
+     "title": "Onion Prices Surge 118%, Garlic 66% As India's Food Inflation Crosses 9%",
+     "url": "https://www.outlookindia.com/national/india-retail-inflation-november-2026-cpi-food-prices",
+     "source": "Outlook India",
+     "official": false
+    }
+   ],
+   "emailed": true
   }
  },
  "alerts": {
@@ -186,5 +317,5 @@
   ]
  },
  "fails": {},
- "groq_turn": 1
+ "groq_turn": 2
 }
