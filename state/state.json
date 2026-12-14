@@ -425,7 +425,25 @@
   "तनाव के बीच भारत में गूंज रहीं पाकिस्तानी धुनें! स्पॉटिफाई चार्ट पर नंबर-1 बना 'अल्फाज'": "2026-12-14",
   "9वें दिन eetha की बॉक्स ऑफिस पर 'दहाड़', श्रद्धा कपूर की फिल्म पर हुई शनि कृपा; वीकेंड पर पलटा गेम": "2026-12-14",
   "'400 की उम्मीद थी, 340 पर सिमटे...', श्रीलंका से हार के बाद भड़के कप्तान शुभमन गिल, गेंदबाजों को जमकर सुनाया": "2026-12-14",
-  "गंभीर के मिजाज पर bcci सख्त! 7 साल पहले ही खुल गई थी कोच के गुस्से की पोल": "2026-12-14"
+  "गंभीर के मिजाज पर bcci सख्त! 7 साल पहले ही खुल गई थी कोच के गुस्से की पोल": "2026-12-14",
+  "ipo": "2026-12-14",
+  "cambodia vs indonesia": "2026-12-14",
+  "త్రిష కృష్ణన్": "2026-12-14",
+  "cancer horoscope today": "2026-12-14",
+  "पाऊस": "2026-12-14",
+  "bhuvneshwar kumar": "2026-12-14",
+  "kolkata": "2026-12-14",
+  "whatsapp, instagram, facebook में आई दिक्कत, यूजर्स हुए परेशान": "2026-12-14",
+  "बंगाल कोयला खदान हादसा: 3 km लंबी सुरंग में फंसे 48 मजदूरों की पूरी लिस्ट, सटीक लोकेशन का पता लगाना मुश्किल": "2026-12-14",
+  "चीन में भूकंप ने मचा दी तबाही, अब तक 61 लोगों की मौत, कई घायल, कितनी थी तीव्रता?": "2026-12-14",
+  "राहुल गांधी बोले, 'मेरे पिता का ख़ून आपकी मिट्टी में, इसलिए तमिल हूं', स्टालिन ने क्या कहा": "2026-12-14",
+  "ईरान का कुवैत में अमेरिकी ड्रोन कम्युनिकेशन सेंटर पर हमले का दावा": "2026-12-14",
+  "'हां वो मेरे दिल के करीब हैं' श्रद्धा कपूर ने राहुल मोदी को लेकर कही ये बात, स्टेज पर सबके सामने कंफर्म किय": "2026-12-14",
+  "humans of bombay फाउंडर करिश्मा मेहता ने वृंदावन के 110 साल पुराने मंदिर में रचाई शादी, लाल लहंगे में बनीं दुल्हन; linkedin से शुरू हुई थी लव स्टोरी": "2026-12-14",
+  "भारत बनाम श्रीलंका: कोहली और रोहित के शतकों के बावजूद हुई भारत की हार, ये पाँच वजहें रहीं": "2026-12-14",
+  "ipl 2027 auction: किसी को चाहिए रफ्तार, किसी को विस्फोटक बल्लेबाज... किस टीम की क्या है जरूरत?": "2026-12-14",
+  "ipl ऑक्शन से पहले पंजाब किंग्स की बल्ले-बल्ले, bcci ने लौटाए 7 करोड़, lsg की भी जगी उम्मीद": "2026-12-14",
+  "meta platforms facebook instagram whatsapp down users report access issues": "2026-12-14"
  },
  "posts": [
   {
@@ -2739,6 +2757,26 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/up-women-scheme-application.html",
    "why": []
+  },
+  {
+   "date": "2026-12-14",
+   "trend": "WhatsApp, Instagram, Facebook में आई दिक्कत, यूजर्स हुए परेशान",
+   "title": "Meta के WhatsApp, Instagram, Facebook पर 14 December 2026 को वैश्विक आउटेज",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/meta-platform-outage-dec2026.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-14",
+   "trend": "IPL 2027 Auction: किसी को चाहिए रफ्तार, किसी को विस्फोटक बल्लेबाज... किस टीम की क्या है जरूरत?",
+   "title": "BCCI ने Marco Johnson की फीस वापस कर Punjab Kings का बजट 25.6 करोड़ किया",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FAIL",
+    "कुछ दावे पुष्ट नहीं हुए",
+    "कुछ नाम/संक्षिप्त रूप स्रोतों से मेल नहीं खाते"
+   ]
   }
  ],
  "photos": [
@@ -2919,7 +2957,7 @@
   "lbjhd6lfG-4",
   "kxmENO2ZJvc"
  ],
- "groq_turn": 3,
+ "groq_turn": 1,
  "pending": {
   "1486400944236759017": {
    "article": {
@@ -3988,6 +4026,40 @@
    "section": "भारत",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@12be4ccab0cd50d49a3b85713d8b95ec0f6c1bd9/images/2026/12/bjp-national-executive-list-1041.jpg",
    "date": "2026-12-14"
+  },
+  "9099754074293281364": {
+   "article": {
+    "title_hi": "BCCI ने Marco Johnson की फीस वापस कर Punjab Kings का बजट 25.6 करोड़ किया",
+    "slug_en": "ipl-2027-auction-budget-adjustments",
+    "summary": [
+     "Marco Johnson, Michel Marsh और Travis Head ने IPL 2027 से बाहर हो गए",
+     "Ashwin और Bhogle ने रिटेन‑रिलीज़ खिलाड़ियों के मुआवजे की माँग की",
+     "IPL 2027 का मिनी‑ऑक्शन 16 दिसंबर को गोवा में होगा, जहाँ साइलेंट टाई‑ब्रेकर नियम लागू होगा"
+    ],
+    "key_numbers": [
+     {
+      "value": "25.6 करोड़",
+      "label": "Punjab Kings का नया बजट"
+     },
+     {
+      "value": "$2,750,000",
+      "label": "कीरन पोलार्ड की सील्ड बिड"
+     },
+     {
+      "value": "3.4 करोड़",
+      "label": "Marsh का निर्धारित बाय"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "An empty cricket stadium in Goa with green grass and distant stands under a bright sky",
+     "alt_en": "An empty cricket stadium in Goa with green grass and distant stands under a bright sky"
+    }
+   },
+   "section": "खेल",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@f920e7ce81363badb6d45aad2667d787986dd6e4/images/2026/12/ipl-2027-auction-budget-adjustments-1253.jpg",
+   "date": "2026-12-14"
   }
  },
  "topics": [
@@ -3997,7 +4069,6 @@
   "Eetha फिल्म",
   "रिकॉर्ड तूफान",
   "दिल्ली शराब नीति",
-  "IPL 2027 ऑक्शन",
   "चक्रवात कानी",
   "Nifty 26000",
   "वांडलुर बाघ",
@@ -4019,7 +4090,9 @@
   "रोहित शर्मा 600 छक्के",
   "IPL 2027",
   "भारत-यूएस व्यापार",
-  "SIM बाइंडिंग"
+  "SIM बाइंडिंग",
+  "Meta आउटेज",
+  "IPL 2027 ऑक्शन"
  ],
  "img_queue": [
   {
@@ -4611,6 +4684,22 @@
    "title": "UP की महिलाओं को 10,000 रुपये पहला चरण, 14 दिसंबर से आवेदन शुरू",
    "date": "2026-12-14",
    "done": ""
+  },
+  {
+   "file": "images/2026/12/meta-platform-outage-dec2026-1253.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@86659aa9492041f072a9fb776cc35a2edf3f6870/images/2026/12/meta-platform-outage-dec2026-1253.jpg",
+   "post_id": "8252390751849794248",
+   "title": "Meta के WhatsApp, Instagram, Facebook पर 14 December 2026 को वैश्विक आउटेज",
+   "date": "2026-12-14",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/ipl-2027-auction-budget-adjustments-1253.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@f920e7ce81363badb6d45aad2667d787986dd6e4/images/2026/12/ipl-2027-auction-budget-adjustments-1253.jpg",
+   "post_id": "9099754074293281364",
+   "title": "BCCI ने Marco Johnson की फीस वापस कर Punjab Kings का बजट 25.6 करोड़ किया",
+   "date": "2026-12-14",
+   "done": ""
   }
  ],
  "shabdkosh": [
@@ -4678,6 +4767,13 @@
    "hi": "DoT",
    "status": "skip",
    "why": "only 1 readable reference sources"
+  },
+  {
+   "date": "2026-12-14",
+   "term": "Ads Manager",
+   "hi": "Ads Manager",
+   "status": "skip",
+   "why": "second-model review unavailable (groq_alt: bad JSON: Unterminated string starting at: line 5 column 16 (char 85) )"
   }
  ]
 }
