@@ -401,7 +401,17 @@
   "दुबई ने मंज़ूर किया इतिहास का सबसे बड़ा बजट, ईरान हमलों के ख़तरे के बीच कहां ख़र्च होगा इतना पैसा?": "2026-12-15",
   "नवंबर में महंगाई से हाहाकार! खुदरा पहुंचीं 6.17%, खाने- पीने का सामान भी महंगा": "2026-12-15",
   "whatsapp, instagram, facebook की सेवाएं हुई बहाल, अब आसानी से भेज पाएंगे मैसेज": "2026-12-15",
-  "mercedes s 680 guard: छूने से पहले भी लोग सौ बार सोचेंगे... गोली-बम भी बेअसर! भारत में बुलेट प्रूफ कार लॉन्च": "2026-12-15"
+  "mercedes s 680 guard: छूने से पहले भी लोग सौ बार सोचेंगे... गोली-बम भी बेअसर! भारत में बुलेट प्रूफ कार लॉन्च": "2026-12-15",
+  "new zealand women's national cricket team vs bangladesh women's national cricket team match scorecard": "2026-12-15",
+  "silver": "2026-12-15",
+  "bigg boss episode 100": "2026-12-15",
+  "g20 summit में भारत और अमेरिका के बीच हुई ट्रे़ड डील, ट्रंप ने कहा- \"यह 500 बिलियन डॉलर का सौदा\"": "2026-12-15",
+  "मीसा भारती ने rjd की ओर से भेजे गए 'कारण बताओ' का जवाब दिया, परिसीमन बिल का किया था समर्थन": "2026-12-15",
+  "यूपी के 14 जिलों में बारिश के बाद बदला मौसम, लखनऊ समेत कई शहरों में कड़ाके की ठंड पड़ने के आसार": "2026-12-15",
+  "यूपी: पीसीएस-2026 प्रारंभिक परीक्षा के परिणाम पर हाईकोर्ट की रोक, आरक्षण विवाद पर सुनाया फैसला": "2026-12-15",
+  "\"मैं सपा, बसपा, कांग्रेस, ओवैसी सबको कहने आया हूं...\", अमित शाह ने जोशीले भाषण के साथ फूंका मिशन up 2027 का": "2026-12-15",
+  "जिस जंग में बेटा खोया, नेतन्याहू से उसी की नाकामी का हिसाब मांगेंगे आइजेनकोट! 7 अक्टूबर के हमले की जांच का ऐलान": "2026-12-15",
+  "gold-silver global crash: सोना-चांदी में ग्लोबल क्रैश... सिल्वर 4800 रुपये सस्ती, गोल्ड ₹2000 फिसला": "2026-12-15"
  },
  "posts": [
   {
@@ -2799,6 +2809,25 @@
     "कुछ दावे पुष्ट नहीं हुए",
     "कुछ नाम/संक्षिप्त रूप स्रोतों से मेल नहीं खाते"
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "trend": "यूपी के 14 जिलों में बारिश के बाद बदला मौसम, लखनऊ समेत कई शहरों में कड़ाके की ठंड पड़ने के आसार",
+   "title": "UP में 15 दिसंबर को घना कोहरा, शीतलहर अलर्ट जारी",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/up-dense-fog-alert-december.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-15",
+   "trend": "Gold-Silver Global Crash: सोना-चांदी में ग्लोबल क्रैश... सिल्वर 4800 रुपये सस्ती, गोल्ड ₹2000 फिसला",
+   "title": "सिल्वर ₹4,800/kg, गोल्ड ₹1,500/10g तक गिरा, ग्लोबल क्रैश ने भारतीय बाजारों को झकझोर दिया",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए"
+   ]
   }
  ],
  "photos": [
@@ -2979,7 +3008,7 @@
   "lbjhd6lfG-4",
   "kxmENO2ZJvc"
  ],
- "groq_turn": 2,
+ "groq_turn": 3,
  "pending": {
   "5929129777091064006": {
    "article": {
@@ -4095,6 +4124,36 @@
    "section": "भारत",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@567775d411d1432783f42095e06bb44b5bef5cc5/images/2026/12/new-lpg-10kg-cylinder-price-0016.jpg",
    "date": "2026-12-15"
+  },
+  "2187389243175914468": {
+   "article": {
+    "title_hi": "सिल्वर ₹4,800/kg, गोल्ड ₹1,500/10g तक गिरा, ग्लोबल क्रैश ने भारतीय बाजारों को झकझोर दिया",
+    "slug_en": "global-gold-silver-crash-india",
+    "summary": [
+     "सिल्वर की कीमत 4,800 रुपये प्रति किलोग्राम और 24‑कैरेट सोना 1,500 रुपये प्रति 10 ग्राम तक गिरा",
+     "Comex पर अंतरराष्ट्रीय गिरावट ने भारतीय बाजारों में कीमतों को तेज़ी से नीचे धकेला",
+     "खरीदारों को राहत मिली, लेकिन घरेलू बाजार में कीमतें नीचे गिरती रहेंगी"
+    ],
+    "key_numbers": [
+     {
+      "value": "₹4,800",
+      "label": "सिल्वर कीमत प्रति किलोग्राम"
+     },
+     {
+      "value": "₹1,500",
+      "label": "24‑कैरेट गोल्ड कीमत प्रति 10 ग्राम"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "A bustling financial trading office in India with large display screens showing sharply falling silver and gold price charts while a trader watches intently",
+     "alt_en": "A bustling financial trading office in India with large display screens showing sharply falling silver and gold price charts while a trader watches intently"
+    }
+   },
+   "section": "बिजनेस",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@8cb5a0bfdb15eda66001c226850e9c1181bb52df/images/2026/12/global-gold-silver-crash-india-0832.jpg",
+   "date": "2026-12-15"
   }
  },
  "topics": [
@@ -4130,7 +4189,9 @@
   "IPL 2027 ऑक्शन",
   "बुलेट ट्रेन",
   "साई सुदर्शन शतक",
-  "10kg LPG सिलेंडर"
+  "10kg LPG सिलेंडर",
+  "UP मौसम",
+  "सोना-चांदी कीमत"
  ],
  "img_queue": [
   {
@@ -4786,6 +4847,22 @@
    "title": "नई LPG कनेक्शन पर 10 kg सिलेंडर, कीमत ₹1,096.50, सुरक्षा जमा ₹3,000",
    "date": "2026-12-15",
    "done": ""
+  },
+  {
+   "file": "images/2026/12/up-dense-fog-alert-december-0832.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@1483fc4860d9c3150153b6b0502aed1ffda630c1/images/2026/12/up-dense-fog-alert-december-0832.jpg",
+   "post_id": "6318865753015153925",
+   "title": "UP में 15 दिसंबर को घना कोहरा, शीतलहर अलर्ट जारी",
+   "date": "2026-12-15",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/global-gold-silver-crash-india-0832.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@8cb5a0bfdb15eda66001c226850e9c1181bb52df/images/2026/12/global-gold-silver-crash-india-0832.jpg",
+   "post_id": "2187389243175914468",
+   "title": "सिल्वर ₹4,800/kg, गोल्ड ₹1,500/10g तक गिरा, ग्लोबल क्रैश ने भारतीय बाजारों को झकझोर दिया",
+   "date": "2026-12-15",
+   "done": ""
   }
  ],
  "shabdkosh": [
@@ -4881,6 +4958,13 @@
    "hi": "व्यापार समझौता",
    "status": "skip",
    "why": "problems left after 3 fixes: At 'व्यापार समझौते का निर्णय भारत में': The source states the Ministry negotiates and drafts, but the page claims the Ministry makes the decision (nirnay). The Cabinet approves and Parliament ratifies. The Ministry does not make the final decision. -> fix: Change to say the Ministry negotiates and d"
+  },
+  {
+   "date": "2026-12-15",
+   "term": "cold wave",
+   "hi": "शीतलहर",
+   "status": "skip",
+   "why": "second-model review unavailable (groq_alt: bad JSON: Unterminated string starting at: line 12 column 14 (char 221)"
   }
  ]
 }
