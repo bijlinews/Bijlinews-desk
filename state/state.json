@@ -444,7 +444,23 @@
   "आईपीएल छोड़कर पाकिस्तान सुपर लीग में क्यों जा रहे हैं दुनिया के बड़े खिलाड़ी?": "2026-12-15",
   "पवन रत्नायके ने विराट कोहली के बड़े रिकॉर्ड की बराबरी की, भारत के खिलाफ शतक जड़कर मचाई सनसनी": "2026-12-15",
   "whatsapp outage": "2026-12-15",
-  "आज का राशिफल मेष": "2026-12-15"
+  "आज का राशिफल मेष": "2026-12-15",
+  "నందమూరి బాలకృష్ణ": "2026-12-15",
+  "aadhar": "2026-12-15",
+  "पाकिस्तान सुपर लीग": "2026-12-15",
+  "abhishek banerjee": "2026-12-15",
+  "सोनिया गांधी": "2026-12-15",
+  "पुलिस": "2026-12-15",
+  "sridevi": "2026-12-15",
+  "बलोचिस्तान में pak सेना के दो काफिलों पर bla का हमला, 12 सैनिकों की मौत": "2026-12-15",
+  "nayanthara visits kamakhya temple: 'मॉन्स्टर' की रिलीज टली, सलमान खान के परिवार संग मां कामाख्या देवी के दरबार पहुंचीं नयनतारा, टेका मत्था": "2026-12-15",
+  "दादा ने करवाए एग्स फ्रीज! करियर के लिए सुपरस्टार की पत्नी ने टाली प्रेग्नेंसी, शादी के 10 साल बाद बनीं जुड़वा बच्चों की मां": "2026-12-15",
+  "आईपीएल 2027: सभी टीमों का बचा हुआ पर्स": "2026-12-15",
+  "25 साल का लंबा इंतजार खत्म! भारत दौरे के लिए वनडे टीम का हुआ ऐलान, 40 साल का खिलाड़ी बना कप्तान": "2026-12-15",
+  "teams race to rescue at least 50 trapped miners after india coalmine blast": "2026-12-15",
+  "pm modi's 3 proposals at g20 summit, and new gdp definition": "2026-12-15",
+  "nobody can play pm modi in a movie, he has to play the role, says donald trump": "2026-12-15",
+  "‘if bjp loses, jinnah will be glorified in up’: amit shah turns mathura row into 2027 poll pitch": "2026-12-15"
  },
  "posts": [
   {
@@ -2893,6 +2909,26 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/ipl-2027-mini-auction-goa.html",
    "why": []
+  },
+  {
+   "date": "2026-12-15",
+   "trend": "Teams race to rescue at least 50 trapped miners after India coalmine blast",
+   "title": "कुल्टी कोलियरी में दुर्घटना: 53 खनिक फंसे, बचाव दल विषाक्त गैसों से लड़ रहे हैं",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "trend": "‘If BJP loses, Jinnah will be glorified in UP’: Amit Shah turns Mathura row into 2027 poll pitch",
+   "title": "अमित शाह: अगर चुनाव गलत हो जाएँ तो यूपी में जिंन्हा को महिमामंडित किया जाएगा",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX"
+   ]
   }
  ],
  "photos": [
@@ -3075,7 +3111,7 @@
   "e4b8qnw4XqQ",
   "evlkOfkQ5rE"
  ],
- "groq_turn": 3,
+ "groq_turn": 1,
  "pending": {
   "5929129777091064006": {
    "article": {
@@ -4221,6 +4257,73 @@
    "section": "बिजनेस",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@8cb5a0bfdb15eda66001c226850e9c1181bb52df/images/2026/12/global-gold-silver-crash-india-0832.jpg",
    "date": "2026-12-15"
+  },
+  "6827178503177597168": {
+   "article": {
+    "title_hi": "कुल्टी कोलियरी में दुर्घटना: 53 खनिक फंसे, बचाव दल विषाक्त गैसों से लड़ रहे हैं",
+    "slug_en": "kulti-coalmine-blast-rescue",
+    "summary": [
+     "53 खनिक फंसे हुए हैं और बचाव दल विषाक्त गैसों से जूझ रहा है।",
+     "बचाव कार्य 15 दिसंबर को रात भर जारी रहा और परिवारों ने धमकी दी।"
+    ],
+    "key_numbers": [
+     {
+      "value": "53",
+      "label": "फंसे खनिक"
+     },
+     {
+      "value": "340 मीटर",
+      "label": "खदान की गहराई"
+     },
+     {
+      "value": "10 गुना",
+      "label": "विषाक्त गैस का स्तर"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "A dark, narrow coal mine tunnel entrance with heavy ventilation fans and rescue equipment scattered on the rocky ground in Jharkhand.",
+     "alt_en": "A dark, narrow coal mine tunnel entrance with heavy ventilation fans and rescue equipment scattered on the rocky ground in Jharkhand."
+    }
+   },
+   "section": "भारत",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@2a157d28af2194bee91767e508c6481885651cd5/images/2026/12/kulti-coalmine-blast-rescue-1233.jpg",
+   "date": "2026-12-15"
+  },
+  "1570783019305634552": {
+   "article": {
+    "title_hi": "अमित शाह: अगर चुनाव गलत हो जाएँ तो यूपी में जिंन्हा को महिमामंडित किया जाएगा",
+    "slug_en": "amit-shah-jinnah-up-elections",
+    "summary": [
+     "अमित शाह ने आगरा में कहा कि अगर चुनाव गलत हो जाएँ तो यूपी में जिंन्हा को महिमामंडित किया जाएगा।",
+     "शाह ने 'कथमुल्ला' शब्द का बचाव किया और इसे धार्मिक कट्टरों के रूप में परिभाषित किया।",
+     "शाह का दावा है कि भाजपा 2027 में तीसरी बार लगातार यूपी में सरकार बनाएगी।"
+    ],
+    "key_numbers": [
+     {
+      "value": "14 दिसंबर",
+      "label": "बयान देने की तारीख"
+     },
+     {
+      "value": "2027",
+      "label": "विधानसभा चुनाव का वर्ष"
+     },
+     {
+      "value": "तीसरी बार",
+      "label": "भाजपा की लगातार जीत का दावा"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "A massive crowd of supporters viewed from behind at a political rally on a street in Agra, Uttar Pradesh",
+     "alt_en": "A massive crowd of supporters viewed from behind at a political rally on a street in Agra, Uttar Pradesh"
+    }
+   },
+   "section": "भारत",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@e4dccdeb2e43eb69eb52977cb45db1c3f55991c2/images/2026/12/amit-shah-jinnah-up-elections-1233.jpg",
+   "date": "2026-12-15"
   }
  },
  "topics": [
@@ -4963,6 +5066,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@db9ab94ca6623926014e3396f48fb30cd75f792c/images/2026/12/ipl-2027-mini-auction-goa-1032.jpg",
    "post_id": "1775416170931523431",
    "title": "IPL 2027 मिनी ऑक्शन 16 दिसंबर को गोवा में, सभी 10 फ्रेंचाइजी ने भाग लिया",
+   "date": "2026-12-15",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/kulti-coalmine-blast-rescue-1233.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@2a157d28af2194bee91767e508c6481885651cd5/images/2026/12/kulti-coalmine-blast-rescue-1233.jpg",
+   "post_id": "6827178503177597168",
+   "title": "कुल्टी कोलियरी में दुर्घटना: 53 खनिक फंसे, बचाव दल विषाक्त गैसों से लड़ रहे हैं",
+   "date": "2026-12-15",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/amit-shah-jinnah-up-elections-1233.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@e4dccdeb2e43eb69eb52977cb45db1c3f55991c2/images/2026/12/amit-shah-jinnah-up-elections-1233.jpg",
+   "post_id": "1570783019305634552",
+   "title": "अमित शाह: अगर चुनाव गलत हो जाएँ तो यूपी में जिंन्हा को महिमामंडित किया जाएगा",
    "date": "2026-12-15",
    "done": ""
   }
