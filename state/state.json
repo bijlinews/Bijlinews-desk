@@ -460,7 +460,19 @@
   "teams race to rescue at least 50 trapped miners after india coalmine blast": "2026-12-15",
   "pm modi's 3 proposals at g20 summit, and new gdp definition": "2026-12-15",
   "nobody can play pm modi in a movie, he has to play the role, says donald trump": "2026-12-15",
-  "‘if bjp loses, jinnah will be glorified in up’: amit shah turns mathura row into 2027 poll pitch": "2026-12-15"
+  "‘if bjp loses, jinnah will be glorified in up’: amit shah turns mathura row into 2027 poll pitch": "2026-12-15",
+  "పులి": "2026-12-15",
+  "బ్యాంకు": "2026-12-15",
+  "बिहार में टूट गया rjd-कांग्रेस का गठबंधन! लालू-तेजस्वी को बड़ा झटका": "2026-12-15",
+  "मेटा आउटेज ने बिगाड़ा 'king' का बना-बनाया प्लान, ट्रेलर में हुई देरी पर मीम्स की बाढ़, इंतजार कर रहे फैंस क": "2026-12-15",
+  "rescue teams struggle to reach 50 workers trapped in indian coal mine": "2026-12-15",
+  "will erase madras high court's general comments about christianity, says supreme court": "2026-12-15",
+  "delhi court closes ed case against congress mp karti chidambaram in chinese visa scam": "2026-12-15",
+  "supreme court to hear plea challenging delimitation law on jan 6, says 'judicial review over constitution ...": "2026-12-15",
+  "trump's grand g20 dinner: what pm modi, musk and world leaders are being served": "2026-12-15",
+  "passengers form human shield around 13-year-old girl after new york subway harassment": "2026-12-15",
+  "us signs trade deals with vietnam and india at g20": "2026-12-15",
+  "'he does not listen': world leaders slam putin over ukraine war at g20 plenary chaired by trump": "2026-12-15"
  },
  "posts": [
   {
@@ -2929,6 +2941,26 @@
    "why": [
     "fact-check FIX"
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "trend": "Rescue teams struggle to reach 50 workers trapped in Indian coal mine",
+   "title": "पश्चिम बंगाल कोलियरी में विस्फोट, लगभग 50 खनिक फँसे",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए",
+    "कुछ नाम/संक्षिप्त रूप स्रोतों से मेल नहीं खाते"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "trend": "Will Erase Madras High Court's General Comments About Christianity, Says Supreme Court",
+   "title": "सुप्रीम कोर्ट ने मद्रास हाई कोर्ट की ईसाई धर्म पर टिप्पणी को हटाने का आदेश दिया",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/supreme-court-erases-madras-court.html",
+   "why": []
   }
  ],
  "photos": [
@@ -3111,7 +3143,7 @@
   "e4b8qnw4XqQ",
   "evlkOfkQ5rE"
  ],
- "groq_turn": 1,
+ "groq_turn": 2,
  "pending": {
   "5929129777091064006": {
    "article": {
@@ -4291,38 +4323,59 @@
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@2a157d28af2194bee91767e508c6481885651cd5/images/2026/12/kulti-coalmine-blast-rescue-1233.jpg",
    "date": "2026-12-15"
   },
-  "1570783019305634552": {
+  "5235776696799225694": {
    "article": {
-    "title_hi": "अमित शाह: अगर चुनाव गलत हो जाएँ तो यूपी में जिंन्हा को महिमामंडित किया जाएगा",
-    "slug_en": "amit-shah-jinnah-up-elections",
+    "title_hi": "पश्चिम बंगाल कोलियरी में विस्फोट, लगभग 50 खनिक फँसे",
+    "slug_en": "west-bengal-coal-mine-explosion",
     "summary": [
-     "अमित शाह ने आगरा में कहा कि अगर चुनाव गलत हो जाएँ तो यूपी में जिंन्हा को महिमामंडित किया जाएगा।",
-     "शाह ने 'कथमुल्ला' शब्द का बचाव किया और इसे धार्मिक कट्टरों के रूप में परिभाषित किया।",
-     "शाह का दावा है कि भाजपा 2027 में तीसरी बार लगातार यूपी में सरकार बनाएगी।"
+     "13 दिसंबर 2026 को शाम 7 बजे विस्फोट हुआ, लगभग 50 खनिक फँसे।",
+     "रिस्क्यू टीम को धुंध, कम दृश्यता और कार्बन मोनोऑक्साइड जैसी समस्याओं का सामना करना पड़ रहा है।",
+     "टीम वेंटिलेशन बहाल कर रही है और गहराई में पहुँचने की कोशिश कर रही है, स्थिति अभी भी गंभीर है।"
     ],
     "key_numbers": [
      {
-      "value": "14 दिसंबर",
-      "label": "बयान देने की तारीख"
+      "value": "लगभग 50",
+      "label": "फँसे खनिकों की संख्या"
      },
      {
-      "value": "2027",
-      "label": "विधानसभा चुनाव का वर्ष"
+      "value": "27वीं",
+      "label": "वेंटिलेशन बहाल किया गया लेवल"
      },
      {
-      "value": "तीसरी बार",
-      "label": "भाजपा की लगातार जीत का दावा"
+      "value": "340 मीटर",
+      "label": "सतह से गहराई"
      }
     ],
     "_photo": {
      "kind": "ai",
      "id": "",
-     "scene_en": "A massive crowd of supporters viewed from behind at a political rally on a street in Agra, Uttar Pradesh",
-     "alt_en": "A massive crowd of supporters viewed from behind at a political rally on a street in Agra, Uttar Pradesh"
+     "scene_en": "Rescue workers in protective gear standing near the entrance of a coal mine in West Bengal under thick fog",
+     "alt_en": "Rescue workers in protective gear standing near the entrance of a coal mine in West Bengal under thick fog"
     }
    },
    "section": "भारत",
-   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@e4dccdeb2e43eb69eb52977cb45db1c3f55991c2/images/2026/12/amit-shah-jinnah-up-elections-1233.jpg",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@8a85808a691a16a804879ae47bc962a2d7c24250/images/2026/12/west-bengal-coal-mine-explosion-1255.jpg",
+   "date": "2026-12-15"
+  },
+  "4457336235220142451": {
+   "article": {
+    "title_hi": "बिहार कांग्रेस ने RJD के साथ 30 साल का गठबंधन तोड़ने की सिफारिश की",
+    "slug_en": "bihar-congress-rjd-alliance-break",
+    "summary": [
+     "बिहार कांग्रेस ने 30 साल पुरानी RJD गठबंधन को तोड़ने की सिफारिश की।",
+     "तीन RJD सांसदों ने 1 दिसंबर को संविधान (132वां संशोधन) बिल के पक्ष में वोट दिया, जिससे कांग्रेस में गुस्सा बढ़ा।",
+     "कांग्रेस हाई कमांड अंतिम निर्णय लेगी और 2029 के चुनाव से पहले नई गठबंधन की संभावना है।"
+    ],
+    "key_numbers": null,
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "A crowd of political supporters seen from behind at a rally in Patna, Bihar, with the stage out of focus",
+     "alt_en": "A crowd of political supporters seen from behind at a rally in Patna, Bihar, with the stage out of focus"
+    }
+   },
+   "section": "भारत",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@533344a861ec05e9a1fd0facb32498be985ccd40/images/2026/12/bihar-congress-rjd-alliance-break-1255.jpg",
    "date": "2026-12-15"
   }
  },
@@ -5082,6 +5135,30 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@e4dccdeb2e43eb69eb52977cb45db1c3f55991c2/images/2026/12/amit-shah-jinnah-up-elections-1233.jpg",
    "post_id": "1570783019305634552",
    "title": "अमित शाह: अगर चुनाव गलत हो जाएँ तो यूपी में जिंन्हा को महिमामंडित किया जाएगा",
+   "date": "2026-12-15",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/west-bengal-coal-mine-explosion-1255.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@8a85808a691a16a804879ae47bc962a2d7c24250/images/2026/12/west-bengal-coal-mine-explosion-1255.jpg",
+   "post_id": "5235776696799225694",
+   "title": "पश्चिम बंगाल कोलियरी में विस्फोट, लगभग 50 खनिक फँसे",
+   "date": "2026-12-15",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/bihar-congress-rjd-alliance-break-1255.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@533344a861ec05e9a1fd0facb32498be985ccd40/images/2026/12/bihar-congress-rjd-alliance-break-1255.jpg",
+   "post_id": "4457336235220142451",
+   "title": "बिहार कांग्रेस ने RJD के साथ 30 साल का गठबंधन तोड़ने की सिफारिश की",
+   "date": "2026-12-15",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/supreme-court-erases-madras-court-comment-1255.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@038a3290f3857a80377faf42fb9704ab64436308/images/2026/12/supreme-court-erases-madras-court-comment-1255.jpg",
+   "post_id": "161889896333125179",
+   "title": "सुप्रीम कोर्ट ने मद्रास हाई कोर्ट की ईसाई धर्म पर टिप्पणी को हटाने का आदेश दिया",
    "date": "2026-12-15",
    "done": ""
   }
