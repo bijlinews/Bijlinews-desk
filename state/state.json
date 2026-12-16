@@ -407,7 +407,22 @@
   "विजय दिवस 2026: 16 दिसंबर को क्यों मनाया जाता है? जानें 1971 के युद्ध में भारत की ऐतिहासिक जीत की कहानी": "2026-12-16",
   "शाहरुख खान की 'किंग' में अनिल कपूर का दिखा खूंखार अंदाज, लुक ने खींचा ध्यान, फैंस हुए फिदा": "2026-12-16",
   "jailer 2 actress married: जेलर 2 फेम एक्ट्रेस अपेक्षा पोरवाल ने रचाई शादी, 6 साल डेटिंग के बाद लिए फेरे, कौन है दूल्हा?": "2026-12-16",
-  "एकता कपूर के बालाजी टेलीफिल्म्स के ऑफिस के गेट पर चलीं गोलियां, मौके पर पहुंची पुलिस": "2026-12-16"
+  "एकता कपूर के बालाजी टेलीफिल्म्स के ऑफिस के गेट पर चलीं गोलियां, मौके पर पहुंची पुलिस": "2026-12-16",
+  "donald trump": "2026-12-16",
+  "छत्तीसगढ़ विधानसभा में कार्यवाही के बीच सुरक्षाकर्मियों को धक्का देकर घुसे प्रदर्शनकारी, सामने आईं तस्वीरें": "2026-12-16",
+  "आसनसोल खदान में मिले 4 और शव, 1.2 km अंदर पहुंची रेस्क्यू टीम, ऑस्ट्रेलिया से आ रहे एक्सपर्ट": "2026-12-16",
+  "उत्तर भारत में घने कोहरे और कड़ाके की ठंड का अलर्ट, फ्लाइट-ट्रेन पर असर, पहाड़ों पर बर्फबारी के आसार": "2026-12-16",
+  "जिन्ना जी के बाद, अब 'जिन्ना श्रीवास्तव'! कांग्रेस के राजेंद्र पाल गौतम से एक कदम आगे बढ़ गए सपा सांसद लोधी": "2026-12-16",
+  "पाकिस्तान के बलूचिस्तान में चरमपंथियों ने सुरक्षा बलों के कैंप को बनाया निशाना, 12 की मौत": "2026-12-16",
+  "संडे को ईठा का बजा डंका, मातृभूमि की भी बढ़ी रफ्तार, रामायण ने फिर चौंकाया, जानें-": "2026-12-16",
+  "रोहित-कोहली चिन्नास्वामी स्टेडियम में आखिरी वनडे खेल सकते हैं: श्रीलंका से दूसरा मुकाबला आज; मोहम्मद सिराज ...": "2026-12-16",
+  "कब खेला जाएगा भारत बनाम श्रीलंका दूसरा वनडे, मैच शुरू होने का वक्त भी नोट कीजिए": "2026-12-16",
+  "bodies of four miners found from at least 50 trapped in indian coal mine": "2026-12-16",
+  "free trade agreement about to be signed, eu and india must conclude bilateral investment treaty soon: eu ambassador": "2026-12-16",
+  "ukraine, ai, energy security dominate final day of g20 discussions": "2026-12-16",
+  "energy security, fossil fuels, ai: what pm modi said at g20 summit in miami": "2026-12-16",
+  "bihar congress passes unanimous resolution to end 30-year-old alliance with rjd": "2026-12-16",
+  "protesters from tribal group lay siege to chhattisgarh assembly over reservation, land rights": "2026-12-16"
  },
  "posts": [
   {
@@ -2928,6 +2943,25 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/chhattisgarh-assembly-protest-security.html",
    "why": []
+  },
+  {
+   "date": "2026-12-16",
+   "trend": "आसनसोल खदान में मिले 4 और शव, 1.2 KM अंदर पहुंची रेस्क्यू टीम, ऑस्ट्रेलिया से आ रहे एक्सपर्ट",
+   "title": "आसनसोल खदान में 4 अतिरिक्त शव मिले, 1.2 किमी आगे ताज़ा हवा बेस स्थापित",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "trend": "उत्तर भारत में घने कोहरे और कड़ाके की ठंड का अलर्ट, फ्लाइट-ट्रेन पर असर, पहाड़ों पर बर्फबारी के आसार",
+   "title": "16‑21 दिसंबर तक उत्तर भारत में घना कोहरा, कड़ाके की ठंड, हिमालय में बर्फबारी की संभावना",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/north-india-fog-cold-snow.html",
+   "why": []
   }
  ],
  "photos": [
@@ -3110,7 +3144,7 @@
   "e4b8qnw4XqQ",
   "evlkOfkQ5rE"
  ],
- "groq_turn": 1,
+ "groq_turn": 2,
  "pending": {
   "5206684456735252162": {
    "article": {
@@ -4212,6 +4246,40 @@
    "section": "भारत",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@533344a861ec05e9a1fd0facb32498be985ccd40/images/2026/12/bihar-congress-rjd-alliance-break-1255.jpg",
    "date": "2026-12-15"
+  },
+  "4979126214332299298": {
+   "article": {
+    "title_hi": "आसनसोल खदान में 4 अतिरिक्त शव मिले, 1.2 किमी आगे ताज़ा हवा बेस स्थापित",
+    "slug_en": "asansol-mine-rescue-update",
+    "summary": [
+     "ब्लास्ट रविवार को हुआ, सात शव निकाले गए और चार अतिरिक्त शव मिले",
+     "लगभग 50‑53 खनिक अभी भी फंसे हुए हैं, विषाक्त गैसें और खराब वेंटिलेशन बचाव में बाधा बन रहे हैं",
+     "NDRF, सेना और ऑस्ट्रेलिया के विशेषज्ञ सहित बचाव दल ने 40 घंटे से अधिक बचाव कार्य जारी रखा। 85 सेना कर्मी तैनात किए गए हैं और रिस्क्यू टीम ने 1.2 किमी आगे ताज़ा हवा बेस स्थापित किया है।"
+    ],
+    "key_numbers": [
+     {
+      "value": "4",
+      "label": "अतिरिक्त शव"
+     },
+     {
+      "value": "1.2 किमी",
+      "label": "आगे बढ़ी दूरी"
+     },
+     {
+      "value": "85",
+      "label": "सेना कर्मी"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "A temporary fresh‑air rescue base with tents, ventilators and rescue vehicles set up about 1.2 km from the entrance of a coal mine in Asansol, West Bengal, with the mine shaft visible in the background",
+     "alt_en": "A temporary fresh‑air rescue base with tents, ventilators and rescue vehicles set up about 1.2 km from the entrance of a coal mine in Asansol, West Bengal, with the mine shaft visible in the background"
+    }
+   },
+   "section": "भारत",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@4c1f34c654ebd4243ea122d3652d12a7d87f0db8/images/2026/12/asansol-mine-rescue-update-0829.jpg",
+   "date": "2026-12-16"
   }
  },
  "topics": [
@@ -5037,6 +5105,22 @@
    "title": "छत्तीसगढ़ विधानसभा में तोड़फोड़, सुरक्षा प्रमुखों में बड़े बदलाव",
    "date": "2026-12-16",
    "done": ""
+  },
+  {
+   "file": "images/2026/12/asansol-mine-rescue-update-0829.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@4c1f34c654ebd4243ea122d3652d12a7d87f0db8/images/2026/12/asansol-mine-rescue-update-0829.jpg",
+   "post_id": "4979126214332299298",
+   "title": "आसनसोल खदान में 4 अतिरिक्त शव मिले, 1.2 किमी आगे ताज़ा हवा बेस स्थापित",
+   "date": "2026-12-16",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/north-india-fog-cold-snow-0829.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@2cc42591e2241cb5f991555e952951ca5c3027c0/images/2026/12/north-india-fog-cold-snow-0829.jpg",
+   "post_id": "5672767180827897414",
+   "title": "16‑21 दिसंबर तक उत्तर भारत में घना कोहरा, कड़ाके की ठंड, हिमालय में बर्फबारी की संभावना",
+   "date": "2026-12-16",
+   "done": ""
   }
  ],
  "shabdkosh": [
@@ -5181,6 +5265,13 @@
    "hi": "PCB",
    "status": "skip",
    "why": "only 0 readable reference sources"
+  },
+  {
+   "date": "2026-12-16",
+   "term": "Western disturbance",
+   "hi": "पश्चिमी व्यवधान",
+   "status": "skip",
+   "why": "AI unavailable: page prompt too large: groq: prompt too large for free limits"
   }
  ]
 }
