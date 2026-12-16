@@ -452,7 +452,19 @@
   "congress hardens stand on seat sharing, akhilesh says i.n.d.i.a alliance ‘strong’": "2026-12-16",
   "g20 summit: trump rejects global ai safeguards as world leaders raise concerns": "2026-12-16",
   "ex-jpmorgan banker had made similar sexual abuse claims at morgan stanley": "2026-12-16",
-  "donald trump hosts xi jinping for private dinner in miami, us-china ai guardrails in focus for talks": "2026-12-16"
+  "donald trump hosts xi jinping for private dinner in miami, us-china ai guardrails in focus for talks": "2026-12-16",
+  "price": "2026-12-16",
+  "priyansh arya": "2026-12-16",
+  "अनुरा कुमारा दिसानायके": "2026-12-16",
+  "पश्चिम बंगाल: ज़हरीली गैस और दमघोंटू हालात के बीच 40 घंटे से खदान में फंसे 57 मज़दूर": "2026-12-16",
+  "राजस्थान- लगातार दूसरे दिन पारा माइनस में, बारिश की चेतावनी: खेतों में पाला पड़ा, मैदानों में भी बर्फ जमी; क...": "2026-12-16",
+  "tvk नेता ने युवक को पैर चाटने के लिए मजबूर किया, dmk सांसद दयानिधि मारन ने राष्ट्रीय मानवाधिकार आयोग से की": "2026-12-16",
+  "ईठा ने 12वें दिन फिर उड़ाया गर्दा, बड़ा रिकॉर्ड भी बनाया, अब बस 2 करोड़ और कमाते": "2026-12-16",
+  "india coal mine blast death toll rises to 8; army joins rescue effort": "2026-12-16",
+  "india-us trade deal: what do delhi and washington gain from the $500bn pact?": "2026-12-16",
+  "the hindu morning digest: december 15, 2026": "2026-12-16",
+  "crpf seeks caste details of personnel nominated for republic day 2027 medals": "2026-12-16",
+  "separatists attack highway in pakistan’s balochistan, killing 10 civilians": "2026-12-16"
  },
  "posts": [
   {
@@ -3031,6 +3043,22 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/trump-ai-g20-florida.html",
    "why": []
+  },
+  {
+   "date": "2026-12-16",
+   "trend": "India coal mine blast death toll rises to 8; army joins rescue effort",
+   "title": "चिनाकुरी No. 3 कोयला खदान में ब्लास्ट से 8 मौतें, 50 तक कामगार फंसे",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/chinakuri-coal-mine-blast-deaths.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-16",
+   "trend": "अनुरा कुमारा दिसानायके",
+   "title": "अनुरा कुमारा दिसानायके 26 जनवरी 2027 को भारत के गणतंत्र दिवस के मुख्य अतिथि",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/sri-lanka-president-republic-day-guest.html",
+   "why": []
   }
  ],
  "photos": [
@@ -3215,7 +3243,7 @@
   "8fy9iwgJFms",
   "j2c7yf223Mk"
  ],
- "groq_turn": 1,
+ "groq_turn": 2,
  "pending": {
   "5206684456735252162": {
    "article": {
@@ -4453,7 +4481,8 @@
   "IPL",
   "IPL 2027",
   "भारत-EU व्यापार",
-  "मोदी-मेलेनी मुलाकात"
+  "मोदी-मेलेनी मुलाकात",
+  "गणतंत्र दिवस"
  ],
  "img_queue": [
   {
@@ -5285,6 +5314,22 @@
    "title": "ट्रम्प ने G20 में वैश्विक AI नियम को अस्वीकार किया, चीन के साथ सुरक्षा पर चर्चा का एजेंडा रखा",
    "date": "2026-12-16",
    "done": ""
+  },
+  {
+   "file": "images/2026/12/chinakuri-coal-mine-blast-deaths-1000.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@a224493ed7aa7d65d19998ff15cc9963ac4c4554/images/2026/12/chinakuri-coal-mine-blast-deaths-1000.jpg",
+   "post_id": "6892128748462795548",
+   "title": "चिनाकुरी No. 3 कोयला खदान में ब्लास्ट से 8 मौतें, 50 तक कामगार फंसे",
+   "date": "2026-12-16",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/sri-lanka-president-republic-day-guest-1000.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@5f4fafc177187597abf81582eb9db51ee614c1f9/images/2026/12/sri-lanka-president-republic-day-guest-1000.jpg",
+   "post_id": "5634532289062748404",
+   "title": "अनुरा कुमारा दिसानायके 26 जनवरी 2027 को भारत के गणतंत्र दिवस के मुख्य अतिथि",
+   "date": "2026-12-16",
+   "done": ""
   }
  ],
  "shabdkosh": [
@@ -5443,6 +5488,14 @@
    "hi": "AI गार्डरेल्स",
    "status": "skip",
    "why": "only 0 readable reference sources"
+  },
+  {
+   "date": "2026-12-16",
+   "term": "Free Trade Agreement",
+   "hi": "FTA",
+   "status": "new",
+   "url": "https://www.bijlinews.com/p/free-trade-agreement-kya-hai.html",
+   "title": "मुक्त व्यापार समझौता क्या है? आसान भाषा में, भारत के व्यापार पर असर"
   }
  ]
 }
