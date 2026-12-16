@@ -439,7 +439,20 @@
   "'greenland is ours, forever': trump makes stunning claim, thanks denmark & nato": "2026-12-16",
   "russia, ukraine agree on biggest prisoner swap in belarus amid ceasefire": "2026-12-16",
   "new video shows moments before chinese chef jacky liang was fatally beaten on nyc subway": "2026-12-16",
-  "trump says he wants a deal to end the ukraine war, stressing that negotiations require both sides.": "2026-12-16"
+  "trump says he wants a deal to end the ukraine war, stressing that negotiations require both sides.": "2026-12-16",
+  "baroda cricket team vs bihar cricket team match scorecard": "2026-12-16",
+  "up vs ker": "2026-12-16",
+  "vijay hazare trophy": "2026-12-16",
+  "jensen huang": "2026-12-16",
+  "मेलोनी ने pm मोदी के साथ सेल्फी शेयर की, दोनों देशों की दोस्ती का किया जिक्र": "2026-12-16",
+  "बिहार में rjd-कांग्रेस का 30 साल पुराना गठबंधन टूटा! राजेश राम ने किया ऐलान": "2026-12-16",
+  "जी20 समिट: रूस पर ट्रंप के बयान से असहमति जताते हुए ब्रिटेन क्या बोला?": "2026-12-16",
+  "न होटल, न पैलेस... ट्रंप के प्राइवेट लग्जरी रिजॉर्ट में हो रही है g-20 समिट": "2026-12-16",
+  "india news updates, 15 december 2026: bihar congress moves to end nearly 30-year alliance with rjd over delimitation bill": "2026-12-16",
+  "congress hardens stand on seat sharing, akhilesh says i.n.d.i.a alliance ‘strong’": "2026-12-16",
+  "g20 summit: trump rejects global ai safeguards as world leaders raise concerns": "2026-12-16",
+  "ex-jpmorgan banker had made similar sexual abuse claims at morgan stanley": "2026-12-16",
+  "donald trump hosts xi jinping for private dinner in miami, us-china ai guardrails in focus for talks": "2026-12-16"
  },
  "posts": [
   {
@@ -3002,6 +3015,22 @@
     "कुछ दावे पुष्ट नहीं हुए",
     "कुछ संख्याएँ स्रोतों में नहीं मिलीं"
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "trend": "मेलोनी ने PM मोदी के साथ सेल्फी शेयर की, दोनों देशों की दोस्ती का किया जिक्र",
+   "title": "मेलोनी ने मोदी के साथ मियामी में जी20 शिखर सम्मेलन में सेल्फी ली, भारत‑इटली मित्रता पर प्रकाश",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/meloni-modi-selfie-g20.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-16",
+   "trend": "G20 Summit: Trump rejects global AI safeguards as world leaders raise concerns",
+   "title": "ट्रम्प ने G20 में वैश्विक AI नियम को अस्वीकार किया, चीन के साथ सुरक्षा पर चर्चा का एजेंडा रखा",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/trump-ai-g20-florida.html",
+   "why": []
   }
  ],
  "photos": [
@@ -3182,9 +3211,11 @@
   "lbjhd6lfG-4",
   "kxmENO2ZJvc",
   "e4b8qnw4XqQ",
-  "evlkOfkQ5rE"
+  "evlkOfkQ5rE",
+  "8fy9iwgJFms",
+  "j2c7yf223Mk"
  ],
- "groq_turn": 3,
+ "groq_turn": 1,
  "pending": {
   "5206684456735252162": {
    "article": {
@@ -4421,7 +4452,8 @@
   "IPL 2027 ऑक्शन",
   "IPL",
   "IPL 2027",
-  "भारत-EU व्यापार"
+  "भारत-EU व्यापार",
+  "मोदी-मेलेनी मुलाकात"
  ],
  "img_queue": [
   {
@@ -5237,6 +5269,22 @@
    "title": "भारत‑EU निवेश सुरक्षा समझौता नहीं बना, व्यापार समझौते से अलग",
    "date": "2026-12-16",
    "done": ""
+  },
+  {
+   "file": "images/2026/12/meloni-modi-selfie-g20-0931.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@f14b9922334b9e1b3d484f4ffe2450751b901a77/images/2026/12/meloni-modi-selfie-g20-0931.jpg",
+   "post_id": "2975724291160175010",
+   "title": "मेलोनी ने मोदी के साथ मियामी में जी20 शिखर सम्मेलन में सेल्फी ली, भारत‑इटली मित्रता पर प्रकाश",
+   "date": "2026-12-16",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/trump-ai-g20-florida-0931.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@508fdc521d61fb1c3a2eedfb6d670bb724c9ec96/images/2026/12/trump-ai-g20-florida-0931.jpg",
+   "post_id": "8330283417242638252",
+   "title": "ट्रम्प ने G20 में वैश्विक AI नियम को अस्वीकार किया, चीन के साथ सुरक्षा पर चर्चा का एजेंडा रखा",
+   "date": "2026-12-16",
+   "done": ""
   }
  ],
  "shabdkosh": [
@@ -5388,6 +5436,13 @@
    "hi": "पश्चिमी व्यवधान",
    "status": "skip",
    "why": "AI unavailable: page prompt too large: groq: prompt too large for free limits"
+  },
+  {
+   "date": "2026-12-16",
+   "term": "AI guardrails",
+   "hi": "AI गार्डरेल्स",
+   "status": "skip",
+   "why": "only 0 readable reference sources"
   }
  ]
 }
