@@ -422,7 +422,24 @@
   "ukraine, ai, energy security dominate final day of g20 discussions": "2026-12-16",
   "energy security, fossil fuels, ai: what pm modi said at g20 summit in miami": "2026-12-16",
   "bihar congress passes unanimous resolution to end 30-year-old alliance with rjd": "2026-12-16",
-  "protesters from tribal group lay siege to chhattisgarh assembly over reservation, land rights": "2026-12-16"
+  "protesters from tribal group lay siege to chhattisgarh assembly over reservation, land rights": "2026-12-16",
+  "மழை": "2026-12-16",
+  "ಬಿಗ್ ಬಾಸ್ ಕನ್ನಡ": "2026-12-16",
+  "उत्तर भारत में घना कोहरा और कड़ाके की ठंड, फ्लाइट-ट्रेन पर असर, पहाड़ों पर बर्फबारी": "2026-12-16",
+  "2027": "2026-12-16",
+  "weather srinagar": "2026-12-16",
+  "'80 साल का गड्ढा 10 साल में बेचारे योगी जी कैसे भर सकेंगे', वाराणसी में बोले अमित शाह": "2026-12-16",
+  "ट्रंप ने पुतिन के साथ अपने रिश्तों पर क्या कहा, ज़ेलेंस्की की आलोचना क्यों की?": "2026-12-16",
+  "seafears safety, nuclear power & more: pm modi’s big push for global cooperation at g20 summit": "2026-12-16",
+  "g20 summit puts russia's putin on defensive over ukraine war": "2026-12-16",
+  "india and eu fail to conclude investment pact to coincide with trade deal": "2026-12-16",
+  "tribal protesters storm chhattisgarh assembly over 32% quota, forest rights; winter session adjourned sine die": "2026-12-16",
+  "'a concrete action plan': pm modi, albanese and carney agree to deepen ai and semiconductor ties at miami": "2026-12-16",
+  "punjab & haryana high court rejects gurmeet ram rahim plea for suspension of 20-year rape sentence": "2026-12-16",
+  "'greenland is ours, forever': trump makes stunning claim, thanks denmark & nato": "2026-12-16",
+  "russia, ukraine agree on biggest prisoner swap in belarus amid ceasefire": "2026-12-16",
+  "new video shows moments before chinese chef jacky liang was fatally beaten on nyc subway": "2026-12-16",
+  "trump says he wants a deal to end the ukraine war, stressing that negotiations require both sides.": "2026-12-16"
  },
  "posts": [
   {
@@ -2962,6 +2979,29 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/north-india-fog-cold-snow.html",
    "why": []
+  },
+  {
+   "date": "2026-12-16",
+   "trend": "2027",
+   "title": "वराणसी में 2027 IPL में लखनऊ सुपर जायंट्स के दो होम मैच, 281 खिलाड़ियों की नीलामी",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "trend": "India and EU fail to conclude investment pact to coincide with trade deal",
+   "title": "भारत‑EU निवेश सुरक्षा समझौता नहीं बना, व्यापार समझौते से अलग",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए",
+    "कुछ संख्याएँ स्रोतों में नहीं मिलीं"
+   ]
   }
  ],
  "photos": [
@@ -3144,7 +3184,7 @@
   "e4b8qnw4XqQ",
   "evlkOfkQ5rE"
  ],
- "groq_turn": 2,
+ "groq_turn": 3,
  "pending": {
   "5206684456735252162": {
    "article": {
@@ -4280,6 +4320,66 @@
    "section": "भारत",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@4c1f34c654ebd4243ea122d3652d12a7d87f0db8/images/2026/12/asansol-mine-rescue-update-0829.jpg",
    "date": "2026-12-16"
+  },
+  "2647096601603203673": {
+   "article": {
+    "title_hi": "वराणसी में 2027 IPL में लखनऊ सुपर जायंट्स के दो होम मैच, 281 खिलाड़ियों की नीलामी",
+    "slug_en": "ipl-2027-varanasi-lsg-matches",
+    "summary": [
+     "लखनऊ सुपर जायंट्स के दो होम मैच 2027 के IPL में वराणसी में होंगे",
+     "खिलाड़ी नीलामी में 281 खिलाड़ी शामिल, जिसमें बेन स्टोक्स और दीपक चाहर जैसे नाम चर्चा में",
+     "वराणसी में मैचों से उत्तर प्रदेश को पहला IPL अनुभव मिलेगा और बीसीसीआई के जश्न में नई संभावनाएँ जुड़ेंगी"
+    ],
+    "key_numbers": [
+     {
+      "value": "31 एकड़",
+      "label": "स्टेडियम का क्षेत्रफल"
+     },
+     {
+      "value": "450 करोड़ रुपये",
+      "label": "निर्माण लागत"
+     },
+     {
+      "value": "281",
+      "label": "नीलामी में कुल खिलाड़ी"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "An Indian cricket stadium in Varanasi with a pristine green pitch, empty stands and stadium lights glowing at dusk",
+     "alt_en": "An Indian cricket stadium in Varanasi with a pristine green pitch, empty stands and stadium lights glowing at dusk"
+    }
+   },
+   "section": "खेल",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@6b17b9dd4f680abc3316a5ba0f515c05e5df69ed/images/2026/12/ipl-2027-varanasi-lsg-matches-0858.jpg",
+   "date": "2026-12-16"
+  },
+  "2864789580740163026": {
+   "article": {
+    "title_hi": "भारत‑EU निवेश सुरक्षा समझौता नहीं बना, व्यापार समझौते से अलग",
+    "slug_en": "india-eu-investment-pact-failure",
+    "summary": [
+     "भारत और यूरोपीय संघ ने निवेश सुरक्षा समझौते के मुख्य शर्तों पर सहमति नहीं बनाई।",
+     "कर नीतियों और अंतर्राष्ट्रीय मध्यस्थता के तरीकों पर असहमति ने समझौते में देरी की।",
+     "बिना निवेश संधि के यूरोपीय कंपनियों का भारत में निवेश भरोसा प्रभावित हो सकता है।"
+    ],
+    "key_numbers": [
+     {
+      "value": "€133 बिलियन",
+      "label": "EU का भारत में 2024 का प्रत्यक्ष निवेश"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "A modern office conference room in New Delhi with a long table, two empty chairs opposite each other, and a stack of negotiation documents spread out on the table",
+     "alt_en": "A modern office conference room in New Delhi with a long table, two empty chairs opposite each other, and a stack of negotiation documents spread out on the table"
+    }
+   },
+   "section": "बिजनेस",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@056acf7c6a12a32943f10b3c5ac59038167fcd5a/images/2026/12/india-eu-investment-pact-failure-0858.jpg",
+   "date": "2026-12-16"
   }
  },
  "topics": [
@@ -4295,7 +4395,6 @@
   "Fed rate hike",
   "टाटा संस IPO",
   "दिल्ली कैपिटल्स",
-  "भारत-EU व्यापार",
   "शेयर बाजार गिरावट",
   "हरमनप्रीत कौर टेस्ट शतक",
   "गंगा जल समझौता",
@@ -4308,7 +4407,6 @@
   "Maatrubhumi",
   "एंजेलिना जोली",
   "रोहित शर्मा 600 छक्के",
-  "IPL 2027",
   "भारत-यूएस व्यापार",
   "SIM बाइंडिंग",
   "Meta आउटेज",
@@ -4321,7 +4419,9 @@
   "Avengers Doomsday",
   "भारत-अमेरिका व्यापार समझौता",
   "IPL 2027 ऑक्शन",
-  "IPL"
+  "IPL",
+  "IPL 2027",
+  "भारत-EU व्यापार"
  ],
  "img_queue": [
   {
@@ -5119,6 +5219,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@2cc42591e2241cb5f991555e952951ca5c3027c0/images/2026/12/north-india-fog-cold-snow-0829.jpg",
    "post_id": "5672767180827897414",
    "title": "16‑21 दिसंबर तक उत्तर भारत में घना कोहरा, कड़ाके की ठंड, हिमालय में बर्फबारी की संभावना",
+   "date": "2026-12-16",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/ipl-2027-varanasi-lsg-matches-0858.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@6b17b9dd4f680abc3316a5ba0f515c05e5df69ed/images/2026/12/ipl-2027-varanasi-lsg-matches-0858.jpg",
+   "post_id": "2647096601603203673",
+   "title": "वराणसी में 2027 IPL में लखनऊ सुपर जायंट्स के दो होम मैच, 281 खिलाड़ियों की नीलामी",
+   "date": "2026-12-16",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/india-eu-investment-pact-failure-0858.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@056acf7c6a12a32943f10b3c5ac59038167fcd5a/images/2026/12/india-eu-investment-pact-failure-0858.jpg",
+   "post_id": "2864789580740163026",
+   "title": "भारत‑EU निवेश सुरक्षा समझौता नहीं बना, व्यापार समझौते से अलग",
    "date": "2026-12-16",
    "done": ""
   }
