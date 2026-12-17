@@ -376,31 +376,23 @@
   "एकता कपूर के दफ़्तर के बाहर फ़ायरिंग मामले में मुख्य शूटर समेत दो हिरासत में": "2026-12-18",
   "सलमान खान ने की रजनीकांत की जमकर तारीफ, बोले- 'क्या गजब के इंसान हैं, दुनिया में मिले सबसे अच्छे इंसानों मे": "2026-12-18",
   "'कमेंट नहीं करुंगा...', ipl से psl पहुंचे लियाम लिविंगस्टोन का छलका दर्द, संन्यास की वजह बताई": "2026-12-18",
-  "indian railways to manufacture new bullet train of 350 kmph speed": "2026-12-18"
+  "indian railways to manufacture new bullet train of 350 kmph speed": "2026-12-18",
+  "real madrid vs": "2026-12-18",
+  "europa conference league": "2026-12-18",
+  "आसनसोल खदान हादसा: अंधेरे और जहरीली गैस के बीच फंसे मजदूरों के शरीर में क्या हो सकता है? डॉक्टर से समझें": "2026-12-18",
+  "भारत को मिला पहला स्वदेशी मिलिट्री ai मॉडल 'प्रथम', 50 करोड़ रुपये में सेना के लिए तैयार": "2026-12-18",
+  "what to know as howard lutnick testifies about nvidia and chip controls": "2026-12-18",
+  "interim india-us trade deal: india to face 17% tariff, but buys $500 billion us goods over five years": "2026-12-18",
+  "pm modi meets zelenskyy in brussels amid efforts to end russia-ukraine conflict": "2026-12-18",
+  "will invoke presidential rule if tamil nadu police is incompetent : madras high court issues warning": "2026-12-18",
+  "after z-plus cover, lalu yadav may get vvip zone bungalow in patna: sources": "2026-12-18",
+  "veeramani case: madras high court calls for suspension of ips officer arun, six other police personnel": "2026-12-18",
+  "andy burnham says u.k. will abolish parliament's unelected house of lords": "2026-12-18",
+  "indian-origin father killed wife & daughter before suicide in california: family was under debt, $3.5m ho": "2026-12-18",
+  "irgc says four tankers set ablaze as it begins ‘new phase’ in hormuz management": "2026-12-18",
+  "trump says taiwan wasn't discussed much in his meeting with china's xi": "2026-12-18"
  },
  "posts": [
-  {
-   "date": "2026-11-17",
-   "trend": "mars rover",
-   "title": "मंगल पर क्यूरियोसिटी ने शुद्ध सल्फर क्रिस्टल की खोज की",
-   "status": "draft",
-   "url": "https://www.bijlinews.com/",
-   "why": [
-    "safe mode: PUBLISH_MODE=draft",
-    "fact-check FIX"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "trend": "നെടുമ്പാശ്ശേരി",
-   "title": "नेडुम्बासेरी हवाई अड्डे के पास मिनी कूपर दुर्घटना में 3 मृत, 19 वर्षीय सुहैल को 6 नवंबर को जमानत",
-   "status": "draft",
-   "url": "https://www.bijlinews.com/",
-   "why": [
-    "safe mode: PUBLISH_MODE=draft",
-    "संवेदनशील विषय"
-   ]
-  },
   {
    "date": "2026-11-17",
    "trend": "एशिया कप",
@@ -3028,6 +3020,25 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/asansol-mine-blast-rescue.html",
    "why": []
+  },
+  {
+   "date": "2026-12-18",
+   "trend": "आसनसोल खदान हादसा: अंधेरे और जहरीली गैस के बीच फंसे मजदूरों के शरीर में क्या हो सकता है? डॉक्टर से समझें",
+   "title": "आसनसोल खदान हादसे में फंसे मजदूरों की स्थिति, 84 घंटे, 18 शरीर मिले",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "trend": "Will Invoke Presidential Rule If Tamil Nadu Police Is Incompetent : Madras High Court Issues Warning",
+   "title": "कोलथुर अतिक्रमण मामले में पुलिस अक्षम रहने पर राष्ट्रपति शासन की चेतावनी",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/tamil-nadu-presidential-rule-warning.html",
+   "why": []
   }
  ],
  "photos": [
@@ -3212,7 +3223,7 @@
   "8fy9iwgJFms",
   "j2c7yf223Mk"
  ],
- "groq_turn": 2,
+ "groq_turn": 3,
  "pending": {
   "1044363537434251754": {
    "article": {
@@ -4472,6 +4483,40 @@
    "section": "भारत",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@dd89ea46f984db2dfbb6191e0f40de0a9185f356/images/2026/12/asansol-mine-blast-deaths-18-2123.jpg",
    "date": "2026-12-17"
+  },
+  "1265940739261385338": {
+   "article": {
+    "title_hi": "आसनसोल खदान हादसे में फंसे मजदूरों की स्थिति, 84 घंटे, 18 शरीर मिले",
+    "slug_en": "asansol-coal-mine-rescue-update",
+    "summary": [
+     "13 दिसंबर को चिनाकुरी खदान में विस्फोट हुआ, कई मजदूर फँसे।",
+     "रिस्क्यू टीम ने आधे हिस्से तक पहुँच बनाई, वेंटिलेशन बारीकी से मॉनिटर किया जा रहा है।",
+     "प्रधानमंत्री ने प्रत्येक मृतक के परिवार को 2 लाख रुपये की सहायता की घोषणा की।"
+    ],
+    "key_numbers": [
+     {
+      "value": "84 घंटे",
+      "label": "फँसे रहने का समय"
+     },
+     {
+      "value": "18",
+      "label": "थर्सडे मिले शवों की संख्या"
+     },
+     {
+      "value": "2 लाख रुपये",
+      "label": "परिवार को सहायता राशि"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "The entrance of a coal mine in Asansol, West Bengal, with rescue vehicles and ventilation fans parked under an overcast sky",
+     "alt_en": "The entrance of a coal mine in Asansol, West Bengal, with rescue vehicles and ventilation fans parked under an overcast sky"
+    }
+   },
+   "section": "हेल्थ",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@daddaa4ea35faf05a5836442180b3214ebad4fca/images/2026/12/asansol-coal-mine-rescue-update-0221.jpg",
+   "date": "2026-12-18"
   }
  },
  "topics": [
@@ -5481,6 +5526,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@e0db5fdd5c1d5498c418d1804ddfa1a9831000b0/images/2026/12/asansol-mine-blast-rescue-0209.jpg",
    "post_id": "7276418058104145377",
    "title": "आसनसोल हादसे में 2 लाख रुपये एक्स‑ग्रैसिया, 26 खनिक अभी भी फंसे",
+   "date": "2026-12-18",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/asansol-coal-mine-rescue-update-0221.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@daddaa4ea35faf05a5836442180b3214ebad4fca/images/2026/12/asansol-coal-mine-rescue-update-0221.jpg",
+   "post_id": "1265940739261385338",
+   "title": "आसनसोल खदान हादसे में फंसे मजदूरों की स्थिति, 84 घंटे, 18 शरीर मिले",
+   "date": "2026-12-18",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/tamil-nadu-presidential-rule-warning-0221.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@177484377bfd2530c7e3a591e99d571a1d2145a4/images/2026/12/tamil-nadu-presidential-rule-warning-0221.jpg",
+   "post_id": "5229370576098488197",
+   "title": "कोलथुर अतिक्रमण मामले में पुलिस अक्षम रहने पर राष्ट्रपति शासन की चेतावनी",
    "date": "2026-12-18",
    "done": ""
   }
