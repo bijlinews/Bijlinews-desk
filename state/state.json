@@ -405,30 +405,25 @@
   "एपस्टीन फ़ाइल्स पर ट्रंप क्यों घिरे, विधेयक में क्या है और कब जारी होंगे नए दस्तावेज़?": "2026-12-18",
   "संसद के 700 साल पुराने सिस्टम को खत्म करेगा uk, 800 सदस्यों वाले उच्च सदन को खत्म किया जाएगा": "2026-12-18",
   "शेयर मार्केट में आज भी नहीं लौटी रौनक... sensex-nifty धड़ाम, ये रही वजह": "2026-12-18",
-  "gold-silver cheaper: डेढ़ लाख से नीचे फिसली चांदी... सोने में भी बड़ी गिरावट, जानिए 18k, 22k और 24k के रेट": "2026-12-18"
+  "gold-silver cheaper: डेढ़ लाख से नीचे फिसली चांदी... सोने में भी बड़ी गिरावट, जानिए 18k, 22k और 24k के रेट": "2026-12-18",
+  "పే కమిషన్": "2026-12-18",
+  "madras high court": "2026-12-18",
+  "om operation mole 2026": "2026-12-18",
+  "golmaal 5 trailer": "2026-12-18",
+  "km nataraj": "2026-12-18",
+  "भारतीय रिज़र्व बैंक": "2026-12-18",
+  "आसनसोल खदान हादसा: किसी को पिता तो किसी को पति का इंतज़ार": "2026-12-18",
+  "cm कमल योजना में आवेदन किया और फॉर्म रिजेक्ट हो गया? जानें अब क्या करना है": "2026-12-18",
+  "मौसम का हाल: शीतलहर और कोहरे की चपेट में यूपी, आज के लिए भी चेतावनी जारी; ठंड के बीच बदला गया स्कूलों का समय": "2026-12-18",
+  "शेख हसीना की वापसी से पहले सिंगापुर रवाना हुए बांग्लादेश के सेना प्रमुख, दौरे की टाइमिंग पर उठे सवाल": "2026-12-18",
+  "कीर्ति आजाद की लोकसभा सदस्यता होगी खत्म? tmc की मांग पर बोलीं महुआ मोइत्रा": "2026-12-18",
+  "अडानी ग्रुप लॉन्च करेगा एयरलाइन! indigo को-फाउंडर राकेश गंगवाल से चल रही बातचीत": "2026-12-18",
+  "आ रही दुनिया की सबसे सस्ती harley-davidson, कन्फर्म हुई x350t की लॉन्च डेट": "2026-12-18",
+  "तबु संग रिलेशनशिप अफवाहों पर नागार्जुन ने तोड़ी चुप्पी, बोले- मैंने उनके लिए": "2026-12-18",
+  "दर्द सहकर गोविंदा के बेटे यशवर्धन ने 10 घंटे में शूट किया गाना, पापा को दी टक्कर, सुनीता बोलीं- फिल्म हिट है": "2026-12-18",
+  "अवेंजर्स: डूम्सडे (2026)": "2026-12-18"
  },
  "posts": [
-  {
-   "date": "2026-11-17",
-   "trend": "আগামীকালের আবহাওয়া",
-   "title": "अकवान चक्रवात 20 नवंबर को अंध्र प्रदेश के तट पर उतरने की संभावना, 145 किमी/घंटा तेज़ हवाएँ",
-   "status": "draft",
-   "url": "https://www.bijlinews.com/",
-   "why": [
-    "safe mode: PUBLISH_MODE=draft"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "trend": "nvidia results",
-   "title": "Nvidia के शेयर 3% से अधिक गिरे, कोलेट क्रेस अंतरिम CEO के तहत आय रिपोर्ट का इंतजार",
-   "status": "draft",
-   "url": "https://www.bijlinews.com/",
-   "why": [
-    "safe mode: PUBLISH_MODE=draft",
-    "संवेदनशील विषय"
-   ]
-  },
   {
    "date": "2026-11-17",
    "trend": "nvidia earnings report",
@@ -3051,6 +3046,24 @@
    "why": [
     "fact-check FIX"
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "trend": "madras high court",
+   "title": "Madras High Court ने अनुच्छेद 356 के तहत राष्ट्रपति शासन की चेतावनी दी",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FAIL"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "trend": "km nataraj",
+   "title": "सुप्रीम कोर्ट कॉलेजियम ने के.एम. नटराज को जज के रूप में सुझाया",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/km-nataraj-judicial-appointment.html",
+   "why": []
   }
  ],
  "photos": [
@@ -3235,7 +3248,7 @@
   "8fy9iwgJFms",
   "j2c7yf223Mk"
  ],
- "groq_turn": 1,
+ "groq_turn": 2,
  "pending": {
   "1044363537434251754": {
    "article": {
@@ -4563,6 +4576,40 @@
    "section": "भारत",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@a56bc87111ca85da49c25cead3b97c216634ee86/images/2026/12/asansol-coal-mine-explosion-deaths-1216.jpg",
    "date": "2026-12-18"
+  },
+  "5491782468431650345": {
+   "article": {
+    "title_hi": "Madras High Court ने अनुच्छेद 356 के तहत राष्ट्रपति शासन की चेतावनी दी",
+    "slug_en": "madras-high-court-presidential-rule-warning",
+    "summary": [
+     "Madras High Court ने 17 दिसंबर 2026 को मिर फ़ेरोज़ अली की भूमि अतिक्रमण याचिका पर सुनवाई की",
+     "जज ने तमिलनाडु सरकार और पुलिस को अनुच्छेद 356 के तहत राष्ट्रपति शासन और CRPF तैनाती की चेतावनी दी",
+     "यदि आदेशों का पालन नहीं हुआ तो राज्य में कानून व्यवस्था बिगड़ सकती है"
+    ],
+    "key_numbers": [
+     {
+      "value": "17 दिसंबर 2026",
+      "label": "सुनवाई की तिथि"
+     },
+     {
+      "value": "6.7 एकड़",
+      "label": "भू‑क्षेत्र"
+     },
+     {
+      "value": "200 परिवार",
+      "label": "रहने वाले परिवार"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "The front of a high court building in Chennai with a police vehicle parked near the entrance",
+     "alt_en": "The front of a high court building in Chennai with a police vehicle parked near the entrance"
+    }
+   },
+   "section": "भारत",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@57fe4d21179bf8805a9437a126d02c9b9cbefadf/images/2026/12/madras-high-court-presidential-rule-warning-1252.jpg",
+   "date": "2026-12-18"
   }
  },
  "topics": [
@@ -4611,7 +4658,8 @@
   "रोहित शर्मा",
   "फसल बीमा",
   "मोदी विदेश व्यापार",
-  "मोदी-ज़ेलेंस्की मुलाकात"
+  "मोदी-ज़ेलेंस्की मुलाकात",
+  "KM नटराज नियुक्ति"
  ],
  "img_queue": [
   {
@@ -5606,6 +5654,22 @@
    "title": "आसनसोल चिनाकुरी नं.3 कोयला खदान विस्फोट में मौतें 42 तक बढ़ी",
    "date": "2026-12-18",
    "done": ""
+  },
+  {
+   "file": "images/2026/12/madras-high-court-presidential-rule-warning-1252.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@57fe4d21179bf8805a9437a126d02c9b9cbefadf/images/2026/12/madras-high-court-presidential-rule-warning-1252.jpg",
+   "post_id": "5491782468431650345",
+   "title": "Madras High Court ने अनुच्छेद 356 के तहत राष्ट्रपति शासन की चेतावनी दी",
+   "date": "2026-12-18",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/km-nataraj-judicial-appointment-1252.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@426e5ffdf5ac268c5635f3597c4e7f943f6cf3a3/images/2026/12/km-nataraj-judicial-appointment-1252.jpg",
+   "post_id": "3680342161356481121",
+   "title": "सुप्रीम कोर्ट कॉलेजियम ने के.एम. नटराज को जज के रूप में सुझाया",
+   "date": "2026-12-18",
+   "done": ""
   }
  ],
  "shabdkosh": [
@@ -5807,6 +5871,14 @@
    "hi": "EU",
    "status": "skip",
    "why": "problems left after 3 fixes: numbers not in the sources: 2027; At 'EU को चलाने का मुख्य कानूनी ढांचा': The page claims the 1993 Joint Political Statement and 1994 Cooperation Agreement are the main legal framework for running the EU. The sources state these are foundational agreements for the bilateral partnership between India"
+  },
+  {
+   "date": "2026-12-18",
+   "term": "Collegium",
+   "hi": "कॉलेजियम",
+   "status": "new",
+   "url": "https://www.bijlinews.com/p/collegium-kya-hai.html",
+   "title": "कॉलेजियम क्या है? आसान भाषा में, सुप्रीम कोर्ट में जज नियुक्ति पर असर"
   }
  ]
 }
