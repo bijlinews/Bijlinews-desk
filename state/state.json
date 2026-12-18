@@ -390,30 +390,24 @@
   "andy burnham says u.k. will abolish parliament's unelected house of lords": "2026-12-18",
   "indian-origin father killed wife & daughter before suicide in california: family was under debt, $3.5m ho": "2026-12-18",
   "irgc says four tankers set ablaze as it begins ‘new phase’ in hormuz management": "2026-12-18",
-  "trump says taiwan wasn't discussed much in his meeting with china's xi": "2026-12-18"
+  "trump says taiwan wasn't discussed much in his meeting with china's xi": "2026-12-18",
+  "amritsar": "2026-12-18",
+  "real madrid football": "2026-12-18",
+  "आसनसोल खदान हादसा: महाकाली से पूछिए, हम चमत्कार वाली जगह पर हैं, ऑस्ट्रेलियाई विशेषज्ञ ने क्यों कहा ऐसा": "2026-12-18",
+  "पश्चिम बंगाल की कोयला खदान में छह और शव मिले, मरने वालों की संख्या 42 हुई": "2026-12-18",
+  "यूपी की महिलाओं में cm कमल योजना का क्रेज, 20 हजार रुपये के लिए 3 दिन में आए 4.64 लाख आवेदन": "2026-12-18",
+  "सुप्रीम कोर्ट से संभल मस्जिद कमेटी को झटका, निचली अदालत का सर्वे का आदेश बरकरार": "2026-12-18",
+  "अमेरिका: ट्रंप का दावा- कई बड़े व्यापार समझौते कतार में, भारत में अमेरिकी कंपनियों को मिलेगी शुल्क से छूट": "2026-12-18",
+  "शरद पवार की ncp से नाता तोड़ेगी कांग्रेस?, india गठबंधन से बाहर करने का प्रस्ताव पारित": "2026-12-18",
+  "4 देशों के दौरे से लौटेंगे pm मोदी, bjp ने बनाया ग्रैंड वेलकम प्लान, कैबिनेट मंत्री पालम एयरपोर्ट पर करेंगे स्वागत": "2026-12-18",
+  "अमृतसर में तरनतारन रोड पर भीषण धमाका, एक किलोमीटर तक गूंजी आवाज, कई दुकानों के लेंटर गिरे, राहगीर घायल": "2026-12-18",
+  "तमिलनाडु: हाई कोर्ट ने दी राष्ट्रपति शासन लगाने की चेतावनी, क्या उसके पास है यह अधिकार है?": "2026-12-18",
+  "एपस्टीन फ़ाइल्स पर ट्रंप क्यों घिरे, विधेयक में क्या है और कब जारी होंगे नए दस्तावेज़?": "2026-12-18",
+  "संसद के 700 साल पुराने सिस्टम को खत्म करेगा uk, 800 सदस्यों वाले उच्च सदन को खत्म किया जाएगा": "2026-12-18",
+  "शेयर मार्केट में आज भी नहीं लौटी रौनक... sensex-nifty धड़ाम, ये रही वजह": "2026-12-18",
+  "gold-silver cheaper: डेढ़ लाख से नीचे फिसली चांदी... सोने में भी बड़ी गिरावट, जानिए 18k, 22k और 24k के रेट": "2026-12-18"
  },
  "posts": [
-  {
-   "date": "2026-11-17",
-   "trend": "एशिया कप",
-   "title": "भारत ने पाकिस्तान को एक विकेट से हराया, वेंगसरकर ने खिलाड़ियों के बर्ताव की की आलोचना",
-   "status": "draft",
-   "url": "https://www.bijlinews.com/",
-   "why": [
-    "safe mode: PUBLISH_MODE=draft",
-    "संवेदनशील विषय"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "trend": "marvel avengers doomsday",
-   "title": "एवेंजर्स: डूमसडे की एडवांस बुकिंग शुरू, बड़े शहरों में सॉल-आउट",
-   "status": "draft",
-   "url": "https://www.bijlinews.com/",
-   "why": [
-    "safe mode: PUBLISH_MODE=draft"
-   ]
-  },
   {
    "date": "2026-11-17",
    "trend": "আগামীকালের আবহাওয়া",
@@ -3039,6 +3033,24 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/tamil-nadu-presidential-rule-warning.html",
    "why": []
+  },
+  {
+   "date": "2026-12-18",
+   "trend": "amritsar",
+   "title": "अमृतसर में विस्फोट, भवन ढहा, दो लोग घायल",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/amritsar-tarn-taran-road-blast.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-18",
+   "trend": "आसनसोल खदान हादसा: महाकाली से पूछिए, हम चमत्कार वाली जगह पर हैं, ऑस्ट्रेलियाई विशेषज्ञ ने क्यों कहा ऐसा",
+   "title": "आसनसोल चिनाकुरी नं.3 कोयला खदान विस्फोट में मौतें 42 तक बढ़ी",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX"
+   ]
   }
  ],
  "photos": [
@@ -3223,7 +3235,7 @@
   "8fy9iwgJFms",
   "j2c7yf223Mk"
  ],
- "groq_turn": 3,
+ "groq_turn": 1,
  "pending": {
   "1044363537434251754": {
    "article": {
@@ -4517,6 +4529,40 @@
    "section": "हेल्थ",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@daddaa4ea35faf05a5836442180b3214ebad4fca/images/2026/12/asansol-coal-mine-rescue-update-0221.jpg",
    "date": "2026-12-18"
+  },
+  "5483724256710895060": {
+   "article": {
+    "title_hi": "आसनसोल चिनाकुरी नं.3 कोयला खदान विस्फोट में मौतें 42 तक बढ़ी",
+    "slug_en": "asansol-coal-mine-explosion-deaths",
+    "summary": [
+     "चिनाकुरी नं.3 कोयला खदान में विस्फोट हुआ, 15 दिसंबर को 50 से अधिक कामगार फँसे।",
+     "मृत्यु संख्या 42 तक बढ़ी और 84 घंटे बाद भी 44 कामगार फँसे माने जा रहे हैं।",
+     "प्रधानमंत्री मोदी ने हाई‑लेवल बैठक की अध्यक्षता की, गृह मंत्री अमित शाह भी शामिल, और ऑस्ट्रेलियाई विशेषज्ञ आर्नोल्ड डिक्स ने मदद की।"
+    ],
+    "key_numbers": [
+     {
+      "value": "42",
+      "label": "मृत्यु संख्या"
+     },
+     {
+      "value": "50",
+      "label": "फँसे कामगार (15 दिसंबर)"
+     },
+     {
+      "value": "44",
+      "label": "अब भी फँसे कामगार"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "A wide shot of a coal mine entrance with heavy rescue equipment and emergency vehicles parked in front, set against a dusty industrial landscape in Asansol at dusk.",
+     "alt_en": "A wide shot of a coal mine entrance with heavy rescue equipment and emergency vehicles parked in front, set against a dusty industrial landscape in Asansol at dusk."
+    }
+   },
+   "section": "भारत",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@a56bc87111ca85da49c25cead3b97c216634ee86/images/2026/12/asansol-coal-mine-explosion-deaths-1216.jpg",
+   "date": "2026-12-18"
   }
  },
  "topics": [
@@ -5542,6 +5588,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@177484377bfd2530c7e3a591e99d571a1d2145a4/images/2026/12/tamil-nadu-presidential-rule-warning-0221.jpg",
    "post_id": "5229370576098488197",
    "title": "कोलथुर अतिक्रमण मामले में पुलिस अक्षम रहने पर राष्ट्रपति शासन की चेतावनी",
+   "date": "2026-12-18",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/amritsar-tarn-taran-road-blast-1216.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@7355a94810e6e0db753fd735c68a5879ae3050e3/images/2026/12/amritsar-tarn-taran-road-blast-1216.jpg",
+   "post_id": "2901765484692262191",
+   "title": "अमृतसर में विस्फोट, भवन ढहा, दो लोग घायल",
+   "date": "2026-12-18",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/asansol-coal-mine-explosion-deaths-1216.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@a56bc87111ca85da49c25cead3b97c216634ee86/images/2026/12/asansol-coal-mine-explosion-deaths-1216.jpg",
+   "post_id": "5483724256710895060",
+   "title": "आसनसोल चिनाकुरी नं.3 कोयला खदान विस्फोट में मौतें 42 तक बढ़ी",
    "date": "2026-12-18",
    "done": ""
   }
