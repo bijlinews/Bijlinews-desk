@@ -385,7 +385,26 @@
   "బ్యాంక్ సెలవు": "2026-12-19",
   "అమరావతి": "2026-12-19",
   "india vs sri lanka (dec 19, 2026) international cricket council pre match breakdown and analysis": "2026-12-19",
-  "jacky": "2026-12-19"
+  "jacky": "2026-12-19",
+  "singapore vs thailand": "2026-12-19",
+  "brn vs bhu": "2026-12-19",
+  "தொல். திருமாவளவன்": "2026-12-19",
+  "ഇന്ത്യ": "2026-12-19",
+  "रणबीर कपूर": "2026-12-19",
+  "rinku singh": "2026-12-19",
+  "सीएम कमल योजना को hc में दी गई चुनौती, cm योगी बोले-फेल करने की रचिए साजिश, कामयाब नहीं होगी": "2026-12-19",
+  "कहीं घना कोहरा तो कहीं शीतलहर का असर, कड़ाके की ठंड के बीच दिल्ली-up समेत 10 राज्यों में घनी धुंध का अलर्ट": "2026-12-19",
+  "360 kg ड्रग्स बरामद, 4 pak तस्कर गिरफ्तार... भारतीय नौसेना और मॉरीशस कोस्ट गार्ड के संयुक्त अभियान में मिली सफलता": "2026-12-19",
+  "bjp की राष्ट्रीय कार्यकारी समिति में जुड़े 2 नए नाम, रविशंकर प्रसाद और तेजस्वी सूर्या को लिस्ट में मिली जगह": "2026-12-19",
+  "यूपी चुनाव 2027: बसपा ने विधानसभा उम्मीदवारों की चौथी सूची जारी की, 16 प्रत्याशियों के नाम का एलान": "2026-12-19",
+  "मोहन भागवत ने शादी और बच्चे पैदा करने को लेकर ऐसा क्या कहा कि विपक्षी नेताओं ने उठाए सवाल": "2026-12-19",
+  "वर्ल्ड हिंदू कांग्रेस में अमित शाह ने बताए 3 लक्ष्य, बोले- 'घुसपैठियों को बाहर निकालने का मिशन रुकने वाला न": "2026-12-19",
+  "संत के वेश में 5वीं के स्टूडेंट की अंतिम विदाई: क्लास में हुई थी मौत, संत बनना चाहता था; गुल्लक के पैसे भी ...": "2026-12-19",
+  "'देश के लोकतंत्र को हाईजैक कर रखा है', राहुल गांधी का केंद्र सरकार पर बड़ा हमला": "2026-12-19",
+  "पंच जैसा ही है मेक्सिको का ये नन्हा बंदर! सॉफ्ट टॉय को नहीं छोड़ रहा पाब्लिटो, वीडियो भावुक कर देगा": "2026-12-19",
+  "'समझौता नहीं हुआ तो वापस बुला लेंगे सैनिक...', डोनाल्ड ट्रंप की दक्षिण कोरिया को सीधी चेतावनी": "2026-12-19",
+  "वेनेजुएला के बाद अब क्यूबा? एक्शन की तैयारी में ट्रंप, सेना की सीक्रेट बैठक": "2026-12-19",
+  "नेशनल हेराल्ड मामला: सुब्रमण्यम स्वामी को 13 जनवरी को अदालत में पेश होने का निर्देश": "2026-12-19"
  },
  "posts": [
   {
@@ -3010,6 +3029,24 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/india-beats-bangladesh-u19-women-asia.html",
    "why": []
+  },
+  {
+   "date": "2026-12-19",
+   "trend": "रणबीर कपूर",
+   "title": "Ramayana ने 42वें दिन 1.25 करोड़ कमाए, 17 दिसंबर को JioHotstar पर डिजिटल प्रीमियर",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/ramayana-box-office-ott-release.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-19",
+   "trend": "360 KG ड्रग्स बरामद, 4 PAK तस्कर गिरफ्तार... भारतीय नौसेना और मॉरीशस कोस्ट गार्ड के संयुक्त अभियान में मिली सफलता",
+   "title": "भारतीय नौसेना- मॉरीशस कोस्ट गार्ड ने 360 किग्रा क्रिस्टल मेथ बरामद, 4 पाकिस्तानी व 5 ईरानी गिरफ्तार",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX"
+   ]
   }
  ],
  "photos": [
@@ -3195,7 +3232,7 @@
   "j2c7yf223Mk",
   "Z6s3c2qxbXQ"
  ],
- "groq_turn": 1,
+ "groq_turn": 2,
  "pending": {
   "7058630012104802917": {
    "article": {
@@ -4596,6 +4633,39 @@
    "section": "भारत",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@01ab99435a4ed13a61f4cdac7bc28ed0e70765a1/images/2026/12/west-bengal-election-office-fire-0051.jpg",
    "date": "2026-12-19"
+  },
+  "2055264216001762092": {
+   "article": {
+    "title_hi": "भारतीय नौसेना- मॉरीशस कोस्ट गार्ड ने 360 किग्रा क्रिस्टल मेथ बरामद, 4 पाकिस्तानी व 5 ईरानी गिरफ्तार",
+    "slug_en": "indian-navy-mauritius-drug-seizure",
+    "summary": [
+     "16 दिसंबर को भारतीय नौसेना और मॉरीशस कोस्ट गार्ड के संयुक्त 36‑घंटे के ऑपरेशन में 360 किलोग्राम क्रिस्टल मेथ बरामद किया गया।",
+     "बरामद पदार्थ की कीमत लगभग ₹1,050 करोड़ या 5.4 बिलियन मॉरिशियन रुपये बताई गई।"
+    ],
+    "key_numbers": [
+     {
+      "value": "360 किलोग्राम",
+      "label": "बरामद ड्रग की मात्रा"
+     },
+     {
+      "value": "₹1,050 करोड़",
+      "label": "ड्रग की अनुमानित कीमत"
+     },
+     {
+      "value": "36 घंटे",
+      "label": "ऑपरेशन की अवधि"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "An Indian Navy frigate and a Mauritius Coast Guard patrol boat moored side by side at a tropical harbor, with a sealed evidence crate and police tape on the dock beside them.",
+     "alt_en": "An Indian Navy frigate and a Mauritius Coast Guard patrol boat moored side by side at a tropical harbor, with a sealed evidence crate and police tape on the dock beside them."
+    }
+   },
+   "section": "भारत",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@bc6f2c5d89fd388901c6b43ecca6ed745fd99466/images/2026/12/indian-navy-mauritius-drug-seizure-1235.jpg",
+   "date": "2026-12-19"
   }
  },
  "topics": [
@@ -4646,7 +4716,8 @@
   "KM नटराज नियुक्ति",
   "भारत-EU व्यापार",
   "भारत बनाम श्रीलंका",
-  "U19 महिला क्रिकेट"
+  "U19 महिला क्रिकेट",
+  "Ramayana फिल्म"
  ],
  "img_queue": [
   {
@@ -5739,6 +5810,22 @@
    "date": "2026-12-19",
    "done": "2026-12-19",
    "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoyqsGUjqommU3M6aCGkLaJyEYLXfzqhu8u29Xq1hTDVH2JOo56-3K0lbmRvUb_uweP70MHX47RhBVQUlDC8opG3RL8JCYqdgz_S9qqsJOc5HM_0JNIH9WkRnohkC5Wd-gDlBghINNvv6yHxeVwBXd2j1TjJTEJO9l8xvlNu2plVmP5QJsvqK9kJFSyuyO/s1600/india-beats-bangladesh-u19-women-asia-cup-0051.jpg"
+  },
+  {
+   "file": "images/2026/12/ramayana-box-office-ott-release-1235.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@682cc581fc9a40e1c00be9b826882228616f4a09/images/2026/12/ramayana-box-office-ott-release-1235.jpg",
+   "post_id": "4884093209634478960",
+   "title": "Ramayana ने 42वें दिन 1.25 करोड़ कमाए, 17 दिसंबर को JioHotstar पर डिजिटल प्रीमियर",
+   "date": "2026-12-19",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/indian-navy-mauritius-drug-seizure-1235.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@bc6f2c5d89fd388901c6b43ecca6ed745fd99466/images/2026/12/indian-navy-mauritius-drug-seizure-1235.jpg",
+   "post_id": "2055264216001762092",
+   "title": "भारतीय नौसेना- मॉरीशस कोस्ट गार्ड ने 360 किग्रा क्रिस्टल मेथ बरामद, 4 पाकिस्तानी व 5 ईरानी गिरफ्तार",
+   "date": "2026-12-19",
+   "done": ""
   }
  ],
  "shabdkosh": [
@@ -5969,6 +6056,13 @@
    "hi": "पावरप्ले",
    "status": "skip",
    "why": "too thin (399 words)"
+  },
+  {
+   "date": "2026-12-19",
+   "term": "pay-per-view",
+   "hi": "पे‑पर‑व्यू",
+   "status": "skip",
+   "why": "only 1 readable reference sources"
   }
  ]
 }
