@@ -105,75 +105,135 @@
  },
  "pending": {
   "repo": {
-   "period": "2026-12-04",
+   "period": "2026-12-18",
    "values": {
-    "decision_date": "2026-12-04",
+    "decision_date": "2026-12-18",
     "rate": "6.00",
-    "prev_rate": "5.50"
+    "prev_rate": "5.50",
+    "sdf": "5.75",
+    "msf": "6.25",
+    "next_start": "2027-02-03",
+    "next_end": "2027-02-05"
    },
    "quotes": {
     "decision_date": {
-     "quote": "held between December 2 and December 4",
-     "source": 5
+     "quote": "press release dated 18 December 2026",
+     "source": 1
     },
     "rate": {
-     "quote": "raise the repo rate by 50 basis points to 6 percent",
-     "source": 4
+     "quote": "increased the policy repo rate by 50 basis points from 5.50% to 6.00%",
+     "source": 1
     },
     "prev_rate": {
-     "quote": "last hiked the repo rate by 25 basis points to 5.50% in October 2026",
-     "source": 4
+     "quote": "increased the policy repo rate by 50 basis points from 5.50% to 6.00%",
+     "source": 1
+    },
+    "sdf": {
+     "quote": "Standing Deposit Facility (SDF) rate increased to 5.75%",
+     "source": 1
+    },
+    "msf": {
+     "quote": "Marginal Standing Facility (MSF) rate and Bank Rate increased to 6.25%",
+     "source": 1
+    },
+    "next_start": {
+     "quote": "The next MPC meeting is scheduled for 3–5 February 2027",
+     "source": 1
+    },
+    "next_end": {
+     "quote": "The next MPC meeting is scheduled for 3–5 February 2027",
+     "source": 1
     }
    },
-   "blocks": {},
+   "blocks": {
+    "live-repo-t1": "<div style=\"font-size:22px;font-weight:800;color:#B00014;line-height:1.2\">6.00%</div><div style=\"font-size:14px;color:#444;margin-top:4px\">अभी का रेपो रेट (18 दिसंबर 2026 से)</div>",
+    "live-repo-t3": "<div style=\"font-size:22px;font-weight:800;color:#B00014;line-height:1.2\">3–5 फरवरी</div><div style=\"font-size:14px;color:#444;margin-top:4px\">अगली MPC बैठक (2027)</div>",
+    "live-repo-sdf": "5.75%",
+    "live-repo-latest": "<h2 style=\"font-size:21px;margin:26px 0 10px\">ताज़ा फैसला (दिसंबर 2026)</h2>\n<p>RBI की मौद्रिक नीति समिति (MPC) ने 18 दिसंबर 2026 को रेपो रेट 0.50% बढ़ाकर 6.00% कर दिया। इससे पहले यह 5.50% था।</p>\n<p>इसके साथ SDF दर 5.75% और MSF दर व बैंक रेट 6.25% हो गए। अगली बैठक 3 से 5 फरवरी 2027 को तय है।</p>",
+    "live-repo-src": "<li><a href=\"https://taxguru.in/rbi/rbi-raises-repo-rate-6-percent-december-2026-mpc-meeting.html\" rel=\"nofollow noopener\" target=\"_blank\">Tax Guru: RBI Raises Repo Rate to 6% in December 2026 MPC Meeting</a></li><li><a href=\"https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62422\" rel=\"nofollow noopener\" target=\"_blank\">RBI: MPC बैठक की तारीखें 2026-27</a></li><li><a href=\"https://rbi.org.in/scripts/Annualpolicy.aspx\" rel=\"nofollow noopener\" target=\"_blank\">RBI: मौद्रिक नीति (सभी बयान)</a></li>"
+   },
    "problems": [
-    "sdf: स्रोतों में नहीं मिला",
-    "msf: स्रोतों में नहीं मिला",
-    "next_start: स्रोतों में नहीं मिला",
-    "next_end: स्रोतों में नहीं मिला",
-    "नया हिस्सा नहीं बन सका, ज़रूरी आंकड़ा नहीं: 'next_start'",
-    "AI फैक्ट-चेक: SKIPPED ()"
+    "Blogger में सेव नहीं हुआ: page /p/repo-rate-kya-hai.html not found on the blog"
    ],
    "check": {
-    "verdict": "SKIPPED",
-    "claims": []
+    "verdict": "PASS",
+    "claims": [
+     {
+      "claim": "Repo rate is 6.00% as of 18 December 2026",
+      "status": "supported",
+      "evidence": "doc 1"
+     },
+     {
+      "claim": "Next MPC meeting is scheduled for 3-5 February 2027",
+      "status": "supported",
+      "evidence": "doc 1"
+     },
+     {
+      "claim": "SDF rate is 5.75%",
+      "status": "supported",
+      "evidence": "doc 1"
+     },
+     {
+      "claim": "MPC raised repo rate by 0.50% on 18 December 2026",
+      "status": "supported",
+      "evidence": "doc 1"
+     },
+     {
+      "claim": "Previous repo rate was 5.50%",
+      "status": "supported",
+      "evidence": "doc 1"
+     },
+     {
+      "claim": "MSF rate and Bank Rate are 6.25%",
+      "status": "supported",
+      "evidence": "doc 1"
+     }
+    ],
+    "notes": "All figures and dates in the new text match the verified quotes and Document 1 exactly. No factual errors found.",
+    "judge": "groq_alt",
+    "web": [
+     "https://taxguru.in/rbi/rbi-raises-repo-rate-6-percent-december-2026-mpc-meeting.html",
+     "https://www.currentaffairs360.com/blog/rbi-mpc-minutes-dec-2026-why-repo-rate-hit-600-now",
+     "https://economictimes.indiatimes.com/news/economy/indicators/rbi-repo-rate-decision-december-2026-why-mpc-hiked-interest-rates-inflation-growth/articleshow/136441645.cms",
+     "https://www.patronaccounting.com/updates/rbi-fema/rbi-raises-repo-rate-0-5-6-december-2026"
+    ]
    },
-   "date": "2026-12-06",
+   "date": "2026-12-19",
    "sources": [
     {
-     "title": "Five public sector banks hike lending rates following RBI policy move",
-     "url": "https://theshillongtimes.com/2026/12/06/five-public-sector-banks-hike-lending-rates-following-rbi-policy-move/",
-     "source": "The Shillong Times",
+     "title": "RBI Raises Repo Rate to 6% in December 2026 MPC Meeting",
+     "url": "https://taxguru.in/rbi/rbi-raises-repo-rate-6-percent-december-2026-mpc-meeting.html",
+     "source": "Tax Guru",
      "official": false
     },
     {
-     "title": "India's rate-setters weigh 50bp hike as inflation breaches ceiling",
-     "url": "https://finance.yahoo.com/economy/policy/articles/indias-rate-setters-weigh-50bp-063623833.html",
-     "source": "IntelliNews · via Yahoo Finance",
+     "title": "No rate action before Budget 2027? What analysts anticipate in February",
+     "url": "https://www.zeebiz.com/economy-infra/news-no-rate-action-before-budget-2027-what-analysts-anticipate-in-february-407355",
+     "source": "Zee Business",
      "official": false
     },
     {
-     "title": "RBI Monetary Policy Meeting Highlights: Guv Malhotra says 'rate cuts off the table', signals pause or further hike",
-     "url": "https://www.financialexpress.com/policy/economy/rbi-mpc-meeting-december-2026-live-updates-repo-rate-inflation-gdp/4400914/",
-     "source": "The Financial Express",
+     "title": "RBI MPC minutes: How El Niño fears and rising inflation shaped December rate hike decision",
+     "url": "https://www.msn.com/en-in/money/economy/rbi-mpc-minutes-how-el-niño-fears-and-rising-inflation-shaped-december-rate-hike-decision/ar-AA2jSHJs",
+     "source": "ET Now",
      "official": false
     },
     {
-     "title": "RBI Monetary Policy: Repo Rate Hiked By 50 BPS To 6%; Loan EMIs Likely To Rise",
-     "url": "https://www.timesnownews.com/business-economy/economy/rbi-monetary-policy-repo-rate-hiked-by-50-bps-to-6-loan-emis-may-rise-article-156608922",
-     "source": "Times Now",
+     "title": "RBI Governor favours continued tightening as inflation risks persist: MPC minutes",
+     "url": "https://indianexpress.com/article/business/rbi-mpc-minutes-sanjay-malhotra-repo-rate-6-percent-inflation-tightening-11011856/",
+     "source": "The Indian Express",
      "official": false
     },
     {
-     "title": "RBI hikes repo rate by 50 bps to 6%, retains 'calibrated tightening' stance",
-     "url": "https://www.business-standard.com/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-growth-gdp-sanjay-malhotra-126120400168_1.html",
+     "title": "RBI MPC minutes: Broadening price pressures underpinned 50 bps hike",
+     "url": "https://www.business-standard.com/finance/news/mpc-minutes-resilient-growth-broadening-price-pressures-drove-50-bps-hike-126121801226_1.html",
      "source": "Business Standard",
      "official": false
     },
     {
-     "title": "RBI Monetary Policy December 2026 Meeting: How does repo rate impact gold prices? Experts decode hike decision impact",
-     "url": "https://www.msn.com/en-in/news/other/rbi-monetary-policy-december-2026-meeting-how-does-repo-rate-impact-gold-prices-experts-decode-hike-decision-impact/ar-AA2iLxbH",
-     "source": "Mint",
+     "title": "What the repo rate hike means for India Inc",
+     "url": "https://www.thehindubusinessline.com/opinion/what-the-repo-rate-hike-means-for-india-inc/article71818980.ece",
+     "source": "The Hindu BusinessLine",
      "official": false
     }
    ],
@@ -324,5 +384,5 @@
   ]
  },
  "fails": {},
- "groq_turn": 3
+ "groq_turn": 1
 }
