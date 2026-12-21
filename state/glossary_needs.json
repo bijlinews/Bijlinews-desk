@@ -55,10 +55,10 @@
    "rejected_by_ai": true
   },
   "supreme court": {
-   "date": "2026-12-07",
-   "articles": 5,
-   "page": false,
-   "rejected_by_ai": true
+   "date": "2026-12-21",
+   "articles": 4,
+   "page": true,
+   "rejected_by_ai": false
   },
   "24‑carat": {
    "date": "2026-12-01",
@@ -241,8 +241,8 @@
    "rejected_by_ai": true
   },
   "artificial intelligence": {
-   "date": "2026-12-14",
-   "articles": 43,
+   "date": "2026-12-21",
+   "articles": 95,
    "page": true,
    "rejected_by_ai": false
   },
@@ -253,16 +253,16 @@
    "rejected_by_ai": true
   },
   "trade agreement": {
-   "date": "2026-12-14",
-   "articles": 4,
-   "page": true,
-   "rejected_by_ai": false
-  },
-  "drone": {
-   "date": "2026-12-14",
-   "articles": 4,
+   "date": "2026-12-21",
+   "articles": 9,
    "page": false,
    "rejected_by_ai": true
+  },
+  "drone": {
+   "date": "2026-12-21",
+   "articles": 3,
+   "page": true,
+   "rejected_by_ai": false
   },
   "investment": {
    "date": "2026-12-14",
@@ -277,10 +277,10 @@
    "rejected_by_ai": false
   },
   "nipah virus": {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "articles": 4,
-   "page": false,
-   "rejected_by_ai": true
+   "page": true,
+   "rejected_by_ai": false
   },
   "board of control for cricket in india": {
    "date": "2026-12-14",
@@ -307,16 +307,16 @@
    "rejected_by_ai": false
   },
   "interest rate": {
-   "date": "2026-12-14",
-   "articles": 3,
+   "date": "2026-12-21",
+   "articles": 4,
    "page": false,
    "rejected_by_ai": true
   },
   "reserve bank of india": {
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "articles": 3,
-   "page": false,
-   "rejected_by_ai": true
+   "page": true,
+   "rejected_by_ai": false
   },
   "scheduled tribes": {
    "date": "2026-12-14",
@@ -325,10 +325,10 @@
    "rejected_by_ai": true
   },
   "quarantine": {
-   "date": "2026-12-14",
-   "articles": 3,
-   "page": false,
-   "rejected_by_ai": true
+   "date": "2026-12-21",
+   "articles": 4,
+   "page": true,
+   "rejected_by_ai": false
   },
   "foreign institutional investors": {
    "date": "2026-12-14",
@@ -347,20 +347,134 @@
    "articles": 3,
    "page": false,
    "rejected_by_ai": true
+  },
+  "trade agreements": {
+   "date": "2026-12-21",
+   "articles": 9,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "one day international": {
+   "date": "2026-12-21",
+   "articles": 9,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "free trade agreement": {
+   "date": "2026-12-21",
+   "articles": 6,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "tariff": {
+   "date": "2026-12-21",
+   "articles": 6,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "trade": {
+   "date": "2026-12-21",
+   "articles": 6,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "european union": {
+   "date": "2026-12-21",
+   "articles": 5,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "auction": {
+   "date": "2026-12-21",
+   "articles": 5,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "border security force": {
+   "date": "2026-12-21",
+   "articles": 4,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "bilateral trade": {
+   "date": "2026-12-21",
+   "articles": 4,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "group of twenty": {
+   "date": "2026-12-21",
+   "articles": 4,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "g20 summit": {
+   "date": "2026-12-21",
+   "articles": 4,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "high court": {
+   "date": "2026-12-21",
+   "articles": 4,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "revenue": {
+   "date": "2026-12-21",
+   "articles": 4,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "bilateral talks": {
+   "date": "2026-12-21",
+   "articles": 3,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "india meteorological department": {
+   "date": "2026-12-21",
+   "articles": 3,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "box office": {
+   "date": "2026-12-21",
+   "articles": 3,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "bilateral meeting": {
+   "date": "2026-12-21",
+   "articles": 3,
+   "page": false,
+   "rejected_by_ai": true
   }
  },
- "groq_turn": 3,
+ "groq_turn": 1,
  "last_run": {
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "posts": 150,
-  "concepts": 217,
-  "frequent": 24,
+  "concepts": 237,
+  "frequent": 34,
   "suggest": [
    "AI",
-   "बेसिस पॉइंट",
-   "व्यापार समझौता",
-   "SC",
-   "विदेशी संस्थागत निवेशकों"
+   "व्यापार समझौते",
+   "टैरिफ",
+   "सुप्रीम कोर्ट",
+   "निपाह वायरस",
+   "RBI",
+   "ODI",
+   "EU",
+   "निलामी",
+   "बीएसएफ",
+   "G20",
+   "हाई कोर्ट",
+   "क्वारंटाइन",
+   "राजस्व",
+   "IMD",
+   "बॉक्स ऑफिस",
+   "ड्रोन"
   ]
  }
 }
