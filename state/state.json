@@ -436,7 +436,18 @@
   "नया स्मार्टफोन खरीदने जा रहे हैं? ये 5 जरूरी फीचर्स नहीं देखे तो बाद में होगा पछतावा!": "2026-12-21",
   "बिग बॉस के विजेता यंग डीएसए कौन, रनर-अप रहने वाले क़ाज़ी तौक़ीर ने क्या कहा?": "2026-12-21",
   "नागार्जुन ने तब्बू संग रिश्ते की अफवाहों पर तोड़ी चुप्पी, चिरंजीवी के शो में बताया सच, नागा चैतन्य-अखिल अक्": "2026-12-21",
-  "sunday box office: संडे को एवेंजर्स डूम्सडे 358 करोड़ के पार, ड्यून 3-ईठा ने भी दिखाया दम, जानें": "2026-12-21"
+  "sunday box office: संडे को एवेंजर्स डूम्सडे 358 करोड़ के पार, ड्यून 3-ईठा ने भी दिखाया दम, जानें": "2026-12-21",
+  "al-riyadh vs al hilal sfc standings": "2026-12-21",
+  "trabzonspor vs kocaelispor": "2026-12-21",
+  "dax index": "2026-12-21",
+  "dr anjali malpani passes away": "2026-12-21",
+  "sukesh chandrasekhar": "2026-12-21",
+  "आसनसोल खदान में धमाके से पहले उठे थे सुरक्षा पर सवाल, ईसीएल को कार्रवाई के लिए लिखा गया था पत्र": "2026-12-21",
+  "न धरना दे सकेंगे, न प्रदर्शन... विदेशी और oci कार्ड होल्डर के लिए सरकार ने सख्त किए नियम": "2026-12-21",
+  "लखनऊ : पहली बार धीरेंद्र शास्त्री की कथा में पहुंचे सीएम योगी; बोले- एकजुटता से पूरा हुआ 500 साल का इंतजार": "2026-12-21",
+  "सीएम कमल योजना में रिकॉर्ड रजिस्ट्रेशन, पहले चरण का 75.25% लक्ष्य हासिल, किस जिले में कितना आवेदन, जानें": "2026-12-21",
+  "दिल्ली के संगम विहार में बेकाबू हुई dtc बस, कई वाहनों को कुचला, 8 की मौत, 43 घायल": "2026-12-21",
+  "'भाग गद्दार भाग...', कीर्ति आजाद की संसद में बदली सीट तो महुआ मोइत्रा ने फिर साधा निशाना": "2026-12-21"
  },
  "posts": [
   {
@@ -3059,6 +3070,27 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/winter-session-bills-cooperation.html",
    "why": []
+  },
+  {
+   "date": "2026-12-21",
+   "trend": "दिल्ली के संगम विहार में बेकाबू हुई DTC बस, कई वाहनों को कुचला, 8 की मौत, 43 घायल",
+   "title": "दिल्ली के संगम विहार में DTC इलेक्ट्रिक बस ने 8 लोगों की मौत, 30 से अधिक घायल",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/dtc-bus-accident-sangam-vihar.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-21",
+   "trend": "आसनसोल खदान में धमाके से पहले उठे थे सुरक्षा पर सवाल, ईसीएल को कार्रवाई के लिए लिखा गया था पत्र",
+   "title": "आसनसोल खदान विस्फोट में मौतें 50 तक पहुंची, 400 कामगार फँसे",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए",
+    "कुछ संख्याएँ स्रोतों में नहीं मिलीं",
+    "कुछ नाम/संक्षिप्त रूप स्रोतों से मेल नहीं खाते"
+   ]
   }
  ],
  "photos": [
@@ -3247,7 +3279,7 @@
   "Q5zBWlNtYrE",
   "05BsTy8Uopk"
  ],
- "groq_turn": 2,
+ "groq_turn": 3,
  "pending": {
   "3852472487051995375": {
    "article": {
@@ -4745,6 +4777,40 @@
    "section": "भारत",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@6b42e4d820924dae0ded1f1e65ff78e4252650ed/images/2026/12/gurugram-sector-37-fire-1254.jpg",
    "date": "2026-12-21"
+  },
+  "3188757847529442171": {
+   "article": {
+    "title_hi": "आसनसोल खदान विस्फोट में मौतें 50 तक पहुंची, 400 कामगार फँसे",
+    "slug_en": "asansol-mine-explosion-deaths-50",
+    "summary": [
+     "आसनसोल के चिनाकुरी No. 3 कोयला खदान में विस्फोट हुआ, जिससे कई कामगार मारे और फँसे।",
+     "सुरक्षा मानदंडों के उल्लंघन और मेथेन गैस संचय को लेकर यूनियन और मानवाधिकार आयोग ने शिकायत की है।",
+     "सेना, NDRF और रिस्क्यू टीमें 3 km तक नीचे पहुँच कर बचाव जारी रखी हैं, जबकि जांच चल रही है।"
+    ],
+    "key_numbers": [
+     {
+      "value": "50",
+      "label": "मृतकों की संख्या"
+     },
+     {
+      "value": "400",
+      "label": "फँसे कामगारों की संख्या"
+     },
+     {
+      "value": "36",
+      "label": "सतह पर लाए गए शवों की संख्या"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "The entrance of a coal mine shaft in Asansol, West Bengal, with rescue vehicles and equipment parked nearby under a plume of dust",
+     "alt_en": "The entrance of a coal mine shaft in Asansol, West Bengal, with rescue vehicles and equipment parked nearby under a plume of dust"
+    }
+   },
+   "section": "भारत",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@392fc35c7f95f9c102de6599c95b4b90745aea14/images/2026/12/asansol-mine-explosion-deaths-50-2329.jpg",
+   "date": "2026-12-21"
   }
  },
  "topics": [
@@ -6118,6 +6184,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@cfb45cbd089f6786635edc3c6bd372de3b84ecc3/images/2026/12/winter-session-bills-cooperation-1327.jpg",
    "post_id": "2423737413795512240",
    "title": "सर्दियों सत्र में छह मुख्य बिल, व्यापार समझौते और सहयोग की अपील",
+   "date": "2026-12-21",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/dtc-bus-accident-sangam-vihar-2329.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@a517c5b30be94d76e475a197301fbbf588a82dc5/images/2026/12/dtc-bus-accident-sangam-vihar-2329.jpg",
+   "post_id": "6889275634237862044",
+   "title": "दिल्ली के संगम विहार में DTC इलेक्ट्रिक बस ने 8 लोगों की मौत, 30 से अधिक घायल",
+   "date": "2026-12-21",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/asansol-mine-explosion-deaths-50-2329.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@392fc35c7f95f9c102de6599c95b4b90745aea14/images/2026/12/asansol-mine-explosion-deaths-50-2329.jpg",
+   "post_id": "3188757847529442171",
+   "title": "आसनसोल खदान विस्फोट में मौतें 50 तक पहुंची, 400 कामगार फँसे",
    "date": "2026-12-21",
    "done": ""
   }
