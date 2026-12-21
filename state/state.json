@@ -441,25 +441,6 @@
  "posts": [
   {
    "date": "2026-11-19",
-   "trend": "abhishek sharma",
-   "title": "दोहा में नेपाल के खिलाफ खेलेंगे अभिषेक शर्मा, 20 नवंबर से शुरू एशिया कप",
-   "status": "published",
-   "url": "https://www.bijlinews.com/2026/11/abhishek-sharma-nepal-asia-cup.html",
-   "why": []
-  },
-  {
-   "date": "2026-11-19",
-   "trend": "पदोन्नति",
-   "title": "छत्तीसगढ़ में चार IAS अधिकारियों की पदोन्नति, सुबोध सिंह और निहारिका बारिक को नई जिम्मेदारियाँ",
-   "status": "draft",
-   "url": "https://www.bijlinews.com/",
-   "why": [
-    "fact-check FIX",
-    "कुछ दावे पुष्ट नहीं हुए"
-   ]
-  },
-  {
-   "date": "2026-11-19",
    "trend": "गोरखपुर",
    "title": "गोरखपुर में 14 साल के छात्र की मौत, योगी ने 5 लाख सहायता की घोषणा",
    "status": "draft",
@@ -5921,7 +5902,8 @@
    "post_id": "4884093209634478960",
    "title": "Ramayana ने 42वें दिन 1.25 करोड़ कमाए, 17 दिसंबर को JioHotstar पर डिजिटल प्रीमियर",
    "date": "2026-12-19",
-   "done": ""
+   "done": "2026-12-21",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqdDNWhtgPKMMMcU2UEq5XYL45HMxMCZ3YmQ9R8mwhzwRS53swOd2KINlnF_Bmb1buOnmIdtLPcglePDCxb5Y1t7tuUJsOLmtPwFH3LsabS1ugEeACLsJO_IFiwQ_F4VPMmn-PHNh3QXiMP2RnyULYvHGEhKCVPCSF0ZQVyNqm2dYpXdxzvw6BzzK01kEs/s1600/ramayana-box-office-ott-release-1235.jpg"
   },
   {
    "file": "images/2026/12/indian-navy-mauritius-drug-seizure-1235.jpg",
@@ -5929,7 +5911,7 @@
    "post_id": "2055264216001762092",
    "title": "भारतीय नौसेना- मॉरीशस कोस्ट गार्ड ने 360 किग्रा क्रिस्टल मेथ बरामद, 4 पाकिस्तानी व 5 ईरानी गिरफ्तार",
    "date": "2026-12-19",
-   "done": ""
+   "done": "post deleted"
   },
   {
    "file": "images/2026/12/bengal-coal-mine-explosion-42-dead-1854.jpg",
@@ -5937,7 +5919,7 @@
    "post_id": "4621590546703642961",
    "title": "बंगाल कोयला खदान विस्फोट में 42 मृत, 20 कामगार अभी भी फँसे",
    "date": "2026-12-19",
-   "done": ""
+   "done": "post deleted"
   },
   {
    "file": "images/2026/12/delhi-court-fir-sonia-gandhi-1854.jpg",
@@ -5945,7 +5927,8 @@
    "post_id": "4413932724963439955",
    "title": "दिल्ली कोर्ट ने सोनिया गांधी के खिलाफ FIR दर्ज करने का आदेश दिया",
    "date": "2026-12-19",
-   "done": ""
+   "done": "2026-12-21",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7SWZIVYuHVMS7-tGudphDsTnPZ2YYegjCkdE55jVF_SUr4N6FerRpZLmeUBUD1aiLtNlni1EbwKhFMNfAEBg_9P-kv7l4sZm-qyQ4TTUlU3OT7p79w_8ZQdrOyCgHZsteYlzGrzIgcWJdS2MJzEt54KFSXdagusUbf_tk3M5GM-4UmCuwbvUD_xZVm-H9/s1600/delhi-court-fir-sonia-gandhi-1854.jpg"
   },
   {
    "file": "images/2026/12/jharkhand-minister-deepak-birua-death-1909.jpg",
@@ -5953,7 +5936,8 @@
    "post_id": "2586505059024240826",
    "title": "झारखंड के राजस्व व भूमि सुधार मंत्री दीपक बिरुआ का 18 दिसंबर को मुंबई में निधन",
    "date": "2026-12-19",
-   "done": ""
+   "done": "2026-12-21",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVfpqJIcdKQA04CMQq_Zu7WmASWiTStPw1nDoV-fDKiTKSPFCk8ehjNIHH03sWw3dFMulXpOjSR5L3nzgOAmbj9uZO7jyIiRFKeWxGCRvX1pGkt4DLytQhHy47G6er15Ho-cSdQSZyxqSzM0pUCHghm8qTfxQnvzVQytyjOlj1ZaP698y9tB3iHgNZ0LXq/s1600/jharkhand-minister-deepak-birua-death-1909.jpg"
   },
   {
    "file": "images/2026/12/west-bengal-coal-mine-blast-flood-1909.jpg",
@@ -5961,7 +5945,8 @@
    "post_id": "5466893606971944924",
    "title": "42 कामगार मारे, बाढ़ से बचाव में बाधा, जीवित बचने की आशा घटती",
    "date": "2026-12-19",
-   "done": ""
+   "done": "2026-12-21",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgo0nzu6vjOQPtQQ6jME9yS0cUNSCYzSTbUT5ySo94ys_zw4-q9fyQXhxOaujyXuvk_WfiE-yHfCEzUyMfED7fNhES1J7ry5mCIEtYW2RbkK-oNU8F_w7u5IC-uUSIymJldKpXcL72wrQ1OOCIhLnED1AlTaXtZ6mJNCVKS2i9XKIX2AkOy6TOFpO1j1b0j/s1600/west-bengal-coal-mine-blast-flood-1909.jpg"
   },
   {
    "file": "images/2026/12/ibps-clerk-mains-admit-card-2026-2329.jpg",
@@ -5969,7 +5954,8 @@
    "post_id": "3687016360264914248",
    "title": "IBPS ने क्लर्क मेन्स 2026 का एडमिट कार्ड जारी, परीक्षा 27 दिसंबर को",
    "date": "2026-12-19",
-   "done": ""
+   "done": "2026-12-21",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTXjdo3wb6ggLrC7ralHf0HO9gIpArVFTmcE8cfUhuFbPNeMNhVqUTCeAT-SccltQAoNE8I_5Zc4hzjIu2W5vrlnMqaioGw0RcGr9MPkez0_bys5GImX6qDsR2FLuLscUwXCdTSE7zrumv9Wbc5zhqs8MlAA4UM5Btis8lTsokvP2RT_Uq_FFl8W-IpnbL/s1600/ibps-clerk-mains-admit-card-2026-2329.jpg"
   },
   {
    "file": "images/2026/12/bsf-fozpur-intruder-dead-2329.jpg",
@@ -5977,7 +5963,8 @@
    "post_id": "3094175573422768082",
    "title": "BSF ने 17 दिसंबर को फरोज़पुर में सशस्त्र घुसपैठिया को मार दिया, पाकिस्तान का दावा असत्य",
    "date": "2026-12-19",
-   "done": ""
+   "done": "2026-12-21",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjME3bkp7WGjz3dHXkY96HzcsRZ01M3rpm62jcx3wRrnprog1NyJWEd-GPMpp-cn9BwVMoE0kHSA1BDXdKdjcOW7Lo9wIqbFGJUsu3Bk1k4j1KBwF6sNYrqDnDus49MZJA-2ZtD4nKWOi3VdCpjPiOCTB-qghYx8wklElPSyIJenOx3DoWBPYxxtq-CCJ1L/s1600/bsf-fozpur-intruder-dead-2329.jpg"
   },
   {
    "file": "images/2026/12/india-women-odl-366-0006.jpg",
@@ -5985,7 +5972,8 @@
    "post_id": "5072676016190475743",
    "title": "भारत महिला टीम ने 366/5 से दक्षिण अफ्रीका को हराया, चार खिलाड़ी अर्धशतक",
    "date": "2026-12-20",
-   "done": ""
+   "done": "2026-12-21",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFq52rujBKSPx3Qh19eyyJ0pKs7Wf3XiPOxOuhRti1wgfyDTjjOFOAKbLDNrXrypgLMfRsvB2WACx2wCReRrbCFHkr0eMiZQHy2dIEEcMbruY5qes4u0rg1RlOoApNHANUhe3wTAm9horMtaXwJ8glKOhpZXJBe4v6B8yGRTanDvtWB13vPh7qAuHduGYd/s1600/india-women-odl-366-0006.jpg"
   },
   {
    "file": "images/2026/12/bsf-rejects-pakistan-civilian-death-claim-0006.jpg",
@@ -5993,7 +5981,7 @@
    "post_id": "7612519208660538469",
    "title": "BSF ने पाकिस्तान के दावे को तथ्यात्मक रूप से गलत कहा",
    "date": "2026-12-20",
-   "done": ""
+   "done": "post deleted"
   },
   {
    "file": "images/2026/12/rajasthan-two-accidents-9-deaths-1207.jpg",
@@ -6001,7 +5989,7 @@
    "post_id": "1619632682145056071",
    "title": "राजस्थान में दो सड़क दुर्घटनाओं में 9 मौतें, नागौर में 6, जयपुर‑अजमेर पर 3",
    "date": "2026-12-20",
-   "done": ""
+   "done": "post deleted"
   },
   {
    "file": "images/2026/12/chinakuri-mine-explosion-arrests-1207.jpg",
@@ -6009,7 +5997,8 @@
    "post_id": "5725035219829718921",
    "title": "चिनाकुरी कोयला खान विस्फोट: 6 गिरफ्तार, CM ने एंट्री प्वाइंट का CCTV फुटेज पाया",
    "date": "2026-12-20",
-   "done": ""
+   "done": "2026-12-21",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFsvvl8kAYU9FdOE1pqlfpy8nMDJ3h92cPg_4FrM0pL1mFzbRvDTtavxN5-NomnYv6jHBmPa2G6PB9mcUYlYbdYksbJuhskKzk_FQz_tmpfS5AewT6yX7CPDXh5w_jMusNOhvNZ5V6QLAvrQ6pEIamO5FfnKMoK40t_L2CvlK9-awtRUmCET0A2uwI_j-m/s1600/chinakuri-mine-explosion-arrests-1207.jpg"
   },
   {
    "file": "images/2026/12/surat-furniture-warehouse-fire-1241.jpg",
@@ -6017,7 +6006,7 @@
    "post_id": "3762194549958518193",
    "title": "सूरत के फर्नीचर गोदाम में आग, 9 मजदूरों की दम घुटने से मौत",
    "date": "2026-12-20",
-   "done": ""
+   "done": "post deleted"
   },
   {
    "file": "images/2026/12/travis-head-psl-offer-207-crore-1241.jpg",
@@ -6025,7 +6014,8 @@
    "post_id": "6438166909743305073",
    "title": "PSL ने Travis Head को 207 करोड़ का ऑफर दिया, IPL 2027 में नहीं खेलेंगे",
    "date": "2026-12-20",
-   "done": ""
+   "done": "2026-12-21",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNJB59T8PmxSIte2t1M-OM9Y2nwN-kAS50yCUY90sdskRc1-bpX2BxlvI0N5JfkzwrTzUSDgGaIYyOkqD-MAZLygdkv-g45-YXSuVe4-kO3YQE2Y0W_8neYCVZhS2ADs0XR7qJODkrQL0WJcIL-PwZy4yewuhj59w89imTLSzCIInGKw6kYJi5H3Z7Le9i/s1600/travis-head-psl-offer-207-crore-1241.jpg"
   },
   {
    "file": "images/2026/12/up-cm-kamal-scheme-registration-1903.jpg",
@@ -6033,7 +6023,8 @@
    "post_id": "2971083159362016765",
    "title": "यूपी की 'सीएम कमल योजना' ने 1.43 करोड़ पंजीकरण, आर्थिक स्वतंत्रता के लिए ₹20,000 सहायता",
    "date": "2026-12-20",
-   "done": ""
+   "done": "2026-12-21",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj958WKhRrnQrfS1PQ4AZsIpI4vmZQ1dev_nDJB08-HY6zei41NZH7pSe8tumZBtXuM6bNtr-Ph-tKVDER6xckRbiPyMLpJX8_Xgc2mt71KejjVBO2BMOqNGZM8h-7bfOXvX_2Dw2BzYrhUgpi-hdCjOu3zFOGcbykcmSRPjYtuBcyHjPQKXUAIbn8q9j2h/s1600/up-cm-kamal-scheme-registration-1903.jpg"
   },
   {
    "file": "images/2026/12/h1b-visa-indian-tech-return-1903.jpg",
@@ -6041,7 +6032,8 @@
    "post_id": "738745454183876802",
    "title": "2026 में 13,000‑14,000 भारतीय टेक प्रोफेशनल यूएस से लौटे",
    "date": "2026-12-20",
-   "done": ""
+   "done": "2026-12-21",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2JuBld-pmoYsO0UfTuoq2rA6Ru9-yIeFO9kGFLQlE6qlRQe92Ms0a9q0cNgOLeoWCNMKTT-2c8QRvcOHjZgnNC_ByS5jR0ACyazz52MpJlokaTSRi-ICzvdgj29O0Qngo6l7hSCaORaHoVwrNzoNdbrqf0VLTY6MIaZrWlK89aDDHUIg_gN-0IpQDKcci/s1600/h1b-visa-indian-tech-return-1903.jpg"
   },
   {
    "file": "images/2026/12/shubman-gill-12th-odl-century-record-1921.jpg",
@@ -6049,7 +6041,8 @@
    "post_id": "3042848276530957306",
    "title": "शुबमन गिल ने 74 इन्निंग्स में 12वाँ ODI शतक, 172 रन से भारत ने 312 लक्ष्य का पीछा किया",
    "date": "2026-12-20",
-   "done": ""
+   "done": "2026-12-21",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiADMFc8MSqWFlfxbXGdOxCajge80U-bpQiS1bxeQWn61BoTm_K5-QtttIX4kwA2qrbVOC6FDU8HTjM6S9QGmaes6cFL9by06onVAR4BM5JGczcThXyCdZ0dmdcdPMLStMg7Dhzu8JVKUF_LKfZPVgF9b-HGUzrU6kIy5K5LosOGHbVdSQccj7mgIyC9kkP/s1600/shubman-gill-12th-odl-century-record-1921.jpg"
   },
   {
    "file": "images/2026/12/congress-punjab-welfare-promises-1921.jpg",
@@ -6057,7 +6050,8 @@
    "post_id": "6495036087045389641",
    "title": "कांग्रेस ने 20 दिसंबर को महिलाओं को ₹2,100 मासिक सहायता और 125‑दिन रोजगार गारंटी का एलान",
    "date": "2026-12-20",
-   "done": ""
+   "done": "2026-12-21",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcT40D41jlj0aTsihqa2IAf8ZU1FLvJCE2GeRg49MiXeAPMioUeRYD5T-_2YncGfUcB6CM2VMR9a65y5e7Mexc8eZCU71XuCA-l-ySW7BORTVShzzemDVpVKySU7MbN7kqwo5M6_OMBE3WdFgKvLRhA5HQpbcfPFxKR63hoUqWzPAP7bVuu2wbOjbjjYrp/s1600/congress-punjab-welfare-promises-1921.jpg"
   },
   {
    "file": "images/2026/12/pakistan-india-border-shooting-death-2331.jpg",
@@ -6065,7 +6059,8 @@
    "post_id": "5033471441296343163",
    "title": "कासूर सीमा पर बीएसएफ की गोलीबारी, पाकिस्तानी नागरिक असलम की मौत",
    "date": "2026-12-20",
-   "done": ""
+   "done": "2026-12-21",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVpSdr8yaL2mmZ7KJSm-VDDTqcNA5zTrvCScpG2vZGM-CHwrB3G8wMJm0pN_nzJu9V4F8mz6nces3WdAkP_Iw_dq0cPFPmuVqyTETsDmJjAhgGVo9cL-8IBfxIkJcS_8MXsZYE2VH0zAKp28PxxhPB8iOr5xDWI1QzZU30SiuzxCrMV5nowawSHiCJgZkX/s1600/pakistan-india-border-shooting-death-2331.jpg"
   },
   {
    "file": "images/2026/12/up-fog-cold-alerts-2331.jpg",
@@ -6073,7 +6068,8 @@
    "post_id": "2016937362992250587",
    "title": "20 दिसम्बर को यूपी में 11 जिलों में कोहरा रेड अलर्ट, 19 जिलों में शीत ऑरेंज अलर्ट",
    "date": "2026-12-20",
-   "done": ""
+   "done": "2026-12-21",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjv1pk661IPSaeGnFlJAk_oWdIxiI7Zoazjnrbj9e96RutuzEi5le3YFDT0XY3S2oU1laSUiOlOnyoXOeWBRcThGWarvFz8PgBoTlQSZOaD5WQS-mk53hksWlfX0braSeYMnpKDGlrADm0XpP-zXuRQl_nIrZvDADahQibp25qz6eZfx5VkuFSDcuJh0QPe/s1600/up-fog-cold-alerts-2331.jpg"
   },
   {
    "file": "images/2026/12/india-u19-women-asia-cup-trophy-refusal-0007.jpg",
@@ -6081,7 +6077,8 @@
    "post_id": "3556433632636858607",
    "title": "भारतीय U19 महिला टीम ने 65 रन से जीत के बाद ट्रॉफी नहीं ली",
    "date": "2026-12-21",
-   "done": ""
+   "done": "2026-12-21",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7ZKa27ooSE4mlshfqjrE_TNGVbgWpNHe4ehjQZsu9H8JnHwkyiLMiDtdnoLmDqo6AU-QVMD2gDJekxvxX6IB7d5D_Ul1dUzOZaTv3LeQrrjkiBBR2EzVEq2TeRZ7adcm8AFo8e5nndkoDsqSD_wbrKCemYrKBWgIdXK-TGORkIhjmNfERBwDnbVzDMonB/s1600/india-u19-women-asia-cup-trophy-refusal-0007.jpg"
   },
   {
    "file": "images/2026/12/modi-bjp-executive-trade-deals-0007.jpg",
@@ -6089,7 +6086,8 @@
    "post_id": "3361613722701038382",
    "title": "बिजली राष्ट्रीय कार्यकारिणी बैठक: मोदी ने 45% विश्व अर्थव्यवस्था के साथ व्यापार समझौते घोषित",
    "date": "2026-12-21",
-   "done": ""
+   "done": "2026-12-21",
+   "blogger_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDcH7qg4rvYlrxS89WI1B5qQ9MMEKWWzDSsmtMnHLw1JuQngFBFxhuRmxXeCbZvATnXxMzDM_O5KpBU0DwnvdkzgJ2W83yGPTQP9bHJM-PuDglNrFSE813KTUJn94u7sq7l3GkifI18kmxvc0sZhbDNhLs9U7BPxaJgIPy1KrzrBgzubkplCZli-u2IlMl/s1600/modi-bjp-executive-trade-deals-0007.jpg"
   },
   {
    "file": "images/2026/12/gurugram-sector-37-fire-1254.jpg",
