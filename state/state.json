@@ -369,28 +369,23 @@
   "शाहरुख़ की फ़िल्म 'किंग' में नुसरत फ़तह अली ख़ान का 35 साल पुराना गाना, पाकिस्तान में इसको लेकर कैसी चर्चा": "2026-12-23",
   "'हमजा' के 'ससुर' का naseeruddin shah पर पलटवार, dhurandhar की बुराई करने पर 'जमील जमाली' ने उड़ाई खिल्ली": "2026-12-23",
   "मंधाना की आंधी, शेफाली का धमाका! 38 वनडे के इंतजार के बाद आया पहला शतक, भारतीय कप्तान ने रचा इतिहास": "2026-12-23",
-  "माराडोना की मौत के मामले में उनकी मेडिकल टीम के 6 सदस्य दोषी ठहराए गए": "2026-12-23"
+  "माराडोना की मौत के मामले में उनकी मेडिकल टीम के 6 सदस्य दोषी ठहराए गए": "2026-12-23",
+  "ड्रग्स देकर पत्नी का किया रेप, 13 साल तक गैर मर्दों से कराता रहा शोषण... पूर्व ब्रिटिश पार्षद को उम्रकैद": "2026-12-23",
+  "grieving families clash with police over mine recovery efforts": "2026-12-23",
+  "the year india struck big bargains: what its biggest trade breakthroughs bring to the table": "2026-12-23",
+  "sheikh hasina plans return to bangladesh, around 100 awami league leaders book flights for dhaka between dec 25-27": "2026-12-23",
+  "dtc bus accident: rekha gupta announces 10-point safety plan; proposes speed governors, driver checks": "2026-12-23",
+  "yusuf pathan files defamation case before delhi high court against tmc mp mahua moitra": "2026-12-23",
+  "cm kamal yojana: how to check online if ₹10,000 credited to your account? step by step guide as pm modi transfers money": "2026-12-23",
+  "mohammed shami may join rashtriya lok dal: why amroha is central to his likely political debut": "2026-12-23",
+  "azim premji gets indira gandhi prize for peace 2026": "2026-12-23",
+  "'his tears would not stop': pm modi recalls up cm yogi adityanath’s emotional speech in parliament": "2026-12-23",
+  "deadly israeli attacks on gaza surge as eisenkot set to meet trump in us": "2026-12-23",
+  "zelenskyy shares video of '100% effective' fp-7 missile strike on russian target; why it's important": "2026-12-23",
+  "several tankers hit off iraq and uae in latest gulf escalation": "2026-12-23",
+  "mers cases confirmed in china: here’s what you need to know": "2026-12-23"
  },
  "posts": [
-  {
-   "date": "2026-11-20",
-   "trend": "east bengal vs sc delhi",
-   "title": "ईस्ट बंगाल बनाम स्पोर्टिंग क्लब दिल्ली: 20 नवंबर को भिड़ंत",
-   "status": "draft",
-   "url": "https://www.bijlinews.com/",
-   "why": [
-    "fact-check FIX",
-    "कुछ दावे पुष्ट नहीं हुए"
-   ]
-  },
-  {
-   "date": "2026-11-20",
-   "trend": "ಚಿನ್ನ",
-   "title": "20 नवंबर को बेंगलुरु में 24‑कैरेट सोना ₹5,120 और 22‑कैरेट सोना ₹4,700 प्रति 10 ग्राम गिरा",
-   "status": "published",
-   "url": "https://www.bijlinews.com/2026/11/gold-price-fall-india-november.html",
-   "why": []
-  },
   {
    "date": "2026-11-20",
    "trend": "அமைச்சர்",
@@ -3015,6 +3010,27 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/pm-modi-cm-kamal-first-installment.html",
    "why": []
+  },
+  {
+   "date": "2026-12-23",
+   "trend": "Mohammed Shami may join Rashtriya Lok Dal: Why Amroha is central to his likely political debut",
+   "title": "शमी 23 दिसंबर को हापुर रैली में राल्ड में शामिल हो सकते हैं",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "trend": "Several tankers hit off Iraq and UAE in latest Gulf escalation",
+   "title": "फुजैराह के पास 3 टैंकर और इराक में 1 टैंकर पर ड्रोन हमला",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए"
+   ]
   }
  ],
  "photos": [
@@ -3201,9 +3217,10 @@
   "Z6s3c2qxbXQ",
   "9rbuSzJlT3s",
   "Q5zBWlNtYrE",
-  "05BsTy8Uopk"
+  "05BsTy8Uopk",
+  "6rMt8vKrKRo"
  ],
- "groq_turn": 3,
+ "groq_turn": 1,
  "pending": {
   "7933650589152967639": {
    "article": {
@@ -4796,6 +4813,79 @@
    "section": "खेल",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@7e162b9553270bbf08eb51e43b1e15d84375f956/images/2026/12/ishan-kishan-captain-zimbabwe-odi-2146.jpg",
    "date": "2026-12-22"
+  },
+  "8729353790097521479": {
+   "article": {
+    "title_hi": "शमी 23 दिसंबर को हापुर रैली में राल्ड में शामिल हो सकते हैं",
+    "slug_en": "shami-rld-join-amroha",
+    "summary": [
+     "शमी राल्ड में शामिल हो सकते हैं और 23 दिसंबर को हापुर रैली में आधिकारिक रूप से घोषणा हो सकती है।",
+     "अमरोहा से संभावित राजनीतिक प्रवेश और जयंत चौधरी से संपर्क चर्चा का केंद्र है।",
+     "यदि शमी राल्ड में शामिल होते हैं तो मोदी और योगी के साथ मंच साझा करेंगे।"
+    ],
+    "key_numbers": [
+     {
+      "value": "23 दिसंबर",
+      "label": "रैली की तिथि"
+     },
+     {
+      "value": "64",
+      "label": "टेस्ट मैच"
+     },
+     {
+      "value": "229",
+      "label": "टेस्ट विकेट"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "A sea of supporters standing shoulder‑to‑shoulder at a political rally in Hapur, viewed from behind the crowd with the stage and microphones blurred in the background.",
+     "alt_en": "A sea of supporters standing shoulder‑to‑shoulder at a political rally in Hapur, viewed from behind the crowd with the stage and microphones blurred in the background."
+    }
+   },
+   "section": "खेल",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@e3c15c0fad5a925f59b67f8c4da25a4f7df33db1/images/2026/12/shami-rld-join-amroha-0313.jpg",
+   "date": "2026-12-23"
+  },
+  "7060008080586031518": {
+   "article": {
+    "title_hi": "फुजैराह के पास 3 टैंकर और इराक में 1 टैंकर पर ड्रोन हमला",
+    "slug_en": "gulf-tanker-drone-attacks-december",
+    "summary": [
+     "ड्रोन ने 16 दिसंबर को फुजैराह के पास Mooni सहित तीन टैंकर और इराक के जलक्षेत्र में एक टैंकर पर हमला किया।",
+     "यह हमला 14‑20 दिसंबर के बीच कुल 13 जहाज़ों पर हुए सबसे अधिक हमलों में शामिल है, जिससे शिपिंग सुरक्षा पर चर्चा बढ़ी।",
+     "सभी चालक दल सुरक्षित पाए गए, लेकिन टैंकर अब फुजैराह में कच्चा तेल ले जाने के लिए इकट्ठा हो रहे हैं।"
+    ],
+    "key_numbers": [
+     {
+      "value": "16 दिसंबर",
+      "label": "हमले की तिथि"
+     },
+     {
+      "value": "174,000‑cbm",
+      "label": "गैसलॉग ग्रीस की मात्रा"
+     },
+     {
+      "value": "13",
+      "label": "हमले में शामिल जहाज़ों की संख्या"
+     }
+    ],
+    "_photo": {
+     "id": "6rMt8vKrKRo",
+     "url": "https://images.unsplash.com/photo-1711818523351-b6b848dcd2f9?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8MXx8aW5kaWElMjBvaWwlMjB0YW5rZXJ8ZW58MXwwfHx8MTc5Nzk3NjU5MHww&ixlib=rb-4.1.0&w=1200&h=675&fit=crop&crop=entropy&q=80&fm=jpg",
+     "raw": "https://images.unsplash.com/photo-1711818523351-b6b848dcd2f9?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8MXx8aW5kaWElMjBvaWwlMjB0YW5rZXJ8ZW58MXwwfHx8MTc5Nzk3NjU5MHww&ixlib=rb-4.1.0",
+     "download_location": "https://api.unsplash.com/photos/6rMt8vKrKRo/download?ixid=M3wxMTM2NTI4fDB8MXxzZWFyY2h8MXx8aW5kaWElMjBvaWwlMjB0YW5rZXJ8ZW58MXwwfHx8MTc5Nzk3NjU5MHww",
+     "alt_en": "a large cargo ship in the middle of the ocean",
+     "credit_name": "Ankit Pai N",
+     "credit_url": "https://unsplash.com/@ankit_pai_n?utm_source=bijlinews&utm_medium=referral",
+     "unsplash_url": "https://unsplash.com/?utm_source=bijlinews&utm_medium=referral",
+     "kind": "unsplash"
+    }
+   },
+   "section": "दुनिया",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@2676b858d171769106c5fa2210d82f7f06a0e0ee/images/2026/12/gulf-tanker-drone-attacks-december-0313.jpg",
+   "date": "2026-12-23"
   }
  },
  "topics": [
@@ -6285,6 +6375,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@629c011477f964c6ffa3509d0da2597c5c941da1/images/2026/12/pm-modi-cm-kamal-first-installment-0304.jpg",
    "post_id": "8763886398369158367",
    "title": "PM मोदी ने वाराणसी में सीएम कमल योजना की पहली ₹10,000 किस्त जारी",
+   "date": "2026-12-23",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/shami-rld-join-amroha-0313.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@e3c15c0fad5a925f59b67f8c4da25a4f7df33db1/images/2026/12/shami-rld-join-amroha-0313.jpg",
+   "post_id": "8729353790097521479",
+   "title": "शमी 23 दिसंबर को हापुर रैली में राल्ड में शामिल हो सकते हैं",
+   "date": "2026-12-23",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/gulf-tanker-drone-attacks-december-0313.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@2676b858d171769106c5fa2210d82f7f06a0e0ee/images/2026/12/gulf-tanker-drone-attacks-december-0313.jpg",
+   "post_id": "7060008080586031518",
+   "title": "फुजैराह के पास 3 टैंकर और इराक में 1 टैंकर पर ड्रोन हमला",
    "date": "2026-12-23",
    "done": ""
   }
