@@ -357,25 +357,24 @@
   "एफपी-7 मिसाइल: यूक्रेन का रूस पर पहला सफल वार, क्रीमिया के पुलों पर हमले तेज, क्या बदल जाएगी जंग की तस्वीर?": "2026-12-24",
   "पाकिस्तान के कराची बंदरगाह पर आठ महीने से क्यों फंसे हैं छह भारतीय नाविक?": "2026-12-24",
   "16 साल बाद बैंकों में कैश की सबसे बड़ी कमी: कंपनियों ने एडवांस टैक्स के लिए पैसा निकाला; rbi से उधार लेने प...": "2026-12-24",
-  "28km माइलेज, नया इंजन और बहुत कुछ, लॉन्च से पहले दिखी maruti fronx facelift": "2026-12-24"
+  "28km माइलेज, नया इंजन और बहुत कुछ, लॉन्च से पहले दिखी maruti fronx facelift": "2026-12-24",
+  "athimanoharam": "2026-12-24",
+  "emily in paris season 6": "2026-12-24",
+  "आसनसोल: चिनाकुरी खदान धमाके में सभी 10 आरोपी गिरफ्तार, कंपनी के डायरेक्टर और gm भी पकड़े गए": "2026-12-24",
+  "un ने किया कंफर्म, pak हमले में मारे गए 8 अफगान नागरिक, तालिबान ने कहा- वॉर क्राइम!": "2026-12-24",
+  "शिवसेना नेता ने फिक्स की यंग dsa की जीत, काजी के खिलाफ रचा षड़यंत्र? तोड़ी चुप्पी": "2026-12-24",
+  "वीवीएस लक्ष्मण के जोर पर श्रेयस अय्यर को मिली कप्तानी, ईशान किशन को जिम्मेदारी न मिलने का कारण भी आया सामने": "2026-12-24",
+  "फिट हैं ऋषभ पंत फिर भी हो रहे इग्नोर, अब 22 साल का ये विकेटकीपर बना सेलेक्टर्स का फेवरेट": "2026-12-24",
+  "pakistan launches deadly air raids on afghanistan": "2026-12-24",
+  "'courage knows no altitude': pm modi meets 'hero' pilot smit machchhar": "2026-12-24",
+  "140 flights delayed, 11 cancelled in delhi due to fog, airport warns of more disruptions | india news": "2026-12-24",
+  "uk grooming gangs forced children to undergo abortions, dig their graves: report": "2026-12-24",
+  "india news updates, 23 december 2026 | calcutta hc questions mine operator’s directors over role in bengal mine blast": "2026-12-24",
+  "modi hugs cricketer shami at hapur rally; pacer deflects queries on political debut": "2026-12-24",
+  "key takeaways from donald trump-gadi eisenkot meeting": "2026-12-24",
+  "the world this year 2026": "2026-12-24"
  },
  "posts": [
-  {
-   "date": "2026-11-20",
-   "trend": "new ott releases movies",
-   "title": "नवीन OTT रिलीज़: धिंदोरा 2, हाइकु, द व्वान और कई नई फिल्में 20 नवंबर को",
-   "status": "published",
-   "url": "https://www.bijlinews.com/2026/11/new-ott-releases.html",
-   "why": []
-  },
-  {
-   "date": "2026-11-21",
-   "trend": "shubman gill",
-   "title": "शुबमन गिल ने ग्लेन फिलिप्स के खिलाफ DRS रिव्यू खोने पर उम्पायर से तकरार की",
-   "status": "published",
-   "url": "https://www.bijlinews.com/2026/11/shubman-gill-umpire-argument.html",
-   "why": []
-  },
   {
    "date": "2026-11-21",
    "trend": "अनंत कुमार सिंह",
@@ -3018,6 +3017,25 @@
     "fact-check FIX",
     "कुछ दावे पुष्ट नहीं हुए"
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "trend": "वीवीएस लक्ष्मण के जोर पर श्रेयस अय्यर को मिली कप्तानी, ईशान किशन को जिम्मेदारी न मिलने का कारण भी आया सामने",
+   "title": "VVS लक्ष्मण के प्रभाव से श्रेयास आयर बने ODI कप्तान, इशान किशन उप‑कप्तान",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/shreyas-iyer-captain-odid-series.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-24",
+   "trend": "आसनसोल: चिनाकुरी खदान धमाके में सभी 10 आरोपी गिरफ्तार, कंपनी के डायरेक्टर और GM भी पकड़े गए",
+   "title": "चिनाकुरी कोलियरी विस्फोट: 60 कामगार फंसे, 36 मृत, दो ठेकेदार अधिकारियों को गिरफ्तार",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FAIL",
+    "कुछ दावे पुष्ट नहीं हुए"
+   ]
   }
  ],
  "photos": [
@@ -3207,7 +3225,7 @@
   "05BsTy8Uopk",
   "6rMt8vKrKRo"
  ],
- "groq_turn": 3,
+ "groq_turn": 1,
  "pending": {
   "7581463851915260289": {
    "article": {
@@ -4964,6 +4982,40 @@
    "section": "भारत",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@1c1ecc0d2bb7a141aef9237c181684e5f3d39fd9/images/2026/12/sangam-vihar-dtc-bus-crash-0217.jpg",
    "date": "2026-12-24"
+  },
+  "2506747607416570169": {
+   "article": {
+    "title_hi": "चिनाकुरी कोलियरी विस्फोट: 60 कामगार फंसे, 36 मृत, दो ठेकेदार अधिकारियों को गिरफ्तार",
+    "slug_en": "chinkuri-coal-mine-explosion",
+    "summary": [
+     "13 दिसंबर को चिनाकुरी कोलियरी में विस्फोट, लगभग 60 कामगार फंसे।",
+     "विस्फोट से बड़ी मात्रा में कार्बन मोनोऑक्साइड और मीथेन गैस निकली, पहले सप्ताह में 36 लोग मारे गए।",
+     "पुलिस ने ठेकेदार के दो अधिकारियों को लापरवाही के आरोप में गिरफ्तार किया, बचाव कार्य जारी है।"
+    ],
+    "key_numbers": [
+     {
+      "value": "13 दिसंबर",
+      "label": "विस्फोट की तिथि"
+     },
+     {
+      "value": "60",
+      "label": "फंसे कामगार"
+     },
+     {
+      "value": "36",
+      "label": "पहले सप्ताह में मृत"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "The entrance of a coal mine with thick smoke rising, emergency vehicles and police tape cordoning the area.",
+     "alt_en": "The entrance of a coal mine with thick smoke rising, emergency vehicles and police tape cordoning the area."
+    }
+   },
+   "section": "भारत",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@a26814f70b7ce728ef415ee5f357248800ffe44c/images/2026/12/chinkuri-coal-mine-explosion-0309.jpg",
+   "date": "2026-12-24"
   }
  },
  "topics": [
@@ -6561,6 +6613,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@1c1ecc0d2bb7a141aef9237c181684e5f3d39fd9/images/2026/12/sangam-vihar-dtc-bus-crash-0217.jpg",
    "post_id": "3075816010207681537",
    "title": "संगम विहार DTC बस हादसे में 8 मौतें, GPS ने दर्ज की 39.7 km/h रफ्तार",
+   "date": "2026-12-24",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/shreyas-iyer-captain-odid-series-0309.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@853b5cf5c1e8c37fb2c4a26debb07aac83a5568d/images/2026/12/shreyas-iyer-captain-odid-series-0309.jpg",
+   "post_id": "1271768134137247552",
+   "title": "VVS लक्ष्मण के प्रभाव से श्रेयास आयर बने ODI कप्तान, इशान किशन उप‑कप्तान",
+   "date": "2026-12-24",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/chinkuri-coal-mine-explosion-0309.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@a26814f70b7ce728ef415ee5f357248800ffe44c/images/2026/12/chinkuri-coal-mine-explosion-0309.jpg",
+   "post_id": "2506747607416570169",
+   "title": "चिनाकुरी कोलियरी विस्फोट: 60 कामगार फंसे, 36 मृत, दो ठेकेदार अधिकारियों को गिरफ्तार",
    "date": "2026-12-24",
    "done": ""
   }
