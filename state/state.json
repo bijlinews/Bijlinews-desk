@@ -383,25 +383,25 @@
   "deadly israeli attacks on gaza surge as eisenkot set to meet trump in us": "2026-12-23",
   "zelenskyy shares video of '100% effective' fp-7 missile strike on russian target; why it's important": "2026-12-23",
   "several tankers hit off iraq and uae in latest gulf escalation": "2026-12-23",
-  "mers cases confirmed in china: here’s what you need to know": "2026-12-23"
+  "mers cases confirmed in china: here’s what you need to know": "2026-12-23",
+  "ராஜ்மோகன்": "2026-12-23",
+  "आज तक": "2026-12-23",
+  "अवकाश": "2026-12-23",
+  "christmas eve cold supermoon": "2026-12-23",
+  "शेख़ हसीना घर वापसी को तैयार लेकिन बांग्लादेश बिना प्रत्यर्पण आने की इजाज़त देने को तैयार नहीं, ऐसे में क्या होगा?": "2026-12-23",
+  "पंजाब के cm भगवंत मान के करीबी अभिनेता गिप्पी ग्रेवाल के घर ed की रेड, लगातार दूसरे": "2026-12-23",
+  "उत्तर प्रदेश विधानसभा चुनाव 2027: सपा-कांग्रेस के बीच गठबंधन तय, फिर कहां फंसा है पेंच?": "2026-12-23",
+  "संगम विहार dtc हादसे में ड्राइवर का बड़ा खुलासा, बताया कैसे बढ़ गई बस की रफ्तार, 2 दिन की कस्टडी में आरोपी": "2026-12-23",
+  "देश में तीन पश्चिमी विक्षोभ ने बदला मौसम का मिजाज, 17 राज्यों में घना कोहरा-कोल्ड डे का अलर्ट; यहां पर बारि": "2026-12-23",
+  "पाकिस्तान ने कोहली-मिश्रा-दुबे को बताया raw एजेंट": "2026-12-23",
+  "cm कमल योजना: आपको नहीं मिले ₹10000? क्या दोबारा भरना होगा फॉर्म, यहां जान लें a to z डिटेल": "2026-12-23",
+  "संसद में विपक्ष के हंगामे पर किरेन रिजिजू बोले- नकली हीरो बनना चाह रहे, खरगे के": "2026-12-23",
+  "बंगाल में एक और हादसा: दुर्गापुर के श्याम स्टील कारखाने में गैस रिसाव से चार मजदूरों की मौत; मचा हड़कंप": "2026-12-23",
+  "सोनिया गांधी वोटर लिस्ट विवाद पर अभिषेक मनु सिंघवी का खुलासा, तब ro को अधिकार था कि...": "2026-12-23",
+  "'बेचारा ईरान, अपना सबकुछ खो चुका है, अब क्या उसपर हमला करें?' इजरायल के नए pm आइजेनकोट से बोले ट्रंप": "2026-12-23",
+  "ओडिशा: बंद कमरे में जेनरेटर चलाकर सो रहे नौ मज़दूरों की मौत, सीएम ने दिए जांच के आदेश": "2026-12-23"
  },
  "posts": [
-  {
-   "date": "2026-11-20",
-   "trend": "அமைச்சர்",
-   "title": "डिस्ट्रिक्ट क्राइम ब्रांच ने मूर्ति के घर पर अवैध पत्थर खनन के दो मामलों की छापेमारी",
-   "status": "published",
-   "url": "https://www.bijlinews.com/2026/11/moorthy-quarry-raid.html",
-   "why": []
-  },
-  {
-   "date": "2026-11-20",
-   "trend": "isl",
-   "title": "ईस्ट बंगाल बनाम स्पोर्टिंग दिल्ली: सॉल्ट लेक में ISL का पहला घर का मैच",
-   "status": "published",
-   "url": "https://www.bijlinews.com/2026/11/east-bengal-sporting-delhi-isl-match.html",
-   "why": []
-  },
   {
    "date": "2026-11-20",
    "trend": "gta6 game",
@@ -3031,6 +3031,22 @@
     "fact-check FIX",
     "कुछ दावे पुष्ट नहीं हुए"
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "trend": "अवकाश",
+   "title": "छत्तीसगढ़ के 17 नगरीय निकायों में 1450 पदों पर मतदान जारी",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/chhattisgarh-urban-election-2026.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-23",
+   "trend": "उत्तर प्रदेश विधानसभा चुनाव 2027: सपा-कांग्रेस के बीच गठबंधन तय, फिर कहां फंसा है पेंच?",
+   "title": "कांग्रेस ने 2027 यूपी चुनावों में एसपी को 105 सीटें प्रस्तावित कीं",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/up-assembly-2027-congress-sp-seats.html",
+   "why": []
   }
  ],
  "photos": [
@@ -3220,7 +3236,7 @@
   "05BsTy8Uopk",
   "6rMt8vKrKRo"
  ],
- "groq_turn": 1,
+ "groq_turn": 2,
  "pending": {
   "7933650589152967639": {
    "article": {
@@ -6391,6 +6407,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@2676b858d171769106c5fa2210d82f7f06a0e0ee/images/2026/12/gulf-tanker-drone-attacks-december-0313.jpg",
    "post_id": "7060008080586031518",
    "title": "फुजैराह के पास 3 टैंकर और इराक में 1 टैंकर पर ड्रोन हमला",
+   "date": "2026-12-23",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/chhattisgarh-urban-election-2026-1253.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@08c69e455d0c26579b933b25079660f3b55f6920/images/2026/12/chhattisgarh-urban-election-2026-1253.jpg",
+   "post_id": "8643475214949005349",
+   "title": "छत्तीसगढ़ के 17 नगरीय निकायों में 1450 पदों पर मतदान जारी",
+   "date": "2026-12-23",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/up-assembly-2027-congress-sp-seats-1253.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@0e207a54a2e2d00149276f2eda596a3c45bca9dd/images/2026/12/up-assembly-2027-congress-sp-seats-1253.jpg",
+   "post_id": "539092140358754142",
+   "title": "कांग्रेस ने 2027 यूपी चुनावों में एसपी को 105 सीटें प्रस्तावित कीं",
    "date": "2026-12-23",
    "done": ""
   }
