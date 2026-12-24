@@ -337,25 +337,22 @@
   "सूर्यकुमार को क्यों हटाया गया?: अगरकर ने खोला राज, बताया क्यों टी20 विश्वकप जीतने के बावजूद लिया गया फैसला": "2026-12-25",
   "vijay hazare trophy: sai sudharsan, jaiswal ton up again as tn, mumbai stay unbeaten": "2026-12-25",
   "पीएसएल में विदेशी खिलाड़ियों को लेकर पाकिस्तान के इस क्रिकेटर ने उठाए सवाल": "2026-12-25",
-  "akhilesh yadav's cryptic \"villain\" remark amid rahul gandhi's \"gaddar\" jibes": "2026-12-25"
+  "akhilesh yadav's cryptic \"villain\" remark amid rahul gandhi's \"gaddar\" jibes": "2026-12-25",
+  "csb bank cyber": "2026-12-25",
+  "बुलेट ट्रेन के संचालन का रास्ता साफ, कैबिनेट ने रेलवे अधिनियम में संशोधन को दी मंजूरी": "2026-12-25",
+  "us, china agree to extend their trade truce for 6 months": "2026-12-25",
+  "two indian crew missing after tankers struck off oman coast": "2026-12-25",
+  "shanti act rules get ministerial nod, private sector entry into nuclear power programme set to get a push": "2026-12-25",
+  "magnitude 4.8 quake jolts himachal's kangra, tremors felt in chamba and chandigarh": "2026-12-25",
+  "it ministry publishes ‘online safety’ consultation paper mooting vpn registration, whatsapp interoperability": "2026-12-25",
+  "dense fog blankets delhi as air quality remains 'very poor', 70 flights cancelled": "2026-12-25",
+  "bengal mine blast: bjp workers sprinkle ganga water on road after rahul gandhi’s visit to asansol": "2026-12-25",
+  "bangladesh becomes latest customer of china’s j-10 fighter jet": "2026-12-25",
+  "1.5-hour standoff, then gunfire: why singapore police shot indian bus driver": "2026-12-25",
+  "hundreds of palestinians gather in bethlehem for christmas eve celebrations": "2026-12-25",
+  "ukraine, russia presidents say ceasefire is holding, kyiv urges truce extension": "2026-12-25"
  },
  "posts": [
-  {
-   "date": "2026-11-21",
-   "trend": "cet exam city 2026",
-   "title": "RSSB ने 21 नवंबर 2026 को CET 12वीं लेवल सिटी स्लिप जारी की",
-   "status": "published",
-   "url": "https://www.bijlinews.com/2026/11/rssb-cet-city-slip.html",
-   "why": []
-  },
-  {
-   "date": "2026-11-21",
-   "trend": "motorola edge 70 neo",
-   "title": "मोटोरोला एज 70 नियो 24 नवंबर को भारत में लॉन्च होगा",
-   "status": "published",
-   "url": "https://www.bijlinews.com/2026/11/motorola-edge-70-neo-launch.html",
-   "why": []
-  },
   {
    "date": "2026-11-21",
    "trend": "21 november 2026 gold rate",
@@ -3012,6 +3009,27 @@
    "why": [
     "fact-check FIX"
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "trend": "Magnitude 4.8 quake jolts Himachal's Kangra, tremors felt in Chamba and Chandigarh",
+   "title": "कांगरा में magnitude 4.8 भूकंप, चंडीगढ़‑शिमला में झटके महसूस",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/himachal-kangra-quake-magnitude-4-8.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-25",
+   "trend": "csb bank cyber",
+   "title": "CSB Bank और BoI ने डिजिटल सेवाएँ निलंबित, महाराष्ट्र में ₹92.54 करोड़ फ्रॉड",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए",
+    "कुछ संख्याएँ स्रोतों में नहीं मिलीं",
+    "कुछ नाम/संक्षिप्त रूप स्रोतों से मेल नहीं खाते"
+   ]
   }
  ],
  "photos": [
@@ -3201,7 +3219,7 @@
   "05BsTy8Uopk",
   "6rMt8vKrKRo"
  ],
- "groq_turn": 2,
+ "groq_turn": 3,
  "pending": {
   "7581463851915260289": {
    "article": {
@@ -5124,6 +5142,36 @@
    "section": "दुनिया",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@b3600f4725c4a4d7b932cc4445e09ae46789ef51/images/2026/12/oman-ship-attack-indian-sailors-0251.jpg",
    "date": "2026-12-25"
+  },
+  "1462134936524474522": {
+   "article": {
+    "title_hi": "CSB Bank और BoI ने डिजिटल सेवाएँ निलंबित, महाराष्ट्र में ₹92.54 करोड़ फ्रॉड",
+    "slug_en": "csb-boi-digital-suspension-fraud",
+    "summary": [
+     "CSB Bank ने ग्राहक खातों में अनधिकृत लेन‑देन की रिपोर्ट की।",
+     "बैंक ऑफ इंडिया ने कई डिजिटल प्लेटफ़ॉर्म को अस्थायी रूप से निलंबित कर दिया।",
+     "बैंक ऑफ महाराष्ट्र में 1,113 लेन‑देन में कुल ₹92.54 करोड़ का साइबर फ्रॉड हुआ।"
+    ],
+    "key_numbers": [
+     {
+      "value": "₹92.54 करोड़",
+      "label": "बैंक ऑफ महाराष्ट्र का फ्रॉड"
+     },
+     {
+      "value": "1,113 लेन‑देन",
+      "label": "फ्रॉड में शामिल लेन‑देन"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "A typical bank branch exterior in Maharashtra with its digital display dark and a deserted parking area under a cloudy sky",
+     "alt_en": "A typical bank branch exterior in Maharashtra with its digital display dark and a deserted parking area under a cloudy sky"
+    }
+   },
+   "section": "टेक्नोलॉजी",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@99a79f734dddaae6351df59d0a0acd2e92b0d32d/images/2026/12/csb-boi-digital-suspension-fraud-0310.jpg",
+   "date": "2026-12-25"
   }
  },
  "topics": [
@@ -6812,6 +6860,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@b3600f4725c4a4d7b932cc4445e09ae46789ef51/images/2026/12/oman-ship-attack-indian-sailors-0251.jpg",
    "post_id": "872157870923377567",
    "title": "ओमान के शिनास के पास तेल टैंकर पर प्रोजेक्टाइल हमला, 2 भारतीय नाविक लापता",
+   "date": "2026-12-25",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/himachal-kangra-quake-magnitude-4-8-0310.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@7d7fc09cd6f90a01ab1978249d2065a65e5ff3de/images/2026/12/himachal-kangra-quake-magnitude-4-8-0310.jpg",
+   "post_id": "3931199506447417838",
+   "title": "कांगरा में magnitude 4.8 भूकंप, चंडीगढ़‑शिमला में झटके महसूस",
+   "date": "2026-12-25",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/csb-boi-digital-suspension-fraud-0310.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@99a79f734dddaae6351df59d0a0acd2e92b0d32d/images/2026/12/csb-boi-digital-suspension-fraud-0310.jpg",
+   "post_id": "1462134936524474522",
+   "title": "CSB Bank और BoI ने डिजिटल सेवाएँ निलंबित, महाराष्ट्र में ₹92.54 करोड़ फ्रॉड",
    "date": "2026-12-25",
    "done": ""
   }
