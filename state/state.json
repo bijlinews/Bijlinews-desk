@@ -403,7 +403,22 @@
   "not right to call allies ‘gaddars’, akhilesh yadav tells priyanka gandhi": "2026-12-24",
   "former bangladesh pm sheikh hasina plans to end exile in india, return home on dec. 26": "2026-12-24",
   "un general assembly appoints catherine pollard as caretaker secretary-general": "2026-12-24",
-  "afghan forces carry out strikes in pakistan, ministry says": "2026-12-24"
+  "afghan forces carry out strikes in pakistan, ministry says": "2026-12-24",
+  "mahindra beacon": "2026-12-24",
+  "sarkari wardi cm kamal payment status": "2026-12-24",
+  "बंकर, रेत की बोरियाँ...शेख़ हसीना के एलान के बाद बॉर्डर पर क्या तैयारियां कर रहा है बांग्लादेश?": "2026-12-24",
+  "यूपी के करीब 1.75 करोड़ बिजली उपभोक्ता को बड़ी राहत देने की तैयारी, सीएम योगी ots योजना का आज करेंगे शुभारं": "2026-12-24",
+  "मुंबई भाजपा अध्यक्ष अमित साटम ने राज ठाकरे को दी चुनौती-नामर्दो की तरह हमला क्यों करते हो, शिवाजी पार्क आ ज": "2026-12-24",
+  "सीएम कमल योजना सुपरहिट, मिले 3.25 करोड़ आवेदन, टॉप पर प्रयागराज, दूसरे नंबर पर सीतापुर-देखें पूरी लिस्ट": "2026-12-24",
+  "बिहार: पटना लौटे खान सर सबसे पहले कहां गए? बोले- यह मेरा नया जन्म है, पूरा जीवन समाज को समर्पित करूंगा": "2026-12-24",
+  "पीएम मोदी के साथ मंच पर क्यों नज़र आए मोहम्मद शमी?": "2026-12-24",
+  "पाकिस्तान में मातम के बीच धमाका, अंतिम संस्कार में बम ब्लास्ट से 15 लोगों की मौत": "2026-12-24",
+  "रूस-यूक्रेन के बीच सीजफायर, क्रिसमस के दौरान दो दिन नहीं होगी बमबारी": "2026-12-24",
+  "un के 81 साल के इतिहास में पहली बार महिला महासचिव, गुयाना की कैथरीन पोलार्ड को मिली अंतरिम जिम्मेदारी": "2026-12-24",
+  "मुंबई बनेगा air india का ग्लोबल हब, अप्रैल से बढ़ेंगी विदेशी उड़ानें; 13 नए विमान भी होंगे शामिल": "2026-12-24",
+  "qazi touqeer on cm omar abdullah: बिग बॉस में हार के चार दिन बाद फूटा काजी तौकीर का गुस्सा, cm उमर अब्दुल्ला की भी की बोलती बंद!": "2026-12-24",
+  "anil kapoor 70th birthday: 19 साल बाद साथ दिखे सलमान खान-लारा दत्ता, अनिल कपूर की पार्टी में छाई जोड़ी": "2026-12-24",
+  "अभिषेक शर्मा एक और बड़े रिकॉर्ड के करीब, दो मैचों में लगे छक्के तो बन जाएंगे king": "2026-12-24"
  },
  "posts": [
   {
@@ -3060,6 +3075,22 @@
     "fact-check FIX",
     "कुछ दावे पुष्ट नहीं हुए"
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "trend": "यूपी के करीब 1.75 करोड़ बिजली उपभोक्ता को बड़ी राहत देने की तैयारी, सीएम योगी OTS योजना का आज करेंगे शुभारं",
+   "title": "यूपी में 1.75 करोड़ उपभोक्ताओं को बड़ी राहत, योगी ने OTS योजना का शुभारंभ",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/uttar-pradesh-electricity-relief-scheme.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-24",
+   "trend": "सीएम कमल योजना सुपरहिट, मिले 3.25 करोड़ आवेदन, टॉप पर प्रयागराज, दूसरे नंबर पर सीतापुर-देखें पूरी लिस्ट",
+   "title": "CM कमल योजना में 3.25 करोड़ से अधिक महिलाओं ने किया आवेदन, कुल 3,25,35,336",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/cm-kamal-scheme-applications-2026.html",
+   "why": []
   }
  ],
  "photos": [
@@ -3249,7 +3280,7 @@
   "05BsTy8Uopk",
   "6rMt8vKrKRo"
  ],
- "groq_turn": 3,
+ "groq_turn": 1,
  "pending": {
   "7581463851915260289": {
    "article": {
@@ -5199,9 +5230,10 @@
   "सोना लोन",
   "शेयर बाजार गिरावट",
   "शेफाली शतक",
-  "कमल योजना",
   "भारत बनाम जिम्बाब्वे",
-  "YES Bank शेयर"
+  "YES Bank शेयर",
+  "OTS योजना",
+  "कमल योजना"
  ],
  "img_queue": [
   {
@@ -6794,6 +6826,22 @@
    "title": "अफ़गान forces ने उत्तर वज़ीरिस्तान में हवाई हमला किया, 60 मारे/घायल",
    "date": "2026-12-24",
    "done": ""
+  },
+  {
+   "file": "images/2026/12/uttar-pradesh-electricity-relief-scheme-2116.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@54f3a49970f009e76760178e76d92e5482446b27/images/2026/12/uttar-pradesh-electricity-relief-scheme-2116.jpg",
+   "post_id": "956923458420050854",
+   "title": "यूपी में 1.75 करोड़ उपभोक्ताओं को बड़ी राहत, योगी ने OTS योजना का शुभारंभ",
+   "date": "2026-12-24",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/cm-kamal-scheme-applications-2026-2116.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@6d90ef45845b4c18ecab8a232a945cd444382f34/images/2026/12/cm-kamal-scheme-applications-2026-2116.jpg",
+   "post_id": "5414307300435480833",
+   "title": "CM कमल योजना में 3.25 करोड़ से अधिक महिलाओं ने किया आवेदन, कुल 3,25,35,336",
+   "date": "2026-12-24",
+   "done": ""
   }
  ],
  "shabdkosh": [
@@ -7131,6 +7179,43 @@
    "hi": "बैंक‑लिंक्ड क्रेडिट",
    "status": "skip",
    "why": "only 0 readable reference sources"
+  },
+  {
+   "date": "2026-12-24",
+   "term": "Overdue Ticket Settlement",
+   "hi": "OTS",
+   "status": "skip",
+   "why": "second-model review unavailable (groq_alt: HTTP 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3)"
+  },
+  {
+   "date": "2026-12-24",
+   "term": "Uttar Pradesh Power Corporation Limited",
+   "hi": "UPPCL",
+   "status": "skip",
+   "why": "second-model review unavailable (groq_alt: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen)"
+  },
+  {
+   "date": "2026-12-24",
+   "term": "Surcharge",
+   "hi": "सरचार्ज",
+   "status": "new",
+   "url": "https://www.bijlinews.com/p/surcharge-kya-hai.html",
+   "title": "सरचार्ज क्या है? आसान भाषा में, आपके बिल और टैक्स पर असर"
+  },
+  {
+   "date": "2026-12-24",
+   "term": "Chief Minister Kamal Scheme",
+   "hi": "CM कमल योजना",
+   "status": "skip",
+   "why": "only 1 readable reference sources"
+  },
+  {
+   "date": "2026-12-24",
+   "term": "Common Service Centre",
+   "hi": "CSC",
+   "status": "new",
+   "url": "https://www.bijlinews.com/p/common-service-centre-kya-hai.html",
+   "title": "कॉमन सर्विस सेंटर क्या है? आसान भाषा में, ग्रामीण भारत में डिजिटल सेवाओं का द्वार"
   }
  ]
 }
