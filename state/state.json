@@ -372,25 +372,24 @@
   "india news updates, 23 december 2026 | calcutta hc questions mine operator’s directors over role in bengal mine blast": "2026-12-24",
   "modi hugs cricketer shami at hapur rally; pacer deflects queries on political debut": "2026-12-24",
   "key takeaways from donald trump-gadi eisenkot meeting": "2026-12-24",
-  "the world this year 2026": "2026-12-24"
+  "the world this year 2026": "2026-12-24",
+  "haris rauf": "2026-12-24",
+  "anvay dravid": "2026-12-24",
+  "yes bank share": "2026-12-24",
+  "income": "2026-12-24",
+  "'गद्दार' शब्द पर अखिलेश यादव की आपत्ति पर प्रियंका गांधी का आया बयान; भाई राहुल गांधी के बचाव में उतरीं": "2026-12-24",
+  "'सिर्फ गुमराह करने की कोशिश', शेख हसीना की वापसी की नई तारीख को बांग्लादेश ने बताया पब्लिसिटी स्टंट": "2026-12-24",
+  "दिल्ली एनसीआर में घने कोहरे से 70 उड़ानें रद्द, कई ट्रेनें प्रभावित, कश्मीर में अलर्ट": "2026-12-24",
+  "चिनाकुड़ी खदान हादसा: सभी 10 नामजद आरोपित गिरफ्तार, कंपनी के निदेशक आलोक अग्रवाल भी पकड़े गए": "2026-12-24",
+  "8th pay commission: 8वें वेतन आयोग पर आई बड़ी रिपोर्ट, कितनी बढ़ेगी सैलरी? एक्सपर्ट का ये अनुमान": "2026-12-24",
+  "एक्ट्रेस सनी लियोनी को मिली धमकी, मांगी 10 करोड़ की फिरौती": "2026-12-24",
+  "एकता कपूर के ऑफिस पर फायरिंग के आरोपी का एनकाउंटर: पुलिस वैन से भागते वक्त पैर में लगी गोली; 9 दिन पहले किय...": "2026-12-24",
+  "पाकिस्तान की एयरस्ट्राइक के जवाब में अब अफगानिस्तान का हमला, खैबर पख्तूनख्वा में बरसाए बम, कई इंटेलिजेंस के": "2026-12-24",
+  "क्रिसमस सीजफायर से ठीक पहले रूस का बड़ा हमला, यूक्रेन में 17 की मौत, कीव का अहम पुल बंद": "2026-12-24",
+  "₹55,800 से सीधे ₹2,800 पर आया ये शेयर, अचानक 95% क्‍यों गिरा भाव?": "2026-12-24",
+  "king public reaction: शाहरुख-सुहाना खान के एक्शन ने उड़ाया गर्दा, vfx-सुस्त स्क्रीनप्ले ने किया मूड खराब, यूजर्स बोले- ब्लॉकबस्टर होगी": "2026-12-24"
  },
  "posts": [
-  {
-   "date": "2026-11-21",
-   "trend": "अनंत कुमार सिंह",
-   "title": "अनंत सिंह की बेटी शिवांगी की शादी 25 नवंबर को नदवां में, घुड़दौड़ में थार एसयूवी इनाम",
-   "status": "published",
-   "url": "https://www.bijlinews.com/2026/11/anant-singh-shivangi-wedding.html",
-   "why": []
-  },
-  {
-   "date": "2026-11-21",
-   "trend": "gold rate today chennai",
-   "title": "चेंनई में सोने की कीमत 1.2 लाख रुपये पर गिरी, 30% से अधिक गिरावट",
-   "status": "published",
-   "url": "https://www.bijlinews.com/2026/11/chennai-gold-price-drop.html",
-   "why": []
-  },
   {
    "date": "2026-11-21",
    "trend": "மதுபானம்",
@@ -3036,6 +3035,28 @@
     "fact-check FAIL",
     "कुछ दावे पुष्ट नहीं हुए"
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "trend": "चिनाकुड़ी खदान हादसा: सभी 10 नामजद आरोपित गिरफ्तार, कंपनी के निदेशक आलोक अग्रवाल भी पकड़े गए",
+   "title": "चिनाकुड़ी खदान हादसा: सभी 10 आरोपित गिरफ्तार, निदेशक आलोक अग्रवाल भी पकड़े गए",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "trend": "yes bank share",
+   "title": "SMFG ने 25% से अधिक हिस्सेदारी बढ़ाने पर विचार, Yes Bank के शेयर 1.89% बढ़कर ₹18.83 पर",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX",
+    "कुछ दावे पुष्ट नहीं हुए"
+   ]
   }
  ],
  "photos": [
@@ -3225,7 +3246,7 @@
   "05BsTy8Uopk",
   "6rMt8vKrKRo"
  ],
- "groq_turn": 1,
+ "groq_turn": 2,
  "pending": {
   "7581463851915260289": {
    "article": {
@@ -5016,6 +5037,70 @@
    "section": "भारत",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@a26814f70b7ce728ef415ee5f357248800ffe44c/images/2026/12/chinkuri-coal-mine-explosion-0309.jpg",
    "date": "2026-12-24"
+  },
+  "3494927764296202677": {
+   "article": {
+    "title_hi": "चिनाकुड़ी खदान हादसा: सभी 10 आरोपित गिरफ्तार, निदेशक आलोक अग्रवाल भी पकड़े गए",
+    "slug_en": "chinakuri-mine-explosion-arrests",
+    "summary": [
+     "13 दिसंबर को चिनाकुड़ी कोयला खदान में विस्फोट हुआ था जिसमें कई कामगार फंसे थे।",
+     "अभी चर्चा इसलिए है क्योंकि सभी 10 नामजद आरोपितों, जिनमें कंपनी के निदेशक आलोक अग्रवाल भी शामिल हैं, को गिरफ्तार कर लिया गया है।",
+     "मुख्यमंत्री ने पुलिस को गिरफ्तारियों पर धन्यवाद दिया है और रिस्क्यू ऑपरेशन में विषाक्त गैस के कारण कठिनाइयां सामने आ रही हैं।"
+    ],
+    "key_numbers": [
+     {
+      "value": "58",
+      "label": "फंसे कामगार"
+     },
+     {
+      "value": "10",
+      "label": "गिरफ्तार आरोपित"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "Police vehicles with flashing lights and caution tape in front of a coal mine entrance at dusk",
+     "alt_en": "Police vehicles with flashing lights and caution tape in front of a coal mine entrance at dusk"
+    }
+   },
+   "section": "भारत",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@6ca9b3a4c1c3e76e64a0cf2f85e71a08ee931733/images/2026/12/chinakuri-mine-explosion-arrests-1301.jpg",
+   "date": "2026-12-24"
+  },
+  "7745155667593558324": {
+   "article": {
+    "title_hi": "SMFG ने 25% से अधिक हिस्सेदारी बढ़ाने पर विचार, Yes Bank के शेयर 1.89% बढ़कर ₹18.83 पर",
+    "slug_en": "smfg-yes-bank-stake-share-rise",
+    "summary": [
+     "SMFG 25% से अधिक हिस्सेदारी बढ़ाने पर विचार कर रहा है।",
+     "इस खबर के बाद Yes Bank के शेयर 11:15 बजे ₹18.83 पर 1.89% बढ़े।",
+     "शेयरों ने SMFG की संभावित निवेश के बाद बढ़त दिखाई, इंट्राडे हाई ₹20.04 तक पहुँचा।"
+    ],
+    "key_numbers": [
+     {
+      "value": "₹18.83",
+      "label": "शेयर कीमत 11:15 बजे"
+     },
+     {
+      "value": "₹20.04",
+      "label": "इंट्राडे हाई"
+     },
+     {
+      "value": "₹801 करोड़",
+      "label": "Q1FY26 लाभ"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "A busy trading floor in a Mumbai office with rows of desks, multiple monitors displaying rising market graphs, and a view of a modern bank building through large windows",
+     "alt_en": "A busy trading floor in a Mumbai office with rows of desks, multiple monitors displaying rising market graphs, and a view of a modern bank building through large windows"
+    }
+   },
+   "section": "शेयर बाजार",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@a4a79b8533d1b513d66e5c5fed09da8c722a7593/images/2026/12/smfg-yes-bank-stake-share-rise-1301.jpg",
+   "date": "2026-12-24"
   }
  },
  "topics": [
@@ -5078,7 +5163,8 @@
   "शेयर बाजार गिरावट",
   "शेफाली शतक",
   "कमल योजना",
-  "भारत बनाम जिम्बाब्वे"
+  "भारत बनाम जिम्बाब्वे",
+  "YES Bank शेयर"
  ],
  "img_queue": [
   {
@@ -6629,6 +6715,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@a26814f70b7ce728ef415ee5f357248800ffe44c/images/2026/12/chinkuri-coal-mine-explosion-0309.jpg",
    "post_id": "2506747607416570169",
    "title": "चिनाकुरी कोलियरी विस्फोट: 60 कामगार फंसे, 36 मृत, दो ठेकेदार अधिकारियों को गिरफ्तार",
+   "date": "2026-12-24",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/chinakuri-mine-explosion-arrests-1301.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@6ca9b3a4c1c3e76e64a0cf2f85e71a08ee931733/images/2026/12/chinakuri-mine-explosion-arrests-1301.jpg",
+   "post_id": "3494927764296202677",
+   "title": "चिनाकुड़ी खदान हादसा: सभी 10 आरोपित गिरफ्तार, निदेशक आलोक अग्रवाल भी पकड़े गए",
+   "date": "2026-12-24",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/smfg-yes-bank-stake-share-rise-1301.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@a4a79b8533d1b513d66e5c5fed09da8c722a7593/images/2026/12/smfg-yes-bank-stake-share-rise-1301.jpg",
+   "post_id": "7745155667593558324",
+   "title": "SMFG ने 25% से अधिक हिस्सेदारी बढ़ाने पर विचार, Yes Bank के शेयर 1.89% बढ़कर ₹18.83 पर",
    "date": "2026-12-24",
    "done": ""
   }
