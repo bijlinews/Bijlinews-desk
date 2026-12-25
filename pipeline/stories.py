@@ -1,8 +1,11 @@
 """Google Web Stories (AMP) for published articles, served from GitHub Pages (folder docs/).
 
 Each story: cover (photo + headline) -> the 3 summary points -> key numbers -> "read the full article".
-Photos are Unsplash photos shown from Unsplash's own URL (their rules), cropped to portrait by URL.
+Photos: Unsplash photos are shown from Unsplash's own URL (their rules), cropped to portrait by URL. Our AI covers are
+wide, so an upright copy is cut from their middle (docs/stories/img/). Google wants an upright poster (3:4, at least
+640x853) and warns "Image size smaller than recommended size" otherwise (Search Console, 25 Dec 2026).
 """
+import glob
 import datetime as dt
 import html
 import json
@@ -15,6 +18,9 @@ DOCS = "docs"
 DIR = os.path.join(DOCS, "stories")
 INDEX = os.path.join(DIR, "index.json")
 LOGO = os.path.join(DOCS, "assets", "logo.png")
+EXTRA_CSS = """amp-img.bg img{object-fit:cover}
+.ai{display:block;font-size:12px;opacity:.8;margin-top:10px}
+"""
 ACCENT = {k: "#%02x%02x%02x" % v for k, v in brand.ACCENT.items()}
 
 
@@ -31,13 +37,59 @@ def _photo(photo, w, h):
     return f"{photo['raw']}&w={w}&h={h}&fit=crop&crop=entropy&q=80&fm=jpg"
 
 
+PW, PH = 1200, 1600                                    # the upright poster, 3:4
+AI_MARK = b"compositeWithTrainedAlgorithmicMedia"      # written into every AI cover by brand.add_credit
+AI_NOTE = "AI से बनी प्रतीकात्मक तस्वीर"
+
+
+def _upright(card_url, section, name):
+    """(poster URL, is it a photo?, files made) for a story whose picture is our own wide cover.
+    AI cover: its middle, upright; the logo, section and address at the sides fall outside. Text card: a plain
+    Bijli News poster for the section, because words must not be burned into a poster."""
+    from PIL import Image
+    m = re.search(r"@[^/]+/(images/.+\.jpg)$", card_url or "")
+    src = m.group(1) if m else ""
+    if src and os.path.exists(src):
+        with open(src, "rb") as f:
+            ai = AI_MARK in f.read()
+        if ai:
+            out = os.path.join(DIR, "img", name.replace(".html", ".jpg"))
+            if not os.path.exists(out):
+                img = Image.open(src).convert("RGB")
+                h = img.height - 7                      # without the coloured line at the bottom
+                w = round(h * PW / PH)
+                x = (img.width - w) // 2
+                os.makedirs(os.path.dirname(out), exist_ok=True)
+                img.crop((x, 0, x + w, h)).resize((PW, PH), Image.LANCZOS).save(
+                    out, "JPEG", quality=80, optimize=True, progressive=True)
+                brand.add_credit(out, {"ai": True})
+            return f"{base_url()}/stories/img/{os.path.basename(out)}", True, [out]
+    keys = list(brand.ACCENT)
+    out = os.path.join(DOCS, "assets", f"poster-{keys.index(section) + 1 if section in keys else 0}.jpg")
+    if not os.path.exists(out):
+        brand.poster(section, out, PW, PH)
+    return f"{base_url()}/assets/{os.path.basename(out)}", False, [out]
+
+
+def _sizes(photo, poster, card_url):
+    """The pictures named in the data for Google: upright, 16:9, and for Unsplash photos also 4:3 and square."""
+    if photo and photo.get("raw"):
+        return [poster] + [_photo(photo, 1200, h) for h in (675, 900, 1200)]
+    return [x for x in (poster, card_url) if x]
+
+
 def _clip(s, n):
     s = re.sub(r"\s+", " ", str(s or "")).strip()
     return s if len(s) <= n else s[: n - 1].rstrip() + "…"
 
 
-def build(article, section, post_url, card_url, when=None):
-    """Return (file_name, html). Never raises for missing optional data."""
+def _layer(img, zoom="zoom-in"):
+    return (f'<amp-story-grid-layer template="fill"><amp-img class="bg" src="{html.escape(img)}" width="720" height="1280" '
+            f'layout="responsive" alt="" animate-in="{zoom}" animate-in-duration="9s"></amp-img></amp-story-grid-layer>')
+
+
+def build(article, section, post_url, card_url, when=None, made=None):
+    """Return (file_name, url, html). Never raises for missing optional data. made: list that gets the new picture files."""
     when = when or dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30)))
     e = html.escape
     slug = re.sub(r"[^a-z0-9-]", "", (article.get("slug_en") or "news").lower())[:60] or "news"
@@ -46,14 +98,22 @@ def build(article, section, post_url, card_url, when=None):
     title = _clip(article["title_hi"], 90)
     photo = article.get("_photo")
     bg = _photo(photo, 720, 1280)
-    poster = _photo(photo, 640, 853) or card_url
+    poster, note = _photo(photo, PW, PH), ""
+    if not poster:
+        try:
+            poster, is_photo, files = _upright(card_url, section, name)
+            if made is not None:
+                made += files
+            if is_photo:
+                bg, note = poster, f'<small class="ai">{AI_NOTE}</small>'
+        except Exception as x:  # noqa: BLE001
+            print(f"  ! story poster: {x}")
+            poster = card_url
     acc = ACCENT.get(section, "#e1001a")
     logo = f"{base_url()}/assets/logo.png"
 
     def page(pid, inner, img=None, zoom="zoom-in"):
-        layer = (f'<amp-story-grid-layer template="fill"><amp-img src="{e(img)}" width="720" height="1280" '
-                 f'layout="responsive" alt="" animate-in="{zoom}" animate-in-duration="9s"></amp-img></amp-story-grid-layer>'
-                 if img else '<amp-story-grid-layer template="fill"><div class="plain"></div></amp-story-grid-layer>')
+        layer = (_layer(img, zoom) if img else '<amp-story-grid-layer template="fill"><div class="plain"></div></amp-story-grid-layer>')
         return (f'<amp-story-page id="{pid}" auto-advance-after="7s">{layer}'
                 f'<amp-story-grid-layer template="fill"><div class="shade"></div></amp-story-grid-layer>'
                 f'<amp-story-grid-layer template="vertical" class="bottom">{inner}</amp-story-grid-layer></amp-story-page>')
@@ -61,7 +121,7 @@ def build(article, section, post_url, card_url, when=None):
     pages = [page("cover",
                   f'<div class="brand" animate-in="fade-in"><span class="mark">⚡</span>बिजली न्यूज़</div>'
                   f'<span class="chip" animate-in="fade-in">{e(section or "ट्रेंडिंग")}</span>'
-                  f'<h1 animate-in="fly-in-bottom">{e(title)}</h1>', bg)]
+                  f'<h1 animate-in="fly-in-bottom">{e(title)}</h1>{note}', bg)]
     for i, b in enumerate((article.get("summary") or [])[:3], 1):
         pages.append(page(f"p{i}", f'<span class="num" animate-in="fade-in">{i}/3</span>'
                                    f'<p class="big" animate-in="fly-in-bottom">{e(_clip(b, 160))}</p>', bg,
@@ -98,9 +158,9 @@ h2{font-size:28px;font-weight:800;margin:0 0 12px}
 .tile{background:#fff;color:#111;border-left:8px solid ACC;border-radius:12px;padding:14px 16px;margin:0 0 12px}
 .tile b{display:block;font-size:30px;color:ACC;line-height:1.2}
 .tile span{font-size:17px}
-""".replace("ACC", acc)
+""".replace("ACC", acc) + EXTRA_CSS
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": title, "inLanguage": "hi-IN",
-          "datePublished": when.isoformat(), "image": [poster], "mainEntityOfPage": url,
+          "datePublished": when.isoformat(), "image": _sizes(photo, poster, card_url), "mainEntityOfPage": url,
           "publisher": {"@type": "NewsMediaOrganization", "name": "बिजली न्यूज़", "logo": {"@type": "ImageObject", "url": logo}}}
     doc = f"""<!doctype html>
 <html ⚡ lang="hi">
@@ -128,13 +188,63 @@ h2{font-size:28px;font-weight:800;margin:0 0 12px}
     return name, url, doc
 
 
+def upgrade_old():
+    """Older stories get the upright poster, the bigger pictures for Google and, where the cover is an AI picture, that
+    picture behind the text. A story is done once; the words, address and date never change. Returns changed paths."""
+    changed = []
+    for path in sorted(glob.glob(os.path.join(DIR, "2*.html"))):
+        try:
+            with open(path, encoding="utf-8") as f:
+                old = f.read()
+            if 'class="bg"' in old or EXTRA_CSS.strip() in old:
+                continue
+            esc = re.search(r'poster-portrait-src="([^"]+)"', old).group(1)
+            pic = html.unescape(esc)
+            ld = re.search(r'"image": (\["[^"]+"\])', old)
+            if not ld or json.loads(ld.group(1)) != [pic]:
+                continue
+            new, files = old, []
+            if "images.unsplash.com" in pic:
+                raw = pic.split("&w=640&h=853")[0]
+                if raw == pic:
+                    continue
+                photo = {"raw": raw}
+                poster = _photo(photo, PW, PH)
+                pics = _sizes(photo, poster, "")
+                new = new.replace('<amp-img src="', '<amp-img class="bg" src="')
+            else:
+                section = html.unescape(re.search(r'<span class="chip"[^>]*>([^<]*)</span>', old).group(1))
+                poster, is_photo, files = _upright(pic, section, os.path.basename(path))
+                pics = _sizes(None, poster, pic)
+                if is_photo:
+                    plain = '<amp-story-grid-layer template="fill"><div class="plain"></div></amp-story-grid-layer>'
+                    for pid, zoom in (("cover", "zoom-in"), ("p1", "pan-left"), ("p2", "pan-right"), ("p3", "pan-left")):
+                        head = f'<amp-story-page id="{pid}" auto-advance-after="7s">'
+                        new = new.replace(head + plain, head + _layer(poster, zoom))
+                    new = new.replace("</h1>", f'</h1><small class="ai">{AI_NOTE}</small>', 1)
+            new = new.replace(f'poster-portrait-src="{esc}"', f'poster-portrait-src="{html.escape(poster)}"')
+            new = new.replace(ld.group(0), '"image": ' + json.dumps(pics, ensure_ascii=False).replace("</", "<\\/"))
+            new = new.replace("</style>\n</head>", EXTRA_CSS + "</style>\n</head>", 1)
+            if EXTRA_CSS not in new:
+                continue
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(new)
+            changed += [path, *files]
+        except Exception as x:  # noqa: BLE001
+            print(f"  ! older story {os.path.basename(path)}: {x}")
+    if changed:
+        print(f"  older web stories updated: {sum(1 for c in changed if c.endswith('.html'))}")
+    return list(dict.fromkeys(changed))
+
+
 def save(article, section, post_url, card_url, post_id=""):
     """Write the story + update the index used by the website. Returns list of changed paths."""
-    name, url, doc = build(article, section, post_url, card_url)
+    made = []
+    name, url, doc = build(article, section, post_url, card_url, made=made)
     os.makedirs(DIR, exist_ok=True)
     with open(os.path.join(DIR, name), "w", encoding="utf-8") as f:
         f.write(doc)
-    changed = [os.path.join(DIR, name)]
+    changed = [os.path.join(DIR, name), *made]
     if not os.path.exists(LOGO):
         brand.logo(LOGO)
         changed.append(LOGO)
@@ -145,7 +255,9 @@ def save(article, section, post_url, card_url, post_id=""):
         idx = []
     idx = [s for s in idx if s.get("story") != url and s.get("post") != post_url]
     idx.insert(0, {"title": article["title_hi"], "story": url, "post": post_url, "id": post_id,
-                   "poster": _photo(article.get("_photo"), 480, 853) or card_url, "section": section,
+                   "poster": _photo(article.get("_photo"), 480, 853) or
+                   (f"{base_url()}/stories/img/{name.replace('.html', '.jpg')}" if any("/img/" in m.replace(os.sep, "/") for m in made)
+                    else card_url), "section": section,
                    "date": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")})
     idx = idx[:60]
     with open(INDEX, "w", encoding="utf-8") as f:
@@ -158,6 +270,7 @@ def save(article, section, post_url, card_url, post_id=""):
         open(nojekyll, "w").close()
         changed.append(nojekyll)
     print(f"  web story: {url}")
+    changed += upgrade_old()
     return changed, url
 
 

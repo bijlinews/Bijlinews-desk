@@ -201,6 +201,28 @@ def logo(out_path, size=512):
     return out_path
 
 
+def poster(section, out_path, w=1200, h=1600):
+    """Upright Web Story poster without words, for stories that have only a text card: section colour + our mark."""
+    acc = ACCENT.get(section, RED)
+    small = Image.new("RGB", (60, 80))
+    for y in range(80):
+        for x in range(60):
+            t = min(1.0, (x / 60) * 0.35 + (y / 80) * 0.75)
+            small.putpixel((x, y), tuple(int(acc[i] * (1 - t) * 0.85 + (18, 4, 7)[i] * t) for i in range(3)))
+    img = small.resize((w, h), Image.BICUBIC)
+    size = round(w * 0.36)
+    big = Image.new("RGBA", (size * 2, size * 2), (0, 0, 0, 0))      # drawn double size, for smooth edges
+    d = ImageDraw.Draw(big)
+    d.ellipse((0, 0, size * 2 - 1, size * 2 - 1), fill=WHITE + (255,))
+    _mark(d, 22, 22, size * 2 - 44)
+    big = big.resize((size, size), Image.LANCZOS)
+    img.paste(big, ((w - size) // 2, round(h * 0.40) - size // 2), big)
+    os.makedirs(os.path.dirname(out_path) or ".", exist_ok=True)
+    img.save(out_path, "JPEG", quality=88, optimize=True, progressive=True)
+    add_credit(out_path, {"ai": False})
+    return out_path
+
+
 def branded_photo(src, section, out_path, credit=None):
     """Our version of an Unsplash photo: 1200x675, bijlinews logo bottom-left, section chip, red line.
     src: an image URL (downloaded) or a local file path. Returns out_path, or None if it can't be made."""
