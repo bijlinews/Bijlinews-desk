@@ -361,25 +361,26 @@
   "नदिया पुल कार हादसे का आरोपी एनकाउंटर में ढेर, पुलिस का दावा- पिस्टल छीनकर भाग रहा था": "2026-12-25",
   "2025 में 1.84 लाख भारतीयों ने छोड़ी नागरिकता, संसद में सरकार ने पेश किया आंकड़ा": "2026-12-25",
   "राजस्थान- सरकारी विभागों की 100 से ज्यादा वेबसाइट पर साइबर-अटैक: डेटा बचाने के लिए पोर्टल किए डाउन; अप्रैल ...": "2026-12-25",
-  "जिद पर अड़े यूपी के मंत्री संजय निषाद, कर दिया बड़ा ऐलान, cm योगी से की वचन निभाने की अपील": "2026-12-25"
+  "जिद पर अड़े यूपी के मंत्री संजय निषाद, कर दिया बड़ा ऐलान, cm योगी से की वचन निभाने की अपील": "2026-12-25",
+  "క్రీడ": "2026-12-25",
+  "ಚಿನ್ನದ ಬೆಲೆ": "2026-12-25",
+  "banks cyber attack": "2026-12-25",
+  "मिशेल मार्श": "2026-12-25",
+  "बेंगलुरु में भर्ती, अमेरिका में छंटनी; भारत में gcc के बूम से क्यों परेशान ट्रंप?": "2026-12-25",
+  "जीसस ने दुनिया को..., pm मोदी ने क्रिसमस पर देश को दी बधाई, कांग्रेस क्या बोली?": "2026-12-25",
+  "मालदीव में क्रिसमस पर बैन जैसी सख्ती, क्रिसमस ट्री और सांता क्लॉज की ड्रेस पर रोक, जश्न मनाने पर होगा एक्शन": "2026-12-25",
+  "'बहुत सारी समस्याएं हैं', चीन की ai चिप पहुंच रोकने वाले बिल पर हस्ताक्षर करेंगे ट्रंप, बढ़ेगा तनाव": "2026-12-25",
+  "salt water lantern: नमक और पानी डालते ही जल उठेगी लाइट, न बैटरी की जरूरत और न बिजली की टेंशन": "2026-12-25",
+  "बैंकों के पास हुई पैसे की कमी, क्या खाते में आपकी सेविंग्स सुरक्षित है?": "2026-12-25",
+  "शाहरुख खान की 'किंग' ने पहले ही दिन रचा इतिहास, हिंदी में 48.25 करोड़ और दुनिया भर में 99 करोड़ पार": "2026-12-25",
+  "mc stan trophy: एमसी स्टेन ने सड़क पर छोड़ी 'बिग बॉस 16' की ट्रॉफी, लड़के ने उठाई, सलमान की टिप्पणी पर बवाल": "2026-12-25",
+  "'द डर्टी पिक्चर भी तो आपने की थी...', नसीरुद्दीन शाह के dhurandhar वाले बयान पर राकेश बेदी ने उठाए सवाल": "2026-12-25",
+  "ind vs sl: ईशान किशन ने 82 रन ठोक तोड़ा रिजवान का विश्व रिकॉर्ड, 100 छक्कों में तिलक वर्मा से निकले आगे": "2026-12-25",
+  "सीरीज बचाने के लिए ऑस्ट्रेलिया का बड़ा दांव, mcg टेस्ट के लिए चार बदलाव, कप्तान पैट कमिंस की वापसी": "2026-12-25",
+  "जब क्रिसमस पर पिच ने कर दिया 'खेला', भिड़ गए सचिन तेंदुलकर-अर्जुन रणतुंगा! रद्द करना पड़ा भारत-श्रीलंका मैच": "2026-12-25",
+  "‘no villain greater than circumstances’: akhilesh yadav on rahul gandhi’s ‘gaddar’ remark": "2026-12-25"
  },
  "posts": [
-  {
-   "date": "2026-11-21",
-   "trend": "man city vs fulham",
-   "title": "मैन्चेस्टर सिटी बनाम फुलहैम: एतिहाद में प्रीमियर लीग राउंड 11 का मुकाबला",
-   "status": "published",
-   "url": "https://www.bijlinews.com/2026/11/man-city-fulham-premier-league.html",
-   "why": []
-  },
-  {
-   "date": "2026-11-21",
-   "trend": "musadik malik",
-   "title": "मुसादिक मलिक ने नई दिल्ली में SCO बैठक में भाग लिया, ताज महल देखना चाहते हैं",
-   "status": "published",
-   "url": "https://www.bijlinews.com/2026/11/musadik-malik-sco-delhi.html",
-   "why": []
-  },
   {
    "date": "2026-11-21",
    "trend": "ind a vs pak a",
@@ -3037,6 +3038,22 @@
    "status": "published",
    "url": "https://www.bijlinews.com/2026/12/rahul-gandhi-gaddar-remark.html",
    "why": []
+  },
+  {
+   "date": "2026-12-25",
+   "trend": "IND vs SL: ईशान किशन ने 82 रन ठोक तोड़ा रिजवान का विश्व रिकॉर्ड, 100 छक्कों में तिलक वर्मा से निकले आगे",
+   "title": "इशान किशन ने 82 रन से तोड़ा रिजवान का रिकॉर्ड, भारत ने 30 रन से जीती श्रृंखला 2‑0",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/ishan-kishan-record-india-sri-lanka-win.html",
+   "why": []
+  },
+  {
+   "date": "2026-12-25",
+   "trend": "बैंकों के पास हुई पैसे की कमी, क्या खाते में आपकी सेविंग्स सुरक्षित है?",
+   "title": "बैंकों का लिक्विडिटी घाटा 23 दिसंबर को रिकॉर्ड 3.52 लाख करोड़ तक पहुंचा",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/bank-liquidity-gap-record.html",
+   "why": []
   }
  ],
  "photos": [
@@ -3224,9 +3241,10 @@
   "9rbuSzJlT3s",
   "Q5zBWlNtYrE",
   "05BsTy8Uopk",
-  "6rMt8vKrKRo"
+  "6rMt8vKrKRo",
+  "EolAcd4d7Eg"
  ],
- "groq_turn": 1,
+ "groq_turn": 2,
  "pending": {
   "7581463851915260289": {
    "article": {
@@ -5260,7 +5278,6 @@
   "मोदी-ज़ेलेंस्की मुलाकात",
   "KM नटराज नियुक्ति",
   "भारत-EU व्यापार",
-  "भारत बनाम श्रीलंका",
   "U19 महिला क्रिकेट",
   "Ramayana फिल्म",
   "IBPS क्लर्क भर्ती",
@@ -5278,7 +5295,9 @@
   "भारत बनाम जिम्बाब्वे",
   "YES Bank शेयर",
   "Mahindra Beacon",
-  "बैंक ऑफ़ इंडिया"
+  "बैंक ऑफ़ इंडिया",
+  "भारत बनाम श्रीलंका",
+  "बैंक लिक्विडिटी कमी"
  ],
  "img_queue": [
   {
@@ -6935,6 +6954,22 @@
    "title": "राहुल गांधी ने 'गद्दार' टिप्पणी वापस नहीं ली",
    "date": "2026-12-25",
    "done": ""
+  },
+  {
+   "file": "images/2026/12/ishan-kishan-record-india-sri-lanka-win-1342.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@4b1937c77598650636b67434eb7599ebb7af979b/images/2026/12/ishan-kishan-record-india-sri-lanka-win-1342.jpg",
+   "post_id": "781669598587314554",
+   "title": "इशान किशन ने 82 रन से तोड़ा रिजवान का रिकॉर्ड, भारत ने 30 रन से जीती श्रृंखला 2‑0",
+   "date": "2026-12-25",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/bank-liquidity-gap-record-1342.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@45d1cf5979d916a3a0c2a449cbf186170f81d426/images/2026/12/bank-liquidity-gap-record-1342.jpg",
+   "post_id": "8227065400862057895",
+   "title": "बैंकों का लिक्विडिटी घाटा 23 दिसंबर को रिकॉर्ड 3.52 लाख करोड़ तक पहुंचा",
+   "date": "2026-12-25",
+   "done": ""
   }
  ],
  "shabdkosh": [
@@ -7300,6 +7335,27 @@
    "hi": "क्रेडेंशियल्स",
    "status": "skip",
    "why": "problems left after 3 fixes: numbers not in the sources: 45"
+  },
+  {
+   "date": "2026-12-25",
+   "term": "Twenty20 International",
+   "hi": "T20I",
+   "status": "skip",
+   "why": "second-model review unavailable (groq_alt: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen)"
+  },
+  {
+   "date": "2026-12-25",
+   "term": "Current Account Savings Account",
+   "hi": "CASA",
+   "status": "skip",
+   "why": "only 0 readable reference sources"
+  },
+  {
+   "date": "2026-12-25",
+   "term": "Liquidity",
+   "hi": "लिक्विडिटी",
+   "status": "skip",
+   "why": "problems left after 3 fixes: numbers not in the sources: 99; At 'रेपो (RBI बैंकों को सिक्योरिटी गिरवी रखकर नकदी उधार देता है)': The statement incorrectly says RBI keeps securities as collateral when lending money. In a repo operation, RBI lends money to banks and takes securities as collateral from the banks. The phrasing impli"
   }
  ]
 }
