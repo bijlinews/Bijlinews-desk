@@ -350,31 +350,20 @@
   "bangladesh becomes latest customer of china’s j-10 fighter jet": "2026-12-25",
   "1.5-hour standoff, then gunfire: why singapore police shot indian bus driver": "2026-12-25",
   "hundreds of palestinians gather in bethlehem for christmas eve celebrations": "2026-12-25",
-  "ukraine, russia presidents say ceasefire is holding, kyiv urges truce extension": "2026-12-25"
+  "ukraine, russia presidents say ceasefire is holding, kyiv urges truce extension": "2026-12-25",
+  "பாகிஸ்தான் தேசிய கிரிக்கெட் அணி": "2026-12-25",
+  "uzbekistan vs thailand": "2026-12-25",
+  "अवामी लीग ने पलटा बयान, शेख हसीना अब 27 दिसंबर को सड़क मार्ग से नहीं, फ्लाइट से जा सकती हैं बांग्लादेश": "2026-12-25",
+  "राहुल गांधी पर संजय सिंह बोले, 'दूसरों को गद्दार बता रहे हैं, अपनी पार्टी का क्या?'": "2026-12-25",
+  "अयोध्या-मथुरा-काशी से आज शुरू होगा bjp का मिशन-2027, 6 दिशाओं से निकलेगी जन आशीर्वाद यात्रा": "2026-12-25",
+  "यूपी विधानसभा चुनाव: कांग्रेस की सूची पर चलेगी सपा की कैंची, सीटें घटेंगी...बदली भी जाएंगी; कई जगह खींचतान": "2026-12-25",
+  "महादेव बेटिंग एप केस में cbi को बड़ी सफलता, दुबई से भारत लाया गया मुख्य आरोपी अनिल अग्रवाल": "2026-12-25",
+  "नदिया पुल कार हादसे का आरोपी एनकाउंटर में ढेर, पुलिस का दावा- पिस्टल छीनकर भाग रहा था": "2026-12-25",
+  "2025 में 1.84 लाख भारतीयों ने छोड़ी नागरिकता, संसद में सरकार ने पेश किया आंकड़ा": "2026-12-25",
+  "राजस्थान- सरकारी विभागों की 100 से ज्यादा वेबसाइट पर साइबर-अटैक: डेटा बचाने के लिए पोर्टल किए डाउन; अप्रैल ...": "2026-12-25",
+  "जिद पर अड़े यूपी के मंत्री संजय निषाद, कर दिया बड़ा ऐलान, cm योगी से की वचन निभाने की अपील": "2026-12-25"
  },
  "posts": [
-  {
-   "date": "2026-11-21",
-   "trend": "21 november 2026 gold rate",
-   "title": "21 नवंबर 2026 को भारत में सोने की कीमतें गिरीं, दिल्ली‑मुंबई‑हैदराबाद में गिरावट",
-   "status": "draft",
-   "url": "https://www.bijlinews.com/",
-   "why": [
-    "fact-check FIX"
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "trend": "ಚಿನ್ನದ ಬೆಲೆ",
-   "title": "20‑21 नवंबर को भारत में सोने की कीमतों में तेज गिरावट",
-   "status": "draft",
-   "url": "https://www.bijlinews.com/",
-   "why": [
-    "fact-check FAIL",
-    "कुछ दावे पुष्ट नहीं हुए",
-    "कुछ संख्याएँ स्रोतों में नहीं मिलीं"
-   ]
-  },
   {
    "date": "2026-11-21",
    "trend": "man city vs fulham",
@@ -3030,6 +3019,24 @@
     "कुछ संख्याएँ स्रोतों में नहीं मिलीं",
     "कुछ नाम/संक्षिप्त रूप स्रोतों से मेल नहीं खाते"
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "trend": "यूपी विधानसभा चुनाव: कांग्रेस की सूची पर चलेगी सपा की कैंची, सीटें घटेंगी...बदली भी जाएंगी; कई जगह खींचतान",
+   "title": "कांग्रेस ने 175‑200 से घटा कर 100‑120 सीटें मांगी, एसपी को 20‑25 पसंदीदा सीटें पेशकश",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check FIX"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "trend": "राहुल गांधी पर संजय सिंह बोले, 'दूसरों को गद्दार बता रहे हैं, अपनी पार्टी का क्या?'",
+   "title": "राहुल गांधी ने 'गद्दार' टिप्पणी वापस नहीं ली",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/rahul-gandhi-gaddar-remark.html",
+   "why": []
   }
  ],
  "photos": [
@@ -3219,7 +3226,7 @@
   "05BsTy8Uopk",
   "6rMt8vKrKRo"
  ],
- "groq_turn": 3,
+ "groq_turn": 1,
  "pending": {
   "7581463851915260289": {
    "article": {
@@ -5172,6 +5179,40 @@
    "section": "टेक्नोलॉजी",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@99a79f734dddaae6351df59d0a0acd2e92b0d32d/images/2026/12/csb-boi-digital-suspension-fraud-0310.jpg",
    "date": "2026-12-25"
+  },
+  "8159337416834942547": {
+   "article": {
+    "title_hi": "कांग्रेस ने 175‑200 से घटा कर 100‑120 सीटें मांगी, एसपी को 20‑25 पसंदीदा सीटें पेशकश",
+    "slug_en": "congress-demand-100-120-seats",
+    "summary": [
+     "कांग्रेस ने अपनी सीट मांग 175‑200 से घटा कर 100‑120 कर ली और एसपी को 20‑25 अपनी पसंद की सीटें देने की पेशकश की।",
+     "दोनों दलों ने अभी तक औपचारिक समझौता नहीं किया, बातचीत फँसी हुई है लेकिन जल्द समझौता होने का संकेत मिला।",
+     "सेटों का वितरण तय होने पर गठबंधन की चुनावी ताकत और उम्मीदवार चयन पर असर पड़ेगा।"
+    ],
+    "key_numbers": [
+     {
+      "value": "100‑120",
+      "label": "कांग्रेस की नई सीट मांग"
+     },
+     {
+      "value": "20‑25",
+      "label": "एसपी को दी गई पसंदीदा सीटें"
+     },
+     {
+      "value": "403",
+      "label": "कुल विधानसभा सीटें"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "An empty conference room with a long table, scattered seat allocation charts and a map of India on the wall in New Delhi",
+     "alt_en": "An empty conference room with a long table, scattered seat allocation charts and a map of India on the wall in New Delhi"
+    }
+   },
+   "section": "भारत",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@379a94b1254ef9a656cea809cbda650584e6b24b/images/2026/12/congress-demand-100-120-seats-1315.jpg",
+   "date": "2026-12-25"
   }
  },
  "topics": [
@@ -6876,6 +6917,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@99a79f734dddaae6351df59d0a0acd2e92b0d32d/images/2026/12/csb-boi-digital-suspension-fraud-0310.jpg",
    "post_id": "1462134936524474522",
    "title": "CSB Bank और BoI ने डिजिटल सेवाएँ निलंबित, महाराष्ट्र में ₹92.54 करोड़ फ्रॉड",
+   "date": "2026-12-25",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/congress-demand-100-120-seats-1315.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@379a94b1254ef9a656cea809cbda650584e6b24b/images/2026/12/congress-demand-100-120-seats-1315.jpg",
+   "post_id": "8159337416834942547",
+   "title": "कांग्रेस ने 175‑200 से घटा कर 100‑120 सीटें मांगी, एसपी को 20‑25 पसंदीदा सीटें पेशकश",
+   "date": "2026-12-25",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/rahul-gandhi-gaddar-remark-1315.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@fe610baf5d37371b64bcba26b09889c8387ae6ab/images/2026/12/rahul-gandhi-gaddar-remark-1315.jpg",
+   "post_id": "5177241309624203364",
+   "title": "राहुल गांधी ने 'गद्दार' टिप्पणी वापस नहीं ली",
    "date": "2026-12-25",
    "done": ""
   }
