@@ -518,6 +518,8 @@ def main():
                         reasons = [f"भाषा/गुणवत्ता {score}/10: " + "; ".join(faults)[:200]]
             if reasons and config.PUBLISH_MODE == "auto":
                 print(f"  dropped, not sent to Blogger: {', '.join(reasons)}")
+                for c in [c for c in check.get("claims", []) if isinstance(c, dict) and c.get("status") != "supported"][:4]:
+                    print(f"    problem: {str(c.get('claim'))[:120]} ({c.get('status')}: {str(c.get('evidence'))[:80]})")
                 st["posts"].append({"date": TODAY, "trend": trend["title"], "title": article["title_hi"],
                                     "status": "dropped", "url": "", "why": reasons, "at": NOW.isoformat()})
                 recent.append((article["title_hi"], NOW.isoformat()))

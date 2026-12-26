@@ -82,8 +82,10 @@ For EACH topic decide:
      date, new rate, what does it mean)? 3 = surely, 2 = quite a few, 1 = few, 0 = no.
   "fresh" 0-3: what we can add to what big sites already have. 3 = we can explain clearly what changed, who is
      affected and what to do now; 2 = partly; 1 = we would only repeat the same report; 0 = nothing to add.
-  Politicians' statements and replies, candidate lists, party quarrels, actors' remarks, one local crime or accident,
-  one company's sales or share price: "help" at most 1 and "fresh" at most 1.
+  Politicians' statements and replies, candidate lists, party quarrels, actors' remarks, one company's sales or share
+  price: "help" at most 1 and "fresh" at most 1.
+- "local_crime": true if it is about one shooting, murder, theft, arrest, court case or accident in one place, however
+  shocking (readers elsewhere can do nothing with it). false for a storm, outbreak, fraud method or danger that can hit many.
 - "question": the ONE question a reader would type in Google about it, in Hindi (e.g. "8वां वेतन आयोग कब से लागू होगा").
 - "query": a short English news-search query that finds THIS specific event (include the full name of the
   person/team/company and the event, e.g. "Sunny Deol Suryaa release postponed"), not just the trend word.
@@ -96,7 +98,7 @@ For EACH topic decide:
 
 For a topic with "relevant": false return only {{"index": 0, "relevant": false}}.
 Return JSON: {{"topics": [{{"index": 0, "relevant": true, "section": "...", "sensitive": false, "blocked": false,
-"help": 3, "search": 2, "fresh": 2, "question": "...", "query": "...", "topic": "..."}}]}}"""
+"help": 3, "search": 2, "fresh": 2, "local_crime": false, "question": "...", "query": "...", "topic": "..."}}]}}"""
     data, _ = llm.ask(prompt, providers=(config.TRIAGE, _backup(config.TRIAGE)), temperature=0.2, max_tokens=3000)
     out = [t for t in (llm.as_dict(data).get("topics") or []) if isinstance(t, dict)]
     for t in out:
@@ -106,8 +108,8 @@ Return JSON: {{"topics": [{{"index": 0, "relevant": true, "section": "...", "sen
 
 def topic_score(t):
     """help (0-4) + search (0-3) + fresh (0-3) = 0-10. Added up here, so the AI can't give a 9 for everything."""
-    total = 0
-    for key, top in (("help", 4), ("search", 3), ("fresh", 3)):
+    total, crime = 0, t.get("local_crime") is True         # one local crime never reaches the pass mark
+    for key, top in (("help", 1 if crime else 4), ("search", 3), ("fresh", 1 if crime else 3)):
         try:
             total += max(0, min(top, int(float(t.get(key) or 0))))
         except (TypeError, ValueError):
@@ -304,6 +306,9 @@ STRICT RULES (the article is checked automatically; any extra fact gets it rejec
 - Do NOT add background, history, numbers, dates, ages, quotes, reasons or names from your own memory,
   even if you are sure. If the facts don't explain "why", do not guess; just leave it out.
 - Copy every number, date and name exactly as in the facts.
+- Today is {today()}: anything dated earlier is OVER. Never tell the reader to do something whose last date has passed
+  (e.g. "नवंबर तक पंजीकरण करें" in December); write that the date is over ("पंजीकरण नवंबर में बंद हो चुका है") only if the
+  facts say so, otherwise leave it out. Never present an old event as new.
 - Name the outlet for the key claims as "<outlet> के मुताबिक" (ONLY outlets from the OUTLETS list
   below; each fact shows its स्रोत number) — about 2-3 times in the whole article, not in every sentence.
   For official statements, name who said it. The numbers F1, F2, स्रोत 1, स्रोत 2 are for you only: NEVER write
@@ -423,16 +428,19 @@ quotes: a wrong name, or an abbreviation turned into words the quotes don't cont
 A statement is "supported" only if the facts or search results above
 clearly confirm it. Do NOT use your own memory as evidence (it may be outdated); if nothing above covers
 a statement it is "unsupported". Flag a headline that says more than the facts.
+Compare every date with today's date: advice to apply, register, pay or attend by a date that is already over, or an old
+event told as if it were still to come, is "contradicted" (correction: delete it).
 {SENSITIVE_RULES}
 
 Return ONLY JSON:
 {{"verdict": "PASS" | "FIX" | "FAIL",
   "sensitive": true/false,
   "blocked": true/false,
-  "claims": [{{"claim": "short Hindi statement from the article", "status": "supported" | "unsupported" | "contradicted", "evidence": "F3 or source domain"}}],
+  "claims": [{{"claim": "short Hindi statement from the article", "status": "unsupported" | "contradicted", "evidence": "F3 or source domain, max 8 words"}}],
   "corrections": [{{"wrong": "exact text from the article", "right": "corrected text, or empty to delete", "why": "..."}}],
   "notes": "one or two lines in English for the editor"}}
-PASS only if every statement is supported. FIX if the corrections fully solve the problems. Otherwise FAIL."""
+In "claims" list ONLY the statements with a problem, at most 6, the worst first ([] if everything is supported): your
+answer must stay short. PASS only if every statement is supported. FIX if the corrections fully solve the problems. Otherwise FAIL."""
         try:
             result, judge = llm.ask(prompt, providers=order, temperature=0.0, max_tokens=3000)
             result = llm.as_dict(result) or {"verdict": "UNAVAILABLE", "claims": [], "corrections": [],
@@ -445,6 +453,9 @@ PASS only if every statement is supported. FIX if the corrections fully solve th
             break
     if result is None:
         result = {"verdict": "UNAVAILABLE", "claims": [], "corrections": [], "notes": "prompt too large"}
+    if result.get("verdict") == "FIX" and not _named_problem(result, article):
+        print("  fact-check said FIX but named no wrong statement: counted as PASS")
+        result["verdict"] = "PASS"
     result["numbers_not_in_sources"] = missing
     result["names_not_in_sources"] = names_missing
     result["guessed_expansions"] = guessed
@@ -505,6 +516,8 @@ FIX
    delete the outlet with its "ने बताया कि" or "के मुताबिक"; the fact itself stays. NEVER write an outlet that the
    article does not name. Write "X on MSN" as "X".
 6. Labels in key_numbers must say clearly what the number is.
+
+7. Today's date is above: delete advice to apply, register or pay by a date that is already over.
 
 DO NOT
 - add any fact, number, name, date, reason or opinion; change any number or date; change who said or did what.
@@ -579,7 +592,7 @@ def quality(article):
     if bad:
         return False, 0, bad
     w = article.get("_writer") or config.WRITER
-    prompt = f"""You are the chief editor of a Hindi news website. Decide if this article is good enough to publish.
+    prompt = f"""You are the chief editor of a Hindi news website. Today is {today()}. Decide if this article is good enough to publish.
 
 HEADLINE: {article.get('title_hi')}
 SUMMARY: {json.dumps(article.get('summary') or [], ensure_ascii=False)}
@@ -591,6 +604,7 @@ Judge ONLY the language and the usefulness, not the facts:
 - Are well-known names spelled the way Hindi newspapers spell them?
 - Does it tell one clear story, or mix unrelated news? Does it repeat itself or contradict itself?
 - Is an outlet named ("X ने बताया", "X के मुताबिक", "X: ...") in almost every sentence? That is at most a 6.
+- Does it tell the reader to do something whose last date is before today, or call an old event new? That is at most a 4.
 - Does the reader learn what changed, whom it affects and (where it applies) what to do now? If it is only a list of
   loose facts that helps nobody, that is at most a 6.
 
@@ -630,6 +644,23 @@ Return JSON: {{"alt_hi": "..."}}"""
     if not (15 <= len(alt) <= 140) or not re.search(r"[\u0900-\u097F]", alt) or re.search(r"\d", alt):
         return ""
     return alt
+
+
+def _named_problem(result, article):
+    """Does the checker point at something that is really in the article? A statement that is not supported, or a
+    correction whose wrong text stands there and differs from the right one."""
+    claims = result.get("claims") or []
+    if any(not isinstance(c, dict) or c.get("status") != "supported" for c in claims):
+        return True
+    flat = lambda s: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", str(s or ""))).strip()
+    text = flat(factcheck._article_text(article))
+    for c in result.get("corrections") or []:
+        if not isinstance(c, dict):
+            return True
+        wrong, right = flat(c.get("wrong")), flat(c.get("right"))
+        if wrong and wrong != right and wrong in text:
+            return True
+    return False
 
 
 def revise(article, check, facts):

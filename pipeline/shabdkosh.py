@@ -206,7 +206,8 @@ RULES
 - Simple, natural Hindi (Devanagari). English names and abbreviations may stay in Latin letters.
 - Explain only standard, well-established facts. When unsure, leave it out.
 - Every NUMBER (rates, amounts, limits, years, dates, percentages, counts) must come from the SOURCES below.
-  If the sources do not give a number, write without it.
+  If the sources do not give a number, write without it. If two sources give DIFFERENT numbers for the same thing (an old
+  and a new limit), do not choose: leave the number out and write that the current limit is on the official website.
 - Names of laws, agencies, people and places must be written as the sources write them. Write a long English
   name either fully in Hindi or fully in English, never half-and-half.
 - Say exactly who does what: who recommends, who decides, who pays, who runs it. Never claim a rule, duty or
@@ -245,7 +246,8 @@ SOURCES
 """
 
 FIX = """Fix this Hindi शब्दकोश page. Remove or correct the problems listed, keep everything else, return the
-same JSON (all keys). Numbers and names may only come from the SOURCES.
+same JSON (all keys). Numbers and names may only come from the SOURCES. If a problem is about a number on which the
+sources disagree, delete that number everywhere on the page instead of swapping it for the other one.
 PROBLEMS:
 {problems}
 JSON:
