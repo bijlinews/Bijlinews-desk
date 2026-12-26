@@ -2,7 +2,10 @@
  "_how": "Wrong spelling -> right spelling. Applied to every new article after writing. Add a line whenever a reader or editor spots a repeated mistake. \"fixes\" replaces the text anywhere; \"names\" only whole Hindi words (safer for short names).",
  "fixes": {
   "ट्रांसजेंडर सेंटर (TRC)": "TRC",
-  "बिग्ग बॉस": "बिग बॉस"
+  "बिग्ग बॉस": "बिग बॉस",
+  "मुआवजा का ": "मुआवजे का ",
+  "मुआवजा की ": "मुआवजे की ",
+  "मुआवजा के ": "मुआवजे के "
  },
  "names": {
   "अंध्र": "आंध्र",

@@ -514,7 +514,8 @@ FIX
 5. Outlet names (newspapers, channels, agencies, websites): keep at most 3 of the mentions that are already there, always
    as "<outlet> के मुताबिक" inside the sentence, never as "<outlet>: ..." and never in brackets. In the other sentences
    delete the outlet with its "ने बताया कि" or "के मुताबिक"; the fact itself stays. NEVER write an outlet that the
-   article does not name. Write "X on MSN" as "X".
+   article does not name. Write "X on MSN" as "X". A rule or order is credited to the body that issued it (RBI, SEBI,
+   a ministry), not to a newspaper or blog.
 6. Labels in key_numbers must say clearly what the number is.
 
 7. Today's date is above: delete advice to apply, register or pay by a date that is already over.

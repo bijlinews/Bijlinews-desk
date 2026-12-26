@@ -214,6 +214,7 @@ RULES
   effect (e.g. "traders must pay this price", "prices go up") unless the sources say it.
 - Use the official Hindi name of an Indian body if you are sure of it (e.g. कृषि लागत एवं मूल्य आयोग), otherwise
   keep the English name in Latin letters. Never invent a Hindi translation of a name.
+- Do not mix up a scheme and the body that runs it (EPF = the fund, EPFO = the organisation).
 - Money as ₹ (₹2,610), never "Rs". Do not write source numbers like [1] or (स्रोत 2) in the text.
 - "latest" bullets come ONLY from the news sources (marked NEWS) and say what happened recently.
 - No opinions, no advice to buy or sell, no medical advice.
@@ -317,6 +318,34 @@ def _problems(g, sources):
 LAST = {}
 
 
+def _plain(x):
+    """One text from whatever the AI put there: a string, {"text": ...}, {"title": ..., "text": ...} or a list."""
+    if isinstance(x, dict):
+        keys = [k for k in ("lead", "title", "heading", "text", "bullet", "value", "content") if x.get(k)]
+        return " ".join(_plain(x[k]) for k in keys or list(x)).strip()
+    if isinstance(x, (list, tuple)):
+        return " ".join(_plain(i) for i in x).strip()
+    return str(x or "").strip()
+
+
+def tidy_page(g):
+    """The page in the shape build_html expects. On 27 Dec 2026 bullets came as {"text": ...} and went live as code."""
+    g = dict(g or {})
+    for k in ("name_hi", "name_en", "title_hi", "slug_en", "category", "card_line", "search_description", "one_line", "rules"):
+        if k in g:
+            g[k] = _plain(g[k])
+    for k in ("easy", "how", "impact", "latest", "terms", "related"):
+        v = g.get(k) or []
+        g[k] = [t for t in (_plain(i) for i in (v if isinstance(v, (list, tuple)) else [v])) if t]
+    for k, fields in (("tiles", ("value", "label")), ("faq", ("q", "a"))):
+        v = g.get(k)
+        g[k] = [{f: _plain(i.get(f)) for f in fields} for i in (v if isinstance(v, list) else []) if isinstance(i, dict)]
+    return g
+
+
+CODE = re.compile(r"[{\[]\s*(?:'|\"|&#x27;|&#39;|&quot;)\w+(?:'|\"|&#x27;|&#39;|&quot;)\s*:|\bNone\b|\bnull\b|\\u0[0-9a-f]{3}|\*\*")
+
+
 def write_page(term, story_title, sources):
     """Returns the checked page dict, or (None, reason)."""
     fill = dict(hi=term["hi"], en=term["en"], categories=", ".join(CATEGORIES),
@@ -326,6 +355,7 @@ def write_page(term, story_title, sources):
     g = _ask(lambda b: PROMPT.format(sources=_sources_block(labelled, b), **fill), 5000, WRITERS)
     if not g or not g.get("worth_it", True) or not g.get("name_hi") or not g.get("one_line"):
         return None, "not worth a page"
+    g = tidy_page(g)
     for rnd in range(FIXES + 1):
         probs, minor = _problems(g, sources), []
         try:      # an independent second model reads every version before it can be published
@@ -348,7 +378,7 @@ def write_page(term, story_title, sources):
                                           page=json.dumps(g, ensure_ascii=False), sources=_sources_block(sources, b)),
                      5000, WRITERS)
         if fixed and fixed.get("one_line"):
-            g = dict(g, **fixed)
+            g = tidy_page(dict(g, **fixed))
     if _words(g) < MIN_WORDS:
         return None, f"too thin ({_words(g)} words)"
     return g, ""
@@ -605,6 +635,9 @@ def _make(entry, t, pg, pages, have):
     known = {_norm(x): u for u, ts in explainers._load().items() for x in ts}
     html = build_html(g, refs + news, story_url, story_title, known)
     title = str(g.get("title_hi") or f"{g['name_hi']} क्या है?")[:90]
+    if CODE.search(re.sub(r"<!--.*?-->", "", html, flags=re.S)):          # last look before readers see it
+        entry.update(status="skip", why="computer code left in the page text")
+        return
     if config.DRY_RUN:
         entry.update(status="test", why="test run, not published")
         print(f"[[PAGE]] {title} ({_words(g)} words)")

@@ -61,6 +61,8 @@ def outlets(html):
             return ""
         seen.add(k)
         return m[0]
+    # "... देना होगा — Dynamite News के मुताबिक।" -> "... देना होगा।" (the outlets are listed under the article anyway)
+    html = re.sub(r"\s*[—–]\s*[A-Z][A-Za-z0-9 .&'-]{2,40}\s*(?:के मुताबिक|के अनुसार|की रिपोर्ट)(?=\s*[।<])", "", html)
     html = re.sub(r"(?<=[A-Za-z0-9]) on MSN\b", "", html)                                  # "Mint on MSN" -> "Mint"
     html = re.sub(r"\s*\((?:english|hindi|www)\.[A-Za-z0-9 .,&'-]{3,60}\)", "", html)      # "(english.lokshahi, ABP News)"
     html = re.sub(r"\s*\(([A-Za-z][A-Za-z0-9 .&'-]{3,40}?(?:\s*(?:के अनुसार|के मुताबिक))?)\)(?=\s*[।.,<]|\s+[\u0900-\u097F])",
