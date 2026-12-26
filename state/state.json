@@ -349,25 +349,30 @@
   "russia launches blitz on ukraine before ceasefire, insists it is winning": "2026-12-26",
   "rahul gandhi repeats ‘traitor’ remark against opposition leaders who backed bjp": "2026-12-26",
   "it’s official, bharat forge-led consortium confirms it has won rs 15k cr amca project, will form new comp": "2026-12-26",
-  "punjab polls: congress announces first list of 51 candidates, names sukhpal khaira, anil joshi": "2026-12-26"
+  "punjab polls: congress announces first list of 51 candidates, names sukhpal khaira, anil joshi": "2026-12-26",
+  "sa vs eng": "2026-12-26",
+  "upi": "2026-12-26",
+  "காவல்துறை": "2026-12-26",
+  "ന്യൂസ്": "2026-12-26",
+  "six vs hea": "2026-12-26",
+  "మార్కెట్": "2026-12-26",
+  "hyundai ioniq p cabin spotted": "2026-12-26",
+  "indian national cricket team": "2026-12-26",
+  "जम्मू-कश्मीर के बांदीपोरा में एवलांच से 3 लोगों की मौत और एक लापता, 8 घरों को भी नुकसान": "2026-12-26",
+  "दिल्ली में घना कोहरा, 116 फ्लाइट लेट, 46 रद्द: राजस्थान में टैंकर से भिड़ी कार, 4 की मौत; जम्मू-कश्मीर में ...": "2026-12-26",
+  "राहुल के 'i do not care' वाले बयान के बाद अखिलेश का 'अहीर pm' का सियासी दांव, कांग्रेस ने क्या दिया जवाब": "2026-12-26",
+  "बांग्लादेश ने किया चीन से जे-10सीई लड़ाकू विमान ख़रीदने का सौदा, क्या नॉर्थ ईस्ट में बढ़ेगी भारत की चुनौती?": "2026-12-26",
+  "कड़ाके की ठंड के बीच 7 राज्यों में भारी बारिश की चेतावनी, पंजाब-उत्तराखंड में गिर सकते हैं ओले; यहां पर पड़": "2026-12-26",
+  "sheikh hasina के bangladesh लौटने से पहले सरकार ने क्या कहा?": "2026-12-26",
+  "मिडिल क्लास की आधी कमाई खाने में जा रही: 25% घरों में टीवी-फ्रिज तक नहीं; 76% लोगों के पास पक्की नौकरी नहीं": "2026-12-26",
+  "महिला को खींचकर ट्रेन के वॉशरूम में ले गया सफाईकर्मी, किया यौन उत्पीड़न, चिल्लाने पर यात्रियों ने बचाया": "2026-12-26",
+  "गाजियाबाद के होटल में रूसी युवती को 'सेक्स वर्कर' कहा, मंगेतर के साथ कमरा देने से किया इनकार": "2026-12-26",
+  "मालदीव में क्रिसमस पर बैन से भड़का अमेरिका, बोला- पर्यटकों को बुलाकर जश्न पर रोक लगाना गलत": "2026-12-26",
+  "पाकिस्तान का बड़ा तानाशाही कदम: अल जजीरा का इस्लामाबाद ऑफिस किया बंद, रेको डिक खदान हमले की कवरेज के बाद लिया एक्शन": "2026-12-26",
+  "क्यूबा के तट के पास दिखा अमेरिकी नेवी का वॉरशिप, ट्रंप की चेतावनी के बाद बढ़ी टेंशन": "2026-12-26",
+  "earth's seasons out of sync: 160 किलोमीटर दूर दो शहरों के मौसम में इतना अंतर क्यों? अंतरिक्ष से हुई नई खोज ने चौंकाया": "2026-12-26"
  },
  "posts": [
-  {
-   "date": "2026-11-21",
-   "trend": "dhanush new movie",
-   "title": "Dhanush और Mammootty की जासूसी थ्रिलर ने 20 नवंबर को रिलीज़ कर 33.7 करोड़ की कमाई की",
-   "status": "published",
-   "url": "https://www.bijlinews.com/2026/11/dhanush-mammootty-thriller-boxoffice.html",
-   "why": []
-  },
-  {
-   "date": "2026-11-21",
-   "trend": "newcastle vs arsenal",
-   "title": "आर्सेनल और न्यूकैसल का 200वाँ मुकाबला, आर्सेनल 5 अंक की बढ़त के साथ",
-   "status": "published",
-   "url": "https://www.bijlinews.com/2026/11/arsenal-newcastle-premier-league.html",
-   "why": []
-  },
   {
    "date": "2026-11-21",
    "trend": "iran",
@@ -3027,6 +3032,24 @@
    "why": [
     "fact-check FIX"
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "trend": "जम्मू-कश्मीर के बांदीपोरा में एवलांच से 3 लोगों की मौत और एक लापता, 8 घरों को भी नुकसान",
+   "title": "जम्मू-कश्मीर बंधीपोरा में एवलांच से 3 मौतें, 8 घरों को नुकसान",
+   "status": "draft",
+   "url": "https://www.bijlinews.com/",
+   "why": [
+    "fact-check UNAVAILABLE"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "trend": "indian national cricket team",
+   "title": "भारत ने श्रीलंका के खिलाफ ODI में चार तेज़ गेंदबाज़ों का प्रयोग किया",
+   "status": "published",
+   "url": "https://www.bijlinews.com/2026/12/india-odi-series-sri-lanka-bowlers.html",
+   "why": []
   }
  ],
  "photos": [
@@ -3217,7 +3240,7 @@
   "6rMt8vKrKRo",
   "EolAcd4d7Eg"
  ],
- "groq_turn": 2,
+ "groq_turn": 3,
  "pending": {
   "7952609086531148928": {
    "article": {
@@ -5168,6 +5191,40 @@
    "section": "भारत",
    "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@5af5219134b6a1b271378764e68d0ebc3ce24934/images/2026/12/meghalaya-illegal-coal-mine-explosion-0311.jpg",
    "date": "2026-12-26"
+  },
+  "2246799218641372674": {
+   "article": {
+    "title_hi": "जम्मू-कश्मीर बंधीपोरा में एवलांच से 3 मौतें, 8 घरों को नुकसान",
+    "slug_en": "jammu-kashmir-avalanche-deaths",
+    "summary": [
+     "अवलांच 26 दिसंबर को सुबह 1:40 बजे अंगायिकोट गांव में आया, 3 लोग मरे और 8 घरों को नुकसान हुआ।",
+     "भारी बर्फबारी और बर्फ की मोटाई छह फुट तक होने से बचाव कार्य में बाधा आई।",
+     "डिप्टी कमिश्नर ने आपातकालीन बैठक बुलाई और खोज अभियान जारी है।"
+    ],
+    "key_numbers": [
+     {
+      "value": "1:40 एएम",
+      "label": "आवेदन का समय"
+     },
+     {
+      "value": "3",
+      "label": "मृतकों की संख्या"
+     },
+     {
+      "value": "8",
+      "label": "नुकसान पहुँचे घरों की संख्या"
+     }
+    ],
+    "_photo": {
+     "kind": "ai",
+     "id": "",
+     "scene_en": "Snow‑covered hills and a row of damaged wooden houses under heavy snowfall in Bhandipora, Jammu and Kashmir.",
+     "alt_en": "Snow‑covered hills and a row of damaged wooden houses under heavy snowfall in Bhandipora, Jammu and Kashmir."
+    }
+   },
+   "section": "भारत",
+   "card_url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@83cd8fce2433abaac397612fefd8843beb4f4746/images/2026/12/jammu-kashmir-avalanche-deaths-1254.jpg",
+   "date": "2026-12-26"
   }
  },
  "topics": [
@@ -6943,6 +7000,22 @@
    "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@5af5219134b6a1b271378764e68d0ebc3ce24934/images/2026/12/meghalaya-illegal-coal-mine-explosion-0311.jpg",
    "post_id": "8287960984066485464",
    "title": "मेघालय में अवैध कोयला खान में विस्फोट, आठ असम के कामगार मारे",
+   "date": "2026-12-26",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/jammu-kashmir-avalanche-deaths-1254.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@83cd8fce2433abaac397612fefd8843beb4f4746/images/2026/12/jammu-kashmir-avalanche-deaths-1254.jpg",
+   "post_id": "2246799218641372674",
+   "title": "जम्मू-कश्मीर बंधीपोरा में एवलांच से 3 मौतें, 8 घरों को नुकसान",
+   "date": "2026-12-26",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/india-odi-series-sri-lanka-bowlers-1254.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@228843b9bb74325d793222310dfdf8a487f63fae/images/2026/12/india-odi-series-sri-lanka-bowlers-1254.jpg",
+   "post_id": "114942084888011997",
+   "title": "भारत ने श्रीलंका के खिलाफ ODI में चार तेज़ गेंदबाज़ों का प्रयोग किया",
    "date": "2026-12-26",
    "done": ""
   }
