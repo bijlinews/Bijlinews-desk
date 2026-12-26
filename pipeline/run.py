@@ -175,6 +175,28 @@ def article_problem(article):
     return ""
 
 
+def hold_reasons(p, check):
+    """Why this article must not go live as it is; [] = publish. Any problem the fact-check still finds counts."""
+    reasons = []
+    if p.get("blocked") or check.get("blocked"):
+        reasons.append("कानूनी रोक: पीड़ित/नाबालिग की पहचान (भारत में प्रकाशित नहीं कर सकते)")
+    if check.get("verdict") != "PASS":
+        reasons.append(f"fact-check {check.get('verdict')}")
+    if any(c.get("status") != "supported" for c in check.get("claims", [])):
+        reasons.append("कुछ दावे पुष्ट नहीं हुए")
+    if check.get("numbers_not_in_sources"):
+        reasons.append("कुछ संख्याएँ स्रोतों में नहीं मिलीं")
+    if check.get("names_not_in_sources") or check.get("guessed_expansions"):
+        reasons.append("कुछ नाम/संक्षिप्त रूप स्रोतों से मेल नहीं खाते")
+    return reasons
+
+
+def dropped_lately(st, hours=6):
+    """Stories dropped by the fact-check in the last hours: not written again straight away from another headline."""
+    cutoff = (NOW - dt.timedelta(hours=hours)).isoformat()
+    return [(x["title"], x["at"]) for x in st["posts"] if x.get("status") == "dropped" and x.get("at", "") >= cutoff]
+
+
 def _terms(title):
     t = norm(title).replace(",", "")
     words = re.split(r"[\s,।!?:;\"'()\[\]{}–—/|‘’“”]+", t)
@@ -269,7 +291,7 @@ def main():
     fix_titles(st)
     if not config.DRY_RUN:
         imagestore.swap(st, save=lambda: (save_state(st), git_push([config.STATE_FILE], "state: images moved to Blogger")))
-    made_today = sum(1 for p in st["posts"] if p["date"] == TODAY and p.get("status") != "approved")
+    made_today = sum(1 for p in st["posts"] if p["date"] == TODAY and p.get("status") not in ("approved", "dropped"))
     if made_today >= config.MAX_PER_DAY:
         print("Daily limit reached; no new articles today.")
         save_state(st)
@@ -335,12 +357,15 @@ def main():
     print("Picked:", [(trends[p["index"]]["title"], p.get("priority"), p.get("sensitive")) for p in picks])
 
     bl = None if config.DRY_RUN else blogger.Blogger()
-    recent = bl.recent_titles() if bl else []
+    recent = (bl.recent_titles() if bl else []) + dropped_lately(st)
     if bl:
         shabdkosh.load_links()      # every live शब्दकोश page becomes a link target for today's stories
     done = 0
     for p in picks:
         if done >= config.MAX_PER_RUN or made_today + done >= config.MAX_PER_DAY:
+            break
+        if (dt.datetime.now(IST) - NOW).total_seconds() > config.RUN_MINUTES * 60:
+            print(f"  {config.RUN_MINUTES} minutes used: no new story is started, so the run can finish and save")
             break
         trend = trends[p["index"]]
         print(f"\n=== {trend['title']} ({trend['traffic']}+) -> {p['section']}")
@@ -390,22 +415,21 @@ def main():
                 print(f"  skip: article not complete ({bad})")
                 continue
 
-            # ---- decide: publish or hold as draft
-            reasons = []
+            # ---- decide: publish, or drop the story (since 26 Dec 2026 a story with a fact-check problem is never
+            #      sent to Blogger, not even as a draft; the next topic is tried instead)
+            reasons = hold_reasons(p, check)
+            if reasons and config.PUBLISH_MODE == "auto":
+                print(f"  dropped, not sent to Blogger: {', '.join(reasons)}")
+                st["posts"].append({"date": TODAY, "trend": trend["title"], "title": article["title_hi"],
+                                    "status": "dropped", "url": "", "why": reasons, "at": NOW.isoformat()})
+                recent.append((article["title_hi"], NOW.isoformat()))
+                if check.get("verdict") == "UNAVAILABLE":       # the checker was down, not the story wrong
+                    st["seen"].pop(norm(trend["title"]), None)
+                continue
             if config.PUBLISH_MODE != "auto":
                 reasons.append("safe mode: PUBLISH_MODE=draft")
             sensitive = bool(p.get("sensitive") or check.get("sensitive"))
             article["_sensitive"] = sensitive          # published with a "contact us" note
-            if p.get("blocked") or check.get("blocked"):
-                reasons.append("कानूनी रोक: पीड़ित/नाबालिग की पहचान (भारत में प्रकाशित नहीं कर सकते)")
-            if check.get("verdict") != "PASS":
-                reasons.append(f"fact-check {check.get('verdict')}")
-            if any(c.get("status") != "supported" for c in check.get("claims", [])):
-                reasons.append("कुछ दावे पुष्ट नहीं हुए")
-            if check.get("numbers_not_in_sources"):
-                reasons.append("कुछ संख्याएँ स्रोतों में नहीं मिलीं")
-            if check.get("names_not_in_sources") or check.get("guessed_expansions"):
-                reasons.append("कुछ नाम/संक्षिप्त रूप स्रोतों से मेल नहीं खाते")
             publish = not reasons
 
             # ---- images: our branded card (thumbnail + social preview, committed to the repo)
