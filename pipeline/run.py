@@ -197,6 +197,17 @@ def dropped_lately(st, hours=6):
     return [(x["title"], x["at"]) for x in st["posts"] if x.get("status") == "dropped" and x.get("at", "") >= cutoff]
 
 
+def show_sample(name, article):
+    """Test runs only: the article in the log, to compare the versions before and after the Hindi editor."""
+    if not config.DRY_RUN:
+        return
+    body = re.sub(r"</(?:p|h2|li)>", " ¶ ", str(article.get("body_html") or ""))
+    body = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", body)).strip()
+    print(f"[[{name}]] {article.get('title_hi')}\n[[{name} summary]] {' | '.join(map(str, article.get('summary') or []))}")
+    for i in range(0, len(body), 1500):
+        print(f"[[{name} text]] {body[i:i + 1500]}")
+
+
 def _terms(title):
     t = norm(title).replace(",", "")
     words = re.split(r"[\s,।!?:;\"'()\[\]{}–—/|‘’“”]+", t)
@@ -292,6 +303,8 @@ def main():
     if not config.DRY_RUN:
         imagestore.swap(st, save=lambda: (save_state(st), git_push([config.STATE_FILE], "state: images moved to Blogger")))
     made_today = sum(1 for p in st["posts"] if p["date"] == TODAY and p.get("status") not in ("approved", "dropped"))
+    if config.DRY_RUN:
+        made_today = 0          # a test run publishes nothing, so the daily limit doesn't apply
     if made_today >= config.MAX_PER_DAY:
         print("Daily limit reached; no new articles today.")
         save_state(st)
@@ -385,7 +398,9 @@ def main():
                 continue
 
             article = glossary.apply(editorial.write(trend["title"], p["section"], facts, event_en, srcs))
+            show_sample("BEFORE", article)
             article = glossary.apply(editorial.polish(article))      # Hindi editor, before the fact-check
+            show_sample("AFTER", article)
             hard_terms = article.get("glossary_terms") or []     # kept here: a fix round may drop the key
             bad = article_problem(article)
             if bad:
@@ -424,6 +439,7 @@ def main():
                 print(f"  quality: {score}/10 {'ok' if ok else 'not good enough'} {faults or ''}")
                 if not ok:
                     better = glossary.apply(editorial.polish(article, faults))
+                    show_sample("SECOND EDIT", better)
                     if better != article and not article_problem(better):
                         again = editorial.fact_check(better, facts, srcs)
                         ok, score, faults = editorial.quality(better)
