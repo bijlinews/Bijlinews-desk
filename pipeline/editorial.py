@@ -198,8 +198,8 @@ STRICT RULES (the article is checked automatically; any extra fact gets it rejec
 - Do NOT add background, history, numbers, dates, ages, quotes, reasons or names from your own memory,
   even if you are sure. If the facts don't explain "why", do not guess; just leave it out.
 - Copy every number, date and name exactly as in the facts.
-- Name the outlet for the key claims, e.g. "PTI के मुताबिक", "Reuters की रिपोर्ट के अनुसार" (outlet names are
-  listed below; each fact shows its स्रोत number) — about 2-3 times in the whole article, not in every sentence.
+- Name the outlet for the key claims as "<outlet> के मुताबिक" (ONLY outlets from the OUTLETS list
+  below; each fact shows its स्रोत number) — about 2-3 times in the whole article, not in every sentence.
   For official statements, name who said it. The numbers F1, F2, स्रोत 1, स्रोत 2 are for you only: NEVER write
   them in the article, and never put an outlet in brackets after a sentence.
 - If the facts disagree with each other (different scores, dates or numbers), use only what most outlets agree
@@ -384,7 +384,9 @@ FIX
    such as BJP, IPL, RBI, SBI and brand names.
 4. Repetition: say each fact once in the body. Remove filler that says nothing ("यह दर्शाता है कि...", "चर्चा जारी है",
    a closing section that repeats the start).
-5. Outlet names: keep at most 3 mentions in the whole article, written as "PTI के मुताबिक"; none in brackets.
+5. Outlet names (newspapers, channels, agencies, websites): keep at most 3 of the mentions that are already there and
+   delete the others, together with "ने बताया कि", "के मुताबिक", "ने रिपोर्ट किया" and the like. None in brackets. NEVER write
+   an outlet that the article does not name. Write "X on MSN" as "X".
 6. Labels in key_numbers must say clearly what the number is.
 
 DO NOT
@@ -398,22 +400,35 @@ Return the same JSON keys: {", ".join(_EDIT_KEYS)}.
 ARTICLE JSON:
 {json.dumps(task, ensure_ascii=False)}"""
     w = article.get("_writer") or config.WRITER
-    try:
-        new, used = llm.ask(prompt, providers=(w, _backup(w)), temperature=0.2, max_tokens=4500)
-    except llm.AIUnavailable as e:             # TooLarge is one of these too
-        print(f"  Hindi editor: not available ({str(e)[:90]}), rules only")
-        return article
-    new = llm.as_dict(new)
-    out = dict(article)
-    for k in _EDIT_KEYS:
-        if k in new and isinstance(new[k], type(article.get(k))) and (new[k] or not article.get(k)):
-            out[k] = new[k]
-    why = _changed_facts(article, out)
-    if why:
-        print(f"  Hindi editor: version thrown away ({why})")
-        return article
-    print(f"  Hindi editor: done by {used}")
-    return out
+    ask = prompt
+    for attempt in (1, 2):                     # a rejected version gets one more try, with the reason
+        try:
+            new, used = llm.ask(ask, providers=(w, _backup(w)), temperature=0.2, max_tokens=4500)
+        except llm.AIUnavailable as e:         # TooLarge is one of these too
+            print(f"  Hindi editor: not available ({str(e)[:90]}), rules only")
+            return article
+        new = llm.as_dict(new)
+        out = dict(article)
+        for k in _EDIT_KEYS:
+            if k in new and isinstance(new[k], type(article.get(k))) and (new[k] or not article.get(k)):
+                out[k] = new[k]
+        why = _changed_facts(article, out)
+        if not why:
+            print(f"  Hindi editor: done by {used}" + (" (second try)" if attempt == 2 else ""))
+            return out
+        print(f"  Hindi editor: version {attempt} thrown away ({why})")
+        ask = prompt + (f"\n\nYOUR LAST VERSION WAS REJECTED: {why}. Edit the article above again without that; "
+                        "use only names, numbers and outlets that the article itself contains.")
+    return article
+
+
+_LETTERS = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ", ("ए बी सी डी ई एफ जी एच आई जे के एल एम एन ओ पी क्यू आर एस टी यू वी "
+                                                  "डब्ल्यू एक्स वाई जेड").split()))
+
+
+def _in_hindi(word):
+    """RSS -> आरएसएस: a short form as Hindi newspapers spell it out."""
+    return "".join(_LETTERS.get(c, c) for c in word) if word.isupper() else ""
 
 
 def _changed_facts(old, new):
@@ -424,7 +439,8 @@ def _changed_facts(old, new):
         return f"new numbers {sorted(extra)[:4]}"
     low = a.lower()
     latin = [w for w in set(re.findall(r"[A-Za-z][A-Za-z0-9&.-]{2,}", b)) if w.strip(".-").lower() not in low
-             and not (w.isupper() and w.lower() in factcheck._COMMON_LATIN)]          # BJP for बीजेपी is fine
+             and not (w.isupper() and (w.lower() in factcheck._COMMON_LATIN           # BJP for बीजेपी is fine,
+                                       or (_in_hindi(w.strip(".-")) or "\0") in a))]     # and RSS for आरएसएस
     if latin:
         return f"new English words {sorted(latin)[:4]}"
     if len(b.split()) < 0.6 * len(a.split()):
@@ -454,6 +470,7 @@ Judge ONLY the language and the usefulness, not the facts:
 - Is the Hindi natural, or a word-for-word translation with wrong grammar?
 - Are well-known names spelled the way Hindi newspapers spell them?
 - Does it tell one clear story, or mix unrelated news? Does it repeat itself or contradict itself?
+- Is an outlet named ("X ने बताया", "X के मुताबिक") in almost every sentence? That is at most a 6.
 
 Score 1-10: 9-10 like a good Hindi newspaper; 7-8 good, small flaws; 5-6 understandable but clumsy or repetitive;
 1-4 bad Hindi, confusing or misleading. Be strict but fair: small flaws are not a reason for less than 7.

@@ -5,20 +5,23 @@ text, words like "प्रीliminary", and thin spaces that glue words togethe
 Names live in glossary.json ("names"): add a line there whenever a wrong one is seen."""
 import re
 
-NB, NE = r"(?<![\u0900-\u097F])", r"(?![\u0900-\u097F])"
+_D = r"\u0900-\u0963\u0966-\u097F"          # Hindi letters, signs and digits, but NOT the full stop । (U+0964) or ॥
+NB, NE = rf"(?<![{_D}])", rf"(?![{_D}])"
 _S = r"स्रोत\s*\d+"
 _SM = _S + r"(?:\s*(?:,|और|व)\s*(?:स्रोत\s*)?\d+)*"
 _F = r"(?:F\d{1,2}|फैक्ट[\s-]*(?:स्रोत\s*)?F?\d{1,2})"
 _FM = _F + r"(?:\s*(?:,|और|व)\s*" + _F + r")*"
 _ANY = rf"(?:{_SM}|{_FM})"
 LEFT = re.compile(rf"{_S}|\(\s*F\d{{1,2}}\b|फैक्ट[\s-]*F?\d")
-MIXED = re.compile(r"[\u0900-\u097F][A-Za-z]{2,}|[A-Za-z]{2,}[\u0900-\u097F]")
+MIXED = re.compile(rf"[{_D}][A-Za-z]{{2,}}|[A-Za-z]{{2,}}[{_D}]")
+_GLUED = re.compile(rf"(?<=[{_D}])(?=[A-Z]{{2,}}(?![a-z]))|(?<![A-Za-z])([A-Z]{{2,}})(?=[{_D}])")     # "BJPने", "गैरBJP"
 
 
 def spaces(s):
     """Thin and non-breaking spaces -> a normal space; the non-breaking hyphen -> a normal one."""
     s = re.sub(r"[\u00a0\u2007\u2009\u200a\u202f]", " ", s)
-    return s.replace("\u2011", "-").replace("\u200b", "")
+    s = s.replace("\u2011", "-").replace("\u200b", "")
+    return _GLUED.sub(lambda m: (m[1] or "") + " ", s)
 
 
 def names(s, words, latin=None):
@@ -58,6 +61,8 @@ def outlets(html):
             return ""
         seen.add(k)
         return m[0]
+    html = re.sub(r"(?<=[A-Za-z0-9]) on MSN\b", "", html)                                  # "Mint on MSN" -> "Mint"
+    html = re.sub(r"\s*\((?:english|hindi|www)\.[A-Za-z0-9 .,&'-]{3,60}\)", "", html)      # "(english.lokshahi, ABP News)"
     html = re.sub(r"\s*\(([A-Za-z][A-Za-z0-9 .&'-]{3,40}?(?:\s*(?:के अनुसार|के मुताबिक))?)\)(?=\s*[।.,<]|\s+[\u0900-\u097F])",
                   one, html)
     return re.sub(r"(?<=[\u0900-\u097F)])\.(?=\s|<|$)", "।", html)      # Hindi sentences end with ।, not a full stop
