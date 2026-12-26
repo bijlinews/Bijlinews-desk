@@ -1,6 +1,6 @@
-"""शब्दकोश robot: after a story is published, writes and publishes up to MAX_PER_DAY new Hindi explainer pages
-for the hard terms in it (like iccbiznews' glossary), adds each one to the hub page /p/shabdkosh.html and links
-the term in the story that used it.
+"""शब्दकोश robot: one new Hindi explainer page a day (like iccbiznews' glossary), on a term people really look up.
+Terms come from our published stories (remember) and from terms.json; the one with the most Wikipedia readers in the
+last 30 days goes first. Each page is added to the hub page /p/shabdkosh.html and linked in the story that used it.
 
 Safety: every number on a page must appear in the sources, English names must appear in the sources, a second
 AI model reviews the page against the sources, and a page under MIN_WORDS words is not published.
@@ -10,6 +10,7 @@ so new pages are linked from new stories automatically (no list to update by han
 import datetime as dt
 import html as H
 import json
+import os
 import re
 import time
 
@@ -17,7 +18,10 @@ import requests
 
 from . import blogger, config, descriptions, explainers, factcheck, llm, notify, search
 
-MAX_PER_DAY = 2
+MAX_PER_DAY = 1
+TRIES = 3          # terms tried a day before giving up until tomorrow
+MIN_VIEWS = 2000   # a story's term needs this many Wikipedia readers in 30 days, or nobody is looking for it
+_SEEDS = os.path.join(os.path.dirname(__file__), "terms.json")
 MIN_WORDS = 450
 FIXES = 3          # fix rounds before a page is given up
 HUB = "/p/shabdkosh.html"
@@ -194,7 +198,9 @@ def _sources_block(sources, budget):
 # ---------------------------------------------------------------- writing
 PROMPT = """You write the शब्दकोश (glossary) on बिजली न्यूज़ (bijlinews.com), a Hindi news site for ordinary Indian
 readers (a 10th-class student must understand it). Write an explainer page for the term:
-"{hi}" ({en}). It appeared in our story "{story}".
+"{hi}" ({en}). {seen}
+People come from Google after typing "{hi} क्या है", "{en} full form" or "{en} kya hota hai": the first two sentences must
+answer exactly that (the full form too, if it is an abbreviation).
 
 RULES
 - Simple, natural Hindi (Devanagari). English names and abbreviations may stay in Latin letters.
@@ -311,7 +317,8 @@ LAST = {}
 
 def write_page(term, story_title, sources):
     """Returns the checked page dict, or (None, reason)."""
-    fill = dict(hi=term["hi"], en=term["en"], story=story_title, categories=", ".join(CATEGORIES))
+    fill = dict(hi=term["hi"], en=term["en"], categories=", ".join(CATEGORIES),
+                seen=f'It appeared in our story "{story_title}".' if story_title else "Many readers look it up.")
     labelled = [dict(s, source=("NEWS: " if s.get("kind") == "news" else "") + str(s.get("source")))
                 for s in sources]
     g = _ask(lambda b: PROMPT.format(sources=_sources_block(labelled, b), **fill), 5000, WRITERS)
@@ -485,82 +492,144 @@ def load_links():
         return None
 
 
-def run(st, terms, story_title, story_url, post_id, story_sources, bl):
-    """After a published story: write pages for its new hard terms (max MAX_PER_DAY a day). Returns a list of results."""
-    log = st.setdefault("shabdkosh", [])
+def remember(st, terms, story_title, story_url, post_id):
+    """The hard terms of a published story wait here for the page of the day."""
+    q = st.setdefault("term_queue", [])
+    for t in terms or []:
+        if isinstance(t, dict) and t.get("hi") and t.get("en"):
+            q.append({"hi": str(t["hi"]).strip()[:40], "en": str(t["en"]).strip()[:60], "date": _today(),
+                      "story": story_title, "url": story_url, "post_id": post_id})
+    st["term_queue"] = q[-60:]
+
+
+def _seeds():
+    try:
+        with open(_SEEDS, encoding="utf-8") as f:
+            return [{"hi": hi, "en": en} for hi, en in json.load(f)]
+    except (OSError, ValueError):
+        return []
+
+
+def _views(st, en):
+    """Readers of the English Wikipedia article in the last 30 days: a free, official sign of how many people look the
+    term up. None = not known right now."""
+    known = st.setdefault("term_views", {})
+    if en in known:
+        return known[en]
+    try:
+        data = _wiki_get("https://en.wikipedia.org/w/api.php",
+                         {"action": "query", "prop": "pageviews", "pvipdays": 30, "redirects": 1,
+                          "titles": re.sub(r"\s*\(.*?\)", "", en).strip()})
+        page = next(iter(data.get("query", {}).get("pages", {}).values()), {})
+        if "missing" in page:
+            known[en] = 0
+        elif page.get("pageviews"):
+            known[en] = sum(v or 0 for v in page["pageviews"].values())
+        return known.get(en)
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! readers of '{en}' not known: {str(e)[:60]}")
+        return None
+
+
+def _pick(st, have, log):
+    """Terms to try today, the most looked-up first: up to 5 from our stories and the next 5 from terms.json."""
+    ended, count = set(), {}
+    for x in log:
+        k = _norm(x.get("term"))
+        count[k] = count.get(k, 0) + 1
+        if "unavailable" not in str(x.get("why") or "") or count[k] >= 3:      # an AI outage is not the term's fault
+            ended |= {k, _norm(x.get("hi"))}
+    free = lambda t: not {_norm(t["hi"]), _norm(t["en"])} & (have | ended)
+    old = (dt.date.fromisoformat(_today()) - dt.timedelta(days=10)).isoformat()
+    mine, seen = [], set()
+    for t in reversed(st.get("term_queue") or []):
+        if t.get("date", "") >= old and free(t) and _norm(t["en"]) not in seen:
+            seen.add(_norm(t["en"]))
+            mine.append(t)
+    out = []
+    for i, t in enumerate(mine[:5] + [t for t in _seeds() if free(t) and _norm(t["en"]) not in seen][:5]):
+        n = _views(st, t["en"])
+        if t.get("story") and (n is None or n < MIN_VIEWS):
+            continue
+        out.append((-(n or 0), i, t))
+    out.sort(key=lambda x: x[:2])
+    for n, _, t in out:
+        print(f"  शब्दकोश: {t['hi']} ({t['en']}) {-n} readers in 30 days{', from our story' if t.get('story') else ''}")
+    return [t for _, _, t in out]
+
+
+def daily(st):
+    """The page of the day. Returns the log entry of the new page, or None."""
     today = _today()
     cutoff = (dt.date.fromisoformat(today) - dt.timedelta(days=30)).isoformat()
-    st["shabdkosh"] = log = [x for x in log if x.get("date", "") >= cutoff]
-    made = sum(1 for x in log if x.get("date") == today and x.get("status") == "new")
-    if made >= MAX_PER_DAY or not terms:
-        return []
+    st["shabdkosh"] = log = [x for x in st.get("shabdkosh", []) if x.get("date", "") >= cutoff]
+    mine = [x for x in log if x.get("date") == today]
+    if not config.DRY_RUN and (sum(1 for x in mine if x.get("status") == "new") >= MAX_PER_DAY or len(mine) >= TRIES):
+        return None
     pg = Pages()
     pages = pg.all()
+    explainers.set_live(live_map(pages))
     have = covered(pages)
-    tried = {_norm(x.get("term")) for x in log}
-    out = []
-    for t in terms[:3]:
-        if not isinstance(t, dict) or not t.get("hi") or not t.get("en"):
-            continue
-        t = {"hi": str(t["hi"]).strip()[:40], "en": str(t["en"]).strip()[:60]}
-        if {_norm(t["hi"]), _norm(t["en"])} & (have | tried):
-            continue
-        if made >= MAX_PER_DAY:
-            break
-        print(f"  शब्दकोश: new term {t['hi']} ({t['en']})")
+    for t in _pick(st, have, log)[:1]:         # one term per run keeps the run short; the next run tries the next one
         entry = {"date": today, "term": t["en"], "hi": t["hi"]}
         log.append(entry)
         try:
-            refs, news = _research(t, story_sources)
-            if len(refs) < 2:
-                entry.update(status="skip", why=f"only {len(refs)} readable reference sources")
-                print(f"  शब्दकोश skip: {entry['why']}")
-                continue
-            g, why = write_page(t, story_title, refs + news)
-            if not g:
-                entry.update(status="skip", why=why)
-                print(f"  शब्दकोश skip: {why}")
-                continue
-            if {_norm(g.get("name_hi")), _norm(g.get("name_en"))} & have:
-                entry.update(status="skip", why="page already exists under another name")
-                continue
-            g["terms"] = _clean_terms(g, t)
-            known = {}
-            for u, ts in explainers._load().items():
-                for x in ts:
-                    known[_norm(x)] = u
-            html = build_html(g, refs + news, story_url, story_title, known)
-            title = str(g.get("title_hi") or f"{g['name_hi']} क्या है?")[:90]
-            page = pg.publish(_slug_words(g).title(), title, html)
-            url = page.get("url", "")
-            entry.update(status="new", url=url, title=title)
-            try:      # the Chrome Description Filler fills the page's Search description on its next run
-                descriptions.add_page(dict(page, blog={"id": config.BLOG_ID}), title, g.get("search_description"))
-            except Exception as e:  # noqa: BLE001
-                print(f"  ! page description not listed: {e}")
-            made += 1
-            have |= {_norm(x) for x in g["terms"]}
-            explainers.set_live({**live_map(pages), _path(url): g["terms"]})
-            try:
-                add_to_hub(pg, pages, g, url)
-                pages = pg.all()
-            except Exception as e:  # noqa: BLE001
-                print(f"  ! hub update failed: {e}")
-            if post_id:
-                try:
-                    link_story(bl, post_id, url, g["terms"])
-                except Exception as e:  # noqa: BLE001
-                    print(f"  ! story link failed: {e}")
-            print(f"  शब्दकोश page published: {title} -> {url}")
-            notify.send(f"[शब्दकोश] नया पेज: {g['name_hi']}",
-                        f'<p>नया शब्दकोश पेज प्रकाशित हुआ: <a href="{_e(url)}">{_e(title)}</a></p>'
-                        f'<p>खबर: <a href="{_e(story_url)}">{_e(story_title)}</a></p>'
-                        f'<p><b>Search description</b> (Description Filler अगली बार अपने आप भर देगा):<br>{_e(g.get("search_description"))}</p>'
-                        f'<p style="color:#666;font-size:13px">गलत लगे तो Blogger → Pages में इसे Draft कर दें।</p>')
-            out.append(entry)
-            break         # one new page per run keeps the hourly run short
+            _make(entry, t, pg, pages, have)
         except llm.AIUnavailable as e:
             entry.update(status="skip", why=f"AI unavailable: {str(e)[:120]}")
-            print(f"  शब्दकोश skip: {entry['why']}")
-            break
-    return out
+        if entry.get("status") == "new":
+            return entry
+        print(f"  शब्दकोश: no page for {t['hi']} ({entry.get('status')}: {entry.get('why')})")
+    return None
+
+
+def _make(entry, t, pg, pages, have):
+    """Research, write, check and publish the page for one term; the result goes into entry."""
+    print(f"  शब्दकोश: writing {t['hi']} ({t['en']})")
+    story_title, story_url, post_id = t.get("story") or "", t.get("url") or "", t.get("post_id")
+    fresh = [dict(h, text=search.article_text(h["url"])) for h in search.news(f"{t['en']} India", timelimit="m", max_results=3)]
+    refs, news = _research(t, [h for h in fresh if h["text"] and _about(h["text"], t)])
+    if len(refs) < 2:
+        entry.update(status="skip", why=f"only {len(refs)} readable reference sources")
+        return
+    g, why = write_page(t, story_title, refs + news)
+    if not g:
+        entry.update(status="skip", why=why)
+        return
+    if {_norm(g.get("name_hi")), _norm(g.get("name_en"))} & have:
+        entry.update(status="skip", why="page already exists under another name")
+        return
+    g["terms"] = _clean_terms(g, t)
+    known = {_norm(x): u for u, ts in explainers._load().items() for x in ts}
+    html = build_html(g, refs + news, story_url, story_title, known)
+    title = str(g.get("title_hi") or f"{g['name_hi']} क्या है?")[:90]
+    if config.DRY_RUN:
+        entry.update(status="test", why="test run, not published")
+        print(f"[[PAGE]] {title} ({_words(g)} words)")
+        text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"</(?:p|h2|li|summary)>", " ¶ ", html)))
+        for i in range(0, len(text), 1500):
+            print(f"[[PAGE text]] {text[i:i + 1500]}")
+        return
+    page = pg.publish(_slug_words(g).title(), title, html)
+    url = page.get("url", "")
+    entry.update(status="new", url=url, title=title)
+    try:      # the Chrome Description Filler fills the page's Search description on its next run
+        descriptions.add_page(dict(page, blog={"id": config.BLOG_ID}), title, g.get("search_description"))
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! page description not listed: {e}")
+    explainers.set_live({**live_map(pages), _path(url): g["terms"]})
+    try:
+        add_to_hub(pg, pages, g, url)
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! hub update failed: {e}")
+    if post_id:
+        try:
+            link_story(blogger.Blogger(), post_id, url, g["terms"])
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! story link failed: {e}")
+    print(f"  शब्दकोश page published: {title} -> {url}")
+    story = f'<p>खबर: <a href="{_e(story_url)}">{_e(story_title)}</a></p>' if story_url else ""
+    notify.send(f"[शब्दकोश] नया पेज: {g['name_hi']}",
+                f'<p>नया शब्दकोश पेज प्रकाशित हुआ: <a href="{_e(url)}">{_e(title)}</a></p>{story}'
+                f'<p><b>Search description</b> (Description Filler अगली बार अपने आप भर देगा):<br>{_e(g.get("search_description"))}</p>'
+                f'<p style="color:#666;font-size:13px">गलत लगे तो Blogger → Pages में इसे Draft कर दें।</p>')

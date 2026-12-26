@@ -61,14 +61,21 @@ NOTIFY_TO = env("NOTIFY_TO")
 PUBLISH_MODE = env("PUBLISH_MODE", "auto")
 DRY_RUN = env("DRY_RUN", "0") == "1"          # do everything except touch Blogger / send email
 MAX_PER_RUN = int(env("MAX_PER_RUN", "1"))
-MAX_PER_DAY = int(env("MAX_PER_DAY", "6"))
+# Few but very good stories (27 Dec 2026): never more than DAY_CAP a day, whatever MAX_PER_DAY in GitHub says
+DAY_CAP = int(env("DAY_CAP", "4"))
+MAX_PER_DAY = min(int(env("MAX_PER_DAY", "4")), DAY_CAP)
+PACE = ((10, 1), (13, 2), (17, 3))            # before 10:00 at most 1 story, before 13:00 2, before 17:00 3, then all
+MIN_TOPIC = int(env("MIN_TOPIC", "8"))        # 0-10: a topic below this is not written at all (editorial.triage)
+SPORT_CAP = int(env("SPORT_CAP", "1"))        # sports stories a day
+REPEAT_HOURS = int(env("REPEAT_HOURS", "72")) # the same event again only if something big changed
+MIN_WORDS = int(env("MIN_WORDS", "250"))      # shorter articles are never published (too thin to be useful)
 MIN_TRAFFIC = int(env("MIN_TRAFFIC", "500"))   # Google Trends "approx traffic" threshold
 TOP_STORIES = env("TOP_STORIES", "1") == "1"   # also use Google News top stories as topics
 MIN_OUTLETS = int(env("MIN_OUTLETS", "3"))    # independent news outlets needed before writing
 MIN_FULLTEXT = int(env("MIN_FULLTEXT", "2"))  # articles we could actually read in full
 FIX_ROUNDS = int(env("FIX_ROUNDS", "2"))   # fact-check -> fix -> re-check rounds before the story is dropped
 MIN_QUALITY = int(env("MIN_QUALITY", "7"))    # 1-10: language score a story needs to go live (editorial.quality)
-RUN_MINUTES = int(env("RUN_MINUTES", "13"))   # no new story is started after this (GitHub stops the run at 25 minutes)
+RUN_MINUTES = int(env("RUN_MINUTES", "10"))   # no new story is started after this (GitHub stops the run at 25 minutes)
 MIN_FACTS = int(env("MIN_FACTS", "6"))        # verified facts needed before writing
 REPO = env("GITHUB_REPOSITORY", "")           # owner/repo, set automatically by GitHub Actions
 STORIES_URL = env("STORIES_URL", "https://stories.bijlinews.com")  # Web Stories address (GitHub Pages custom domain)

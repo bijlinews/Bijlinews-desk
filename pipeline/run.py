@@ -158,7 +158,7 @@ GENERIC = set("""भारत भारतीय देश सरकार ह�
 जनवरी फरवरी फ़रवरी मार्च अप्रैल मई जून जुलाई अगस्त सितंबर सितम्बर अक्टूबर नवंबर नवम्बर दिसंबर दिसम्बर""".split())
 
 
-MIN_WORDS = 200   # shorter than this is never published (broken AI reply or too thin to be useful)
+MIN_WORDS = config.MIN_WORDS   # shorter than this is never published (broken AI reply or too thin to be useful)
 
 
 def article_problem(article):
@@ -197,6 +197,11 @@ def dropped_lately(st, hours=6):
     return [(x["title"], x["at"]) for x in st["posts"] if x.get("status") == "dropped" and x.get("at", "") >= cutoff]
 
 
+def published_lately(st):
+    """Test runs don't ask Blogger: the last days' headlines from our own list."""
+    return [(x["title"], x["date"] + "T12:00:00+05:30", []) for x in st["posts"][-60:] if x.get("status") == "published"]
+
+
 def show_sample(name, article):
     """Test runs only: the article in the log, to compare the versions before and after the Hindi editor."""
     if not config.DRY_RUN:
@@ -215,13 +220,25 @@ def _terms(title):
             and (len(w.strip(".-")) >= 3 or w.strip(".-").isdigit())}
 
 
+def allowed_now(hour):
+    """How many stories may be out by this hour, so the 4 of the day are not all used up in the morning."""
+    for until, n in config.PACE:
+        if hour < until:
+            return min(n, config.MAX_PER_DAY)
+    return config.MAX_PER_DAY
+
+
 def similar_exists(title, recent, topic=None):
-    """Same story already covered (published OR draft)? recent: [(title, iso_date, labels)].
+    return bool(match_story(title, recent, topic))
+
+
+def match_story(title, recent, topic=None, hours=48, topic_hours=24):
+    """Same story already covered (published OR draft)? Returns the older headline or ''. recent: [(title, iso_date, labels)].
     - word overlap with a post from the last 48 hours (daily reports like Sensex today vs yesterday don't match);
     - or the same topic label as a post from the last 24 hours plus at least one shared distinctive word
       (catches the same story written with different words, e.g. two previews of one PM tour)."""
     mine = _terms(title)
-    cutoff, cutoff_topic = NOW - dt.timedelta(hours=48), NOW - dt.timedelta(hours=24)
+    cutoff, cutoff_topic = NOW - dt.timedelta(hours=hours), NOW - dt.timedelta(hours=topic_hours)
     for item in recent:
         if isinstance(item, str):
             other, when, labels = item, "", []
@@ -238,11 +255,11 @@ def similar_exists(title, recent, topic=None):
         shared = mine & theirs
         if len(mine) >= 3 and len(shared) >= 3 and len(shared) / max(1, min(len(mine), len(theirs))) >= 0.5:
             print(f"  same story as: {other[:70]}")
-            return True
+            return other
         if topic and topic in labels and (t is None or t >= cutoff_topic) and shared:
             print(f"  same topic '{topic}' and story as: {other[:70]}")
-            return True
-    return False
+            return other
+    return ""
 
 
 def fix_titles(st):
@@ -294,6 +311,24 @@ def publish_approved(st):
         print(f"  ! approved-draft publishing failed: {e}")
 
 
+def minutes_used():
+    return (dt.datetime.now(IST) - NOW).total_seconds() / 60
+
+
+def state_files():
+    return [config.STATE_FILE] + [x for x in (descriptions.PATH, descriptions.PAGES_PATH) if os.path.exists(x)]
+
+
+def explainer_of_the_day(st):
+    """One शब्दकोश page a day, on a term people look up. Never breaks the run."""
+    if minutes_used() > (16 if config.DRY_RUN else config.RUN_MINUTES):
+        return
+    try:
+        shabdkosh.daily(st)
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! शब्दकोश step failed: {e}")
+
+
 def main():
     st = load_state()
     cutoff = (NOW - dt.timedelta(days=21)).strftime("%Y-%m-%d")
@@ -305,11 +340,8 @@ def main():
     made_today = sum(1 for p in st["posts"] if p["date"] == TODAY and p.get("status") not in ("approved", "dropped"))
     if config.DRY_RUN:
         made_today = 0          # a test run publishes nothing, so the daily limit doesn't apply
-    if made_today >= config.MAX_PER_DAY:
-        print("Daily limit reached; no new articles today.")
-        save_state(st)
-        git_push([config.STATE_FILE], f"state: {NOW:%Y-%m-%d %H:%M} IST")
-        return
+    limit = config.MAX_PER_DAY if config.DRY_RUN else allowed_now(NOW.hour)
+    full = made_today >= limit
 
     # Groq keys take turns: this run starts with the next key in line (the others are backups)
     keys = config.GROQ_KEYS
@@ -317,6 +349,13 @@ def main():
         turn = int(st.get("groq_turn", 0)) % len(keys)
         llm.use_groq_keys(keys[turn:] + keys[:turn])
         st["groq_turn"] = turn + 1
+
+    if full:
+        print(f"{made_today} stories today, {limit} allowed until now (at most {config.MAX_PER_DAY} a day): no new article in this run.")
+        explainer_of_the_day(st)
+        save_state(st)
+        git_push(state_files(), f"state: {NOW:%Y-%m-%d %H:%M} IST")
+        return
 
     trends = [t for t in sources.fetch_trends()
               if t["traffic"] >= config.MIN_TRAFFIC and norm(t["title"]) not in st["seen"]]
@@ -353,6 +392,9 @@ def main():
             added += 1
         print(f"+ {added} Google News top stories added as topics")
     if not trends:
+        explainer_of_the_day(st)
+        save_state(st)
+        git_push(state_files(), f"state: {NOW:%Y-%m-%d %H:%M} IST")
         return
 
     try:
@@ -365,27 +407,44 @@ def main():
         i = p.get("index")
         if isinstance(i, int) and 0 <= i < len(trends):
             st["seen"][norm(trends[i]["title"])] = TODAY
-    picks = [p for p in picks if p.get("relevant") and p.get("section") in config.ALLOWED_SECTIONS]
+    picks = [p for p in picks if isinstance(p.get("index"), int) and 0 <= p["index"] < len(trends)]
     picks.sort(key=lambda p: -int(p.get("priority", 0)))
-    print("Picked:", [(trends[p["index"]]["title"], p.get("priority"), p.get("sensitive")) for p in picks])
+    for p in picks:
+        print(f"  {p.get('priority', 0):>2}/10 (help {p.get('help')}, search {p.get('search')}, fresh {p.get('fresh')})"
+              f"{'' if p.get('relevant') else ' not for us'}  {trends[p['index']]['title'][:90]}")
+    picks = [p for p in picks if p.get("relevant") and p.get("section") in config.ALLOWED_SECTIONS
+             and int(p.get("priority", 0)) >= config.MIN_TOPIC]
+    print(f"{len(picks)} topics with {config.MIN_TOPIC}/10 or more")
 
     bl = None if config.DRY_RUN else blogger.Blogger()
-    recent = (bl.recent_titles() if bl else []) + dropped_lately(st)
+    recent = (bl.recent_titles() if bl else published_lately(st)) + dropped_lately(st)
+    sport = 0 if config.DRY_RUN else sum(1 for x in st["posts"] if x["date"] == TODAY and x.get("status") == "published"
+                                         and x.get("section") == "खेल")
     if bl:
         shabdkosh.load_links()      # every live शब्दकोश page becomes a link target for today's stories
     done = 0
-    for p in picks:
-        if done >= config.MAX_PER_RUN or made_today + done >= config.MAX_PER_DAY:
-            break
-        if (dt.datetime.now(IST) - NOW).total_seconds() > config.RUN_MINUTES * 60:
+    for k, p in enumerate(picks):
+        stop = done >= config.MAX_PER_RUN or made_today + done >= limit
+        if not stop and minutes_used() > config.RUN_MINUTES:
             print(f"  {config.RUN_MINUTES} minutes used: no new story is started, so the run can finish and save")
+            stop = True
+        if stop:
+            for q in picks[k:]:               # good topics we had no room for: a later run may still take them
+                st["seen"].pop(norm(trends[q["index"]]["title"]), None)
             break
         trend = trends[p["index"]]
+        if p["section"] == "खेल" and sport >= config.SPORT_CAP:
+            print(f"\n=== {trend['title']}\n  skip: already {sport} sports story today")
+            continue
         print(f"\n=== {trend['title']} ({trend['traffic']}+) -> {p['section']}")
         try:
             topic0 = topic_label(p.get("topic"), trend["title"], trend["title"])
             if similar_exists(trend["title"], recent, topic0):
                 print("  skip: we already have this story (published or draft)")
+                continue
+            older = match_story(trend["title"], recent, topic0, config.REPEAT_HOURS, config.REPEAT_HOURS)
+            if older and not editorial.big_change(older, trend):
+                print("  skip: we wrote about it in the last 3 days and nothing big has changed")
                 continue
             srcs, n_outlets, n_full = research(trend, p.get("query"))
             if n_outlets < config.MIN_OUTLETS or n_full < config.MIN_FULLTEXT:
@@ -397,7 +456,8 @@ def main():
                 print(f"  skip: only {len(facts)} verified facts")
                 continue
 
-            article = glossary.apply(editorial.write(trend["title"], p["section"], facts, event_en, srcs))
+            article = glossary.apply(editorial.write(trend["title"], p["section"], facts, event_en, srcs,
+                                                     str(p.get("question") or "")))
             show_sample("BEFORE", article)
             article = glossary.apply(editorial.polish(article))      # Hindi editor, before the fact-check
             show_sample("AFTER", article)
@@ -410,6 +470,12 @@ def main():
                               topic_label(p.get("topic"), article["title_hi"], trend["title"])):
                 print("  skip: we already have a similar post")
                 continue
+            if not older:
+                older = match_story(article["title_hi"], recent, topic_label(p.get("topic"), article["title_hi"], trend["title"]),
+                                    config.REPEAT_HOURS, config.REPEAT_HOURS)
+                if older and not editorial.big_change(older, trend):
+                    print("  skip: we wrote about it in the last 3 days and nothing big has changed")
+                    continue
 
             check = editorial.fact_check(article, facts, srcs)
             for rnd in range(config.FIX_ROUNDS):     # fix and re-check (up to FIX_ROUNDS times)
@@ -437,17 +503,17 @@ def main():
             if not reasons:              # facts are right: is it good Hindi? One more edit + fact-check, else drop it
                 ok, score, faults = editorial.quality(article)
                 print(f"  quality: {score}/10 {'ok' if ok else 'not good enough'} {faults or ''}")
-                if not ok:
+                if not ok or faults:         # also when it passed: the mistakes the chief editor named get fixed
                     better = glossary.apply(editorial.polish(article, faults))
                     show_sample("SECOND EDIT", better)
                     if better != article and not article_problem(better):
                         again = editorial.fact_check(better, facts, srcs)
-                        ok, score, faults = editorial.quality(better)
-                        print(f"  after the second edit: fact-check {again.get('verdict')}, quality {score}/10 {faults or ''}")
-                        if ok and not hold_reasons(p, again):
-                            article, check = better, again
-                        else:
-                            ok = False
+                        ok2, score2, faults2 = editorial.quality(better)
+                        print(f"  after the second edit: fact-check {again.get('verdict')}, quality {score2}/10 {faults2 or ''}")
+                        if ok2 and score2 >= score and not hold_reasons(p, again):
+                            article, check, ok = better, again, True
+                        elif not ok:
+                            score, faults = score2, faults2 or faults
                     if not ok:
                         reasons = [f"भाषा/गुणवत्ता {score}/10: " + "; ".join(faults)[:200]]
             if reasons and config.PUBLISH_MODE == "auto":
@@ -527,19 +593,18 @@ def main():
                     make_story(st, story_data, post["url"], post.get("id", ""))
                     social.share(article, post["url"], card_url, p["section"])
                     if not sensitive:
-                        try:
-                            shabdkosh.run(st, hard_terms, article["title_hi"], post["url"], post.get("id"), srcs, bl)
-                        except Exception as e:  # noqa: BLE001  (a शब्दकोश problem never stops the news)
-                            print(f"  ! शब्दकोश step failed: {e}")
+                        shabdkosh.remember(st, hard_terms, article["title_hi"], post["url"], post.get("id"))
                 elif post.get("id"):
                     st.setdefault("pending", {})[post["id"]] = story_data   # story is made when you approve it
 
             status = "published" if publish else "draft"
             notify.post_report(status, ", ".join(reasons), article, post, check, trend)
             st["posts"].append({"date": TODAY, "trend": trend["title"], "title": article["title_hi"],
-                                "status": status, "url": post.get("url", ""), "why": reasons})
+                                "status": status, "url": post.get("url", ""), "why": reasons,
+                                "section": p["section"], "score": p.get("priority")})
             recent.append((article["title_hi"], NOW.isoformat()))
             done += 1
+            sport += p["section"] == "खेल"
             print(f"  -> {status} {post.get('url') or post.get('edit_url')}")
         except llm.AIUnavailable as e:
             print(f"  skip (AI unavailable): {e}")
@@ -548,9 +613,9 @@ def main():
             print(err)
             notify.run_failed(f"Topic: {trend['title']}\n\n{err}")
 
+    explainer_of_the_day(st)
     save_state(st)
-    git_push([config.STATE_FILE] + [x for x in (descriptions.PATH, descriptions.PAGES_PATH) if os.path.exists(x)],
-             f"state: {NOW:%Y-%m-%d %H:%M} IST")
+    git_push(state_files(), f"state: {NOW:%Y-%m-%d %H:%M} IST")
 
 
 if __name__ == "__main__":

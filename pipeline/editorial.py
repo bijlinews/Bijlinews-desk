@@ -73,8 +73,18 @@ For EACH topic decide:
 - "section": exactly one of [{SECTIONS}] or null.
 - "sensitive": see rules.
 {SENSITIVE_RULES}
-- "priority": 1-10 (10 = most useful for our readers: changes their money, plans or safety, or a big Indian
-  cricket result). Lower it for stories every big site has already covered in the same way.
+- Three scores. We publish only 4 stories a day, so be strict: most topics score low, and that is right.
+  "help" 0-4: what the reader gets from it. 4 = it changes the reader's own money, job, exam, studies, travel, health
+     or safety (a scheme, rule, price, tax, recruitment, exam date, outage, recall, warning). 3 = many households will feel
+     it soon. 2 = important national or world news. 1 = only interesting. 0 = nothing.
+     For खेल and मनोरंजन: 4 only for a final, a series win, a squad or auction decision or a rule change; else 0-2.
+  "search" 0-3: will many people type a question about it in Google in Hindi in the next days (who is eligible, last
+     date, new rate, what does it mean)? 3 = surely, 2 = quite a few, 1 = few, 0 = no.
+  "fresh" 0-3: what we can add to what big sites already have. 3 = we can explain clearly what changed, who is
+     affected and what to do now; 2 = partly; 1 = we would only repeat the same report; 0 = nothing to add.
+  Politicians' statements and replies, candidate lists, party quarrels, actors' remarks, one local crime or accident,
+  one company's sales or share price: "help" at most 1 and "fresh" at most 1.
+- "question": the ONE question a reader would type in Google about it, in Hindi (e.g. "8वां वेतन आयोग कब से लागू होगा").
 - "query": a short English news-search query that finds THIS specific event (include the full name of the
   person/team/company and the event, e.g. "Sunny Deol Suryaa release postponed"), not just the trend word.
 - "topic": a short HINDI topic tag (1-4 words) naming the ongoing SUBJECT readers would follow, so that
@@ -84,10 +94,42 @@ For EACH topic decide:
   or the name of a private person. If one of these existing tags fits, reuse it EXACTLY: {known}.
   Use null when there is no clear subject.
 
+For a topic with "relevant": false return only {{"index": 0, "relevant": false}}.
 Return JSON: {{"topics": [{{"index": 0, "relevant": true, "section": "...", "sensitive": false, "blocked": false,
-"reason": "one line", "priority": 7, "query": "...", "topic": "..."}}]}}"""
+"help": 3, "search": 2, "fresh": 2, "question": "...", "query": "...", "topic": "..."}}]}}"""
     data, _ = llm.ask(prompt, providers=(config.TRIAGE, _backup(config.TRIAGE)), temperature=0.2, max_tokens=3000)
-    return data.get("topics", [])
+    out = [t for t in (llm.as_dict(data).get("topics") or []) if isinstance(t, dict)]
+    for t in out:
+        t["priority"] = topic_score(t)
+    return out
+
+
+def topic_score(t):
+    """help (0-4) + search (0-3) + fresh (0-3) = 0-10. Added up here, so the AI can't give a 9 for everything."""
+    total = 0
+    for key, top in (("help", 4), ("search", 3), ("fresh", 3)):
+        try:
+            total += max(0, min(top, int(float(t.get(key) or 0))))
+        except (TypeError, ValueError):
+            pass
+    return total
+
+
+def big_change(old_title, topic):
+    """We wrote about this event in the last 3 days: is the new report a big new development? No answer = no."""
+    heads = " | ".join(n.get("title", "") for n in (topic.get("news") or [])[:4])
+    try:
+        res, _ = llm.ask(f"""We already published this Hindi news story: "{old_title}"
+New report: "{topic['title']}" — {heads}
+
+Is it a different event, or the same event with a BIG new development that readers must know (a final decision, a new
+official rule, date or price, a clear change in what they should do)? More reactions, details, statements or a slightly
+changed number are NOT big. Return JSON: {{"different_event": false, "big_change": false}}""",
+                         providers=(config.TRIAGE, _backup(config.TRIAGE)), temperature=0.0, max_tokens=800)
+    except llm.AIUnavailable:
+        return False
+    res = llm.as_dict(res)
+    return res.get("different_event") is True or res.get("big_change") is True
 
 
 # ---------------------------------------------------------------- 2. fact sheet
@@ -105,7 +147,44 @@ def _sources_block(sources, budget):
 
 
 def extract_facts(topic, sources):
-    """Returns (verified_facts, rejected_facts, provider)."""
+    """The fact sheet, read in two halves: 3 reports at a time, so each one is read at length and not only its first
+    lines (ten reports at once left about 1,100 characters each, and articles of 130 words).
+    Returns (verified_facts, rejected_facts, event_en, provider)."""
+    full = [i for i, s in enumerate(sources) if len(s.get("text") or "") >= 400]
+    rest = [i for i in range(len(sources)) if i not in full]
+    groups = [full[:3], full[3:6]] if len(full) >= 4 else [full + rest[:4]]
+    good, bad, event, used, last = [], [], "", "", None
+    for g in [g for g in groups if g]:
+        try:
+            a, b, ev, used = _extract(topic, [sources[i] for i in g])
+        except llm.AIUnavailable as e:
+            last = e
+            continue
+        for f in a + b:                       # source numbers of the whole list, not of this half
+            n = f.get("source")
+            f["source"] = g[n - 1] + 1 if isinstance(n, int) and 0 < n <= len(g) else None
+        good += [f for f in a if not _same_fact(f, good)]
+        bad += b
+        event = event or ev
+    if not used:
+        raise llm.AIUnavailable(f"fact sheet failed: {last}")
+    if len(groups) > 1:
+        print(f"  facts together: {len(good)}")
+    return good[:30], bad, event, used
+
+
+def _same_fact(f, facts):
+    words = lambda x: set(re.findall(r"[\w\u0900-\u097F]+", str(x.get("fact_hi") or "").lower()))
+    mine = words(f)
+    for o in facts:
+        other = words(o)
+        if mine and other and len(mine & other) / min(len(mine), len(other)) >= 0.8:
+            return True
+    return False
+
+
+def _extract(topic, sources):
+    """One reading. Returns (verified_facts, rejected_facts, event_en, provider)."""
     last = None
     for p in (config.WRITER, _backup(config.WRITER)):
         for budget in (11000, 7000, 5000, 3500):
@@ -127,8 +206,9 @@ REPORTS:
 
 Return JSON: {{"event_en": "one English sentence: what happened, who, when",
  "facts": [{{"fact_hi": "the fact in simple Hindi", "quote": "exact text from the report", "source": 1}}]}}
-List 12 to 30 facts, most important first. Include background facts the reports give
-(earlier events, who is involved, numbers, what happens next), not only the headline fact."""
+List 12 to 25 facts, most important first. First look for what a reader can USE: who is affected or eligible, amounts, old
+and new rate or rule, dates and last dates, documents, how to apply or check, official website or helpline, what is
+open or closed. Then the background the reports give (earlier events, who is involved, reasons, what happens next)."""
             try:
                 data, used = llm.ask(prompt, providers=(p,), temperature=0.0, max_tokens=4000)
             except llm.TooLarge as e:
@@ -157,12 +237,32 @@ def _facts_block(facts, with_quotes=False, budget=9000):
     return "\n".join(out)
 
 
-def write(topic, section, facts, event_en, sources=None):
+def write(topic, section, facts, event_en, sources=None, question=""):
+    """The article; a thin one is written once more with all the facts, and the longer version is kept."""
+    article = _write(topic, facts, event_en, sources, question)
+    n = body_words(article)
+    if n < 380 and len(facts) >= 10:
+        print(f"  article has only {n} words for {len(facts)} facts: asking for the full version")
+        try:
+            more = _write(topic, facts, event_en, sources, question, short=n)
+            if body_words(more) > n:
+                article = more
+        except llm.AIUnavailable as e:
+            print(f"  ! full version not available ({str(e)[:80]})")
+    print(f"  written: {body_words(article)} words")
+    return article
+
+
+def body_words(article):
+    return len(re.sub(r"<[^>]+>", " ", str(article.get("body_html") or "")).split())
+
+
+def _write(topic, facts, event_en, sources=None, question="", short=0):
     last = None
     for p in (config.WRITER, _backup(config.WRITER)):
         for room in (6000, 4500):          # room for a long article; less if the free plan refuses
             try:
-                article, _ = llm.ask(_write_prompt(topic, facts, event_en, sources), providers=(p,),
+                article, _ = llm.ask(_write_prompt(topic, facts, event_en, sources, question, short), providers=(p,),
                                      temperature=0.3, max_tokens=room)
                 article = llm.as_dict(article)    # some models wrap the article in a list
                 if not article:
@@ -188,11 +288,17 @@ FAQ_RULE = """- "faq": exactly 3 {"q": "a question readers ask, in Hindi", "a": 
    must come only from the facts. If the facts can't answer 3 questions, give fewer."""
 
 
-def _write_prompt(topic, facts, event_en, sources=None):
+def _write_prompt(topic, facts, event_en, sources=None, question="", short=0):
     faq_rule = FAQ_RULE if config.SHOW_FAQ else '- "faq": [] (always an empty list).'
+    angle = (f'The reader typed this in Google: "{question}". If the facts answer it, answer it in the first paragraph.\n'
+             if question else "")
+    if short:
+        angle += (f"Your first version had only {short} words and left out many facts. Write the FULL article now: go through "
+                  "F1, F2, F3... one by one and use every fact that belongs to the story, with 2-4 complete sentences in "
+                  "every paragraph.\n")
     return f"""You write for बिजली न्यूज़, a Hindi news site ("खबर भी, वजह भी"). Today is {today()}.
 Write a Hindi news article about: "{topic}" — {event_en}
-
+{angle}
 STRICT RULES (the article is checked automatically; any extra fact gets it rejected)
 - Use ONLY the verified facts F1, F2... below. Every sentence must come from one or more of these facts.
 - Do NOT add background, history, numbers, dates, ages, quotes, reasons or names from your own memory,
@@ -225,9 +331,11 @@ Return JSON:
 - "summary": exactly 3 short Hindi bullet strings: (1) क्या हुआ, (2) अभी चर्चा क्यों, (3) आगे क्या/असर.
    Only from the facts; if a point isn't in the facts, write a different true point from them.
 - "body_html": 500–800 Hindi words when the facts allow (fewer only if the facts run out), HTML using only
-   <p>, <h2>, <ul>, <li>, <strong>. An opening paragraph (who, what, when, where), then 3–5 sections with <h2>
-   headings that fit the facts, e.g. पूरा मामला क्या है / पृष्ठभूमि / किसने क्या कहा / आम लोगों पर असर / आगे क्या.
-   Skip any section the facts don't support.
+   <p>, <h2>, <ul>, <li>, <strong>. An opening paragraph (who, what, when, where), then 3–5 sections in this order:
+   (1) what changed or happened, with the old and the new position; (2) who is affected and how; (3) what the reader can
+   do now: dates, documents, how to apply or check, official website, helpline (a <ul> list if there are 3 or more);
+   (4) background; (5) what happens next. Write <h2> headings that fit THIS story (e.g. "किसे मिलेगा फायदा", "आवेदन कैसे
+   करें", "अब तक क्या हुआ"). Skip any section the facts don't support; never fill it with guesses or general advice.
 - "search_description": ONE complete Hindi sentence, 100–145 characters (never more than 145), with the single most important fact
    (who/what/how much). It is the Google/WhatsApp description, so it must make sense on its own. Only from the facts. No question, no "जानें", no "पूरी खबर", no emoji.
 - "image_alt": Hindi alt text for a generic photo about the topic.
@@ -271,6 +379,13 @@ def extras_text(article):
 
 
 # ---------------------------------------------------------------- 4. check
+def _used_first(facts, used):
+    """The facts the article says it used come first, so they are never the ones cut off for length."""
+    nums = [n for n in (used or []) if isinstance(n, int) and 0 < n <= len(facts)]
+    order = list(dict.fromkeys(n - 1 for n in nums))
+    return [facts[i] for i in order] + [f for i, f in enumerate(facts) if i not in order]
+
+
 def fact_check(article, facts, sources):
     """A different AI than the writer compares the article with the verified facts and fresh web
     search results. Python separately checks that every number in the article is in the sources."""
@@ -285,7 +400,8 @@ def fact_check(article, facts, sources):
     writer = article.get("_writer") or config.WRITER
     order = (_backup(writer), writer)      # a different model checks first
     result, judge = None, None
-    for fbudget, wbudget in ((4500, 2400), (3000, 1400)):
+    facts = _used_first(facts, article.get("facts_used"))
+    for fbudget, wbudget in ((6500, 2000), (4500, 1400), (3000, 1000)):
         prompt = f"""You are a strict fact-checker for a Hindi news website. Today is {today()}.
 Another AI wrote the article below. Find every mistake BEFORE it is published.
 
@@ -384,15 +500,17 @@ FIX
    such as BJP, IPL, RBI, SBI and brand names.
 4. Repetition: say each fact once in the body. Remove filler that says nothing ("यह दर्शाता है कि...", "चर्चा जारी है",
    a closing section that repeats the start).
-5. Outlet names (newspapers, channels, agencies, websites): keep at most 3 of the mentions that are already there and
-   delete the others, together with "ने बताया कि", "के मुताबिक", "ने रिपोर्ट किया" and the like. None in brackets. NEVER write
-   an outlet that the article does not name. Write "X on MSN" as "X".
+5. Outlet names (newspapers, channels, agencies, websites): keep at most 3 of the mentions that are already there, always
+   as "<outlet> के मुताबिक" inside the sentence, never as "<outlet>: ..." and never in brackets. In the other sentences
+   delete the outlet with its "ने बताया कि" or "के मुताबिक"; the fact itself stays. NEVER write an outlet that the
+   article does not name. Write "X on MSN" as "X".
 6. Labels in key_numbers must say clearly what the number is.
 
 DO NOT
 - add any fact, number, name, date, reason or opinion; change any number or date; change who said or did what.
 - change anything inside quotation marks (what a person said).
-- write fact or source numbers (F1, स्रोत 2). Do not shorten the article by more than a third.
+- write fact or source numbers (F1, स्रोत 2).
+- shorten the article: every fact stays, only repetition and filler go. Join short broken sentences into full ones.
 - use HTML other than <p>, <h2>, <ul>, <li>, <strong>.
 
 Return the same JSON keys: {", ".join(_EDIT_KEYS)}.
@@ -445,6 +563,8 @@ def _changed_facts(old, new):
         return f"new English words {sorted(latin)[:4]}"
     if len(b.split()) < 0.6 * len(a.split()):
         return f"too short now ({len(b.split())} of {len(a.split())} words)"
+    if body_words(new) < config.MIN_WORDS <= body_words(old):
+        return f"too short now ({body_words(new)} words, at least {config.MIN_WORDS} needed)"
     if not str(new.get("title_hi") or "").strip() or "<p" not in str(new.get("body_html") or ""):
         return "headline or text missing"
     if re.search(r"<(?!/?(?:p|h2|ul|li|strong)\b)[a-z/]", str(new.get("body_html"))):
@@ -470,7 +590,9 @@ Judge ONLY the language and the usefulness, not the facts:
 - Is the Hindi natural, or a word-for-word translation with wrong grammar?
 - Are well-known names spelled the way Hindi newspapers spell them?
 - Does it tell one clear story, or mix unrelated news? Does it repeat itself or contradict itself?
-- Is an outlet named ("X ने बताया", "X के मुताबिक") in almost every sentence? That is at most a 6.
+- Is an outlet named ("X ने बताया", "X के मुताबिक", "X: ...") in almost every sentence? That is at most a 6.
+- Does the reader learn what changed, whom it affects and (where it applies) what to do now? If it is only a list of
+  loose facts that helps nobody, that is at most a 6.
 
 Score 1-10: 9-10 like a good Hindi newspaper; 7-8 good, small flaws; 5-6 understandable but clumsy or repetitive;
 1-4 bad Hindi, confusing or misleading. Be strict but fair: small flaws are not a reason for less than 7.

@@ -24,6 +24,7 @@ class KeyProblem(AIUnavailable):
 
 class TooLarge(AIUnavailable):
     """The prompt is bigger than the free plan allows; retry with fewer sources."""
+    per_minute = False      # True: over this model's per-minute allowance (HTTP 429); another model may still take it
 
 
 PROVIDERS = {
@@ -124,6 +125,18 @@ def _call(p, prompt, temperature, max_tokens):
             body["model"] = _resolved[p]
             print(f"  ! {p}: model '{model}' unavailable, using '{_resolved[p]}'")
             continue
+        if r.status_code == 429 and "too large" in r.text.lower():
+            # waiting never helps here: the request is bigger than the model's whole allowance for a minute
+            m = re.search(r"Limit:?\s*(\d+)", r.text)
+            limit = int(m.group(1)) if m else 0
+            if "output tokens" in r.text and body["max_tokens"] > 700 and attempt < 2:
+                room = int(limit * 0.95) if 300 < limit < body["max_tokens"] else body["max_tokens"] // 2
+                print(f"  ! {p}: answer limited to {room} tokens (allowance {limit or 'unknown'})")
+                body["max_tokens"] = room
+                continue
+            e = TooLarge(f"{p}: too large for one minute's allowance: {r.text[:300]}")
+            e.per_minute = True
+            raise e
         if r.status_code in (429, 500, 502, 503, 529):
             last = f"HTTP {r.status_code}: {r.text[:160]}"
             wait = float(r.headers.get("retry-after", 0) or 0) or 15 * (attempt + 1)
@@ -189,7 +202,7 @@ def as_dict(x):
 
 def ask(prompt, providers=("groq", "groq_alt"), temperature=0.4, max_tokens=4000):
     """Try providers in order. Returns (result_dict, provider_used)."""
-    errors = []
+    errors, big = [], None
     for p in providers:
         while True:
             if not PROVIDERS[p]["key"]():
@@ -205,8 +218,12 @@ def ask(prompt, providers=("groq", "groq_alt"), temperature=0.4, max_tokens=4000
                 break
             except AIUnavailable as e:
                 if isinstance(e, TooLarge):
-                    raise
+                    if not e.per_minute:
+                        raise
+                    big = e
                 print(f"  ! {e}")
                 errors.append(str(e))
                 break
+    if big:
+        raise TooLarge(" | ".join(errors))
     raise AIUnavailable(" | ".join(errors))
