@@ -12,7 +12,7 @@ import json
 import os
 import re
 
-from . import brand, config
+from . import brand, config, glossary
 
 DOCS = "docs"
 DIR = os.path.join(DOCS, "stories")
@@ -237,6 +237,35 @@ def upgrade_old():
     return list(dict.fromkeys(changed))
 
 
+def _right(text, data):
+    """Right names and no source numbers in a finished story or title (glossary.tidy + headlines corrected by hand)."""
+    for old, new in (data.get("old_headlines") or {}).items():
+        for a, b in ((old, new), (html.escape(old), html.escape(new)), (_clip(old, 90), new), (html.escape(_clip(old, 90)), html.escape(new))):
+            text = text.replace(a, b)
+    for old, new in (data.get("fixes") or {}).items():
+        text = text.replace(old, new)
+    return glossary.tidy(text, data)
+
+
+def tidy_old():
+    """Older stories: the same name corrections as in the articles. Only files that change are written."""
+    data, changed = glossary._data(), []
+    for path in sorted(glob.glob(os.path.join(DIR, "2*.html"))):
+        try:
+            with open(path, encoding="utf-8") as f:
+                old = f.read()
+            new = _right(old, data)
+            if new != old and new.count("<amp-story-page ") == old.count("<amp-story-page "):
+                with open(path, "w", encoding="utf-8") as f:
+                    f.write(new)
+                changed.append(path)
+        except Exception as x:  # noqa: BLE001
+            print(f"  ! older story {os.path.basename(path)}: {x}")
+    if changed:
+        print(f"  names corrected in {len(changed)} older web stories")
+    return changed
+
+
 def save(article, section, post_url, card_url, post_id=""):
     """Write the story + update the index used by the website. Returns list of changed paths."""
     made = []
@@ -260,6 +289,9 @@ def save(article, section, post_url, card_url, post_id=""):
                     else card_url), "section": section,
                    "date": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")})
     idx = idx[:60]
+    data = glossary._data()
+    for it in idx:
+        it["title"] = _right(it.get("title", ""), data)
     with open(INDEX, "w", encoding="utf-8") as f:
         json.dump(idx, f, ensure_ascii=False, indent=0)
     changed.append(INDEX)
@@ -270,7 +302,8 @@ def save(article, section, post_url, card_url, post_id=""):
         open(nojekyll, "w").close()
         changed.append(nojekyll)
     print(f"  web story: {url}")
-    changed += upgrade_old()
+    changed += upgrade_old() + tidy_old()
+    changed = list(dict.fromkeys(changed))
     return changed, url
 
 

@@ -385,6 +385,7 @@ def main():
                 continue
 
             article = glossary.apply(editorial.write(trend["title"], p["section"], facts, event_en, srcs))
+            article = glossary.apply(editorial.polish(article))      # Hindi editor, before the fact-check
             hard_terms = article.get("glossary_terms") or []     # kept here: a fix round may drop the key
             bad = article_problem(article)
             if bad:
@@ -418,6 +419,21 @@ def main():
             # ---- decide: publish, or drop the story (since 26 Dec 2026 a story with a fact-check problem is never
             #      sent to Blogger, not even as a draft; the next topic is tried instead)
             reasons = hold_reasons(p, check)
+            if not reasons:              # facts are right: is it good Hindi? One more edit + fact-check, else drop it
+                ok, score, faults = editorial.quality(article)
+                print(f"  quality: {score}/10 {'ok' if ok else 'not good enough'} {faults or ''}")
+                if not ok:
+                    better = glossary.apply(editorial.polish(article, faults))
+                    if better != article and not article_problem(better):
+                        again = editorial.fact_check(better, facts, srcs)
+                        ok, score, faults = editorial.quality(better)
+                        print(f"  after the second edit: fact-check {again.get('verdict')}, quality {score}/10 {faults or ''}")
+                        if ok and not hold_reasons(p, again):
+                            article, check = better, again
+                        else:
+                            ok = False
+                    if not ok:
+                        reasons = [f"भाषा/गुणवत्ता {score}/10: " + "; ".join(faults)[:200]]
             if reasons and config.PUBLISH_MODE == "auto":
                 print(f"  dropped, not sent to Blogger: {', '.join(reasons)}")
                 st["posts"].append({"date": TODAY, "trend": trend["title"], "title": article["title_hi"],

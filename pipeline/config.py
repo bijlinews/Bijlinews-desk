@@ -67,6 +67,7 @@ TOP_STORIES = env("TOP_STORIES", "1") == "1"   # also use Google News top storie
 MIN_OUTLETS = int(env("MIN_OUTLETS", "3"))    # independent news outlets needed before writing
 MIN_FULLTEXT = int(env("MIN_FULLTEXT", "2"))  # articles we could actually read in full
 FIX_ROUNDS = int(env("FIX_ROUNDS", "2"))   # fact-check -> fix -> re-check rounds before the story is dropped
+MIN_QUALITY = int(env("MIN_QUALITY", "7"))    # 1-10: language score a story needs to go live (editorial.quality)
 RUN_MINUTES = int(env("RUN_MINUTES", "13"))   # no new story is started after this (GitHub stops the run at 25 minutes)
 MIN_FACTS = int(env("MIN_FACTS", "6"))        # verified facts needed before writing
 REPO = env("GITHUB_REPOSITORY", "")           # owner/repo, set automatically by GitHub Actions

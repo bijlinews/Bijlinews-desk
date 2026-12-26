@@ -9,7 +9,7 @@ import datetime as dt
 import json
 import re
 
-from . import config, factcheck, llm, search
+from . import hindi, config, factcheck, llm, search
 
 SECTIONS = ", ".join(config.ALLOWED_SECTIONS)
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
@@ -200,12 +200,14 @@ STRICT RULES (the article is checked automatically; any extra fact gets it rejec
 - Copy every number, date and name exactly as in the facts.
 - Name the outlet for the key claims, e.g. "PTI के मुताबिक", "Reuters की रिपोर्ट के अनुसार" (outlet names are
   listed below; each fact shows its स्रोत number) — about 2-3 times in the whole article, not in every sentence.
-  For official statements, name who said it.
+  For official statements, name who said it. The numbers F1, F2, स्रोत 1, स्रोत 2 are for you only: NEVER write
+  them in the article, and never put an outlet in brackets after a sentence.
 - If the facts disagree with each other (different scores, dates or numbers), use only what most outlets agree
   on and leave the rest out. Never put two contradicting versions in the article.
 - Keep names of people, places, teams, companies and abbreviations exactly as in the facts. NEVER expand an
   abbreviation into words (write "TRC ग्राउंड", not a guess of what TRC stands for).
 - Simple, natural Hindi (Devanagari) for a 10th-class student. No clickbait, no opinions.
+- Write well-known names the way Hindi newspapers do (प्रियंका गांधी, आसनसोल, कांगड़ा, श्रेयस अय्यर, गौतम गंभीर).
 - Use ALL the useful facts, so the reader gets the full story. But never pad: no repeating a point in other
   words, no filler lines. If the facts are few, the article is shorter. Short and correct beats long and wrong.
 
@@ -353,6 +355,117 @@ PASS only if every statement is supported. FIX if the corrections fully solve th
                        f"guessed abbreviations: {guessed or 'none'}. " + str(result.get("notes", "")))
     result["evidence_links"] = [h["url"] for _, hits in web for h in hits][:12]
     return result
+
+
+# ---------------------------------------------------------------- 5. Hindi editor and quality check (26 Dec 2026)
+_EDIT_KEYS = ("title_hi", "summary", "body_html", "search_description", "why_it_matters", "key_numbers", "timeline", "faq")
+
+
+def _plain(article):
+    return factcheck._article_text(article)
+
+
+def polish(article, notes=()):
+    """A Hindi copy editor goes over the article before the fact-check: names, grammar, repetition. Facts must not
+    change: a version with a new number, a new English word or much less text is thrown away and the old one kept."""
+    task = {k: article.get(k) for k in _EDIT_KEYS}
+    todo = "\nTHE CHIEF EDITOR ASKED YOU TO FIX: " + "; ".join(map(str, notes)) + "\n" if notes else ""
+    prompt = f"""You are the senior Hindi copy editor of बिजली न्यूज़. Today is {today()}. Edit the article below so that it reads
+like a good Hindi newspaper (Dainik Bhaskar, Navbharat Times): correct, natural, easy to read.
+{todo}
+FIX
+1. Names of people, places, parties and teams: the standard Hindi newspaper spelling (प्रियंका गांधी, आसनसोल,
+   तरनतारन, कांगड़ा, श्रेयस अय्यर, अक्षर पटेल, रजनीकांत, शिरोमणि अकाली दल). The same name is spelled the same way everywhere.
+2. Word-for-word translations from English and wrong grammar: "4 ओडिया पर्यटक मारे" -> "ओडिशा के 4 पर्यटकों की मौत";
+   "magnitude 4.8 का भूकंप" -> "4.8 तीव्रता का भूकंप"; "रंट्स" -> "रन"; "ने ... जारी" -> "ने ... जारी की".
+   Every headline and sentence needs its verb, the right gender and the right case.
+3. The headline (max 75 characters): one clear, complete statement of the most important new fact. It must not be
+   possible to misread it (e.g. not "42 मौतें, 61 फँसे" when the 42 are among the 61). No English words except short forms
+   such as BJP, IPL, RBI, SBI and brand names.
+4. Repetition: say each fact once in the body. Remove filler that says nothing ("यह दर्शाता है कि...", "चर्चा जारी है",
+   a closing section that repeats the start).
+5. Outlet names: keep at most 3 mentions in the whole article, written as "PTI के मुताबिक"; none in brackets.
+6. Labels in key_numbers must say clearly what the number is.
+
+DO NOT
+- add any fact, number, name, date, reason or opinion; change any number or date; change who said or did what.
+- change anything inside quotation marks (what a person said).
+- write fact or source numbers (F1, स्रोत 2). Do not shorten the article by more than a third.
+- use HTML other than <p>, <h2>, <ul>, <li>, <strong>.
+
+Return the same JSON keys: {", ".join(_EDIT_KEYS)}.
+
+ARTICLE JSON:
+{json.dumps(task, ensure_ascii=False)}"""
+    w = article.get("_writer") or config.WRITER
+    try:
+        new, used = llm.ask(prompt, providers=(w, _backup(w)), temperature=0.2, max_tokens=4500)
+    except llm.AIUnavailable as e:             # TooLarge is one of these too
+        print(f"  Hindi editor: not available ({str(e)[:90]}), rules only")
+        return article
+    new = llm.as_dict(new)
+    out = dict(article)
+    for k in _EDIT_KEYS:
+        if k in new and isinstance(new[k], type(article.get(k))) and (new[k] or not article.get(k)):
+            out[k] = new[k]
+    why = _changed_facts(article, out)
+    if why:
+        print(f"  Hindi editor: version thrown away ({why})")
+        return article
+    print(f"  Hindi editor: done by {used}")
+    return out
+
+
+def _changed_facts(old, new):
+    """Why the edited version can't be used, or ''."""
+    a, b = _plain(old), _plain(new)
+    extra = factcheck._numbers(b) - factcheck._numbers(a)
+    if extra:
+        return f"new numbers {sorted(extra)[:4]}"
+    low = a.lower()
+    latin = [w for w in set(re.findall(r"[A-Za-z][A-Za-z0-9&.-]{2,}", b)) if w.strip(".-").lower() not in low
+             and not (w.isupper() and w.lower() in factcheck._COMMON_LATIN)]          # BJP for बीजेपी is fine
+    if latin:
+        return f"new English words {sorted(latin)[:4]}"
+    if len(b.split()) < 0.6 * len(a.split()):
+        return f"too short now ({len(b.split())} of {len(a.split())} words)"
+    if not str(new.get("title_hi") or "").strip() or "<p" not in str(new.get("body_html") or ""):
+        return "headline or text missing"
+    if re.search(r"<(?!/?(?:p|h2|ul|li|strong)\b)[a-z/]", str(new.get("body_html"))):
+        return "unwanted HTML"
+    return ""
+
+
+def quality(article):
+    """The chief editor's last look at a fact-checked article. Returns (ok, score, problems).
+    Plain faults (hindi.problems) always count. If the AI can't answer, the rules alone decide."""
+    bad = hindi.problems(article)
+    if bad:
+        return False, 0, bad
+    w = article.get("_writer") or config.WRITER
+    prompt = f"""You are the chief editor of a Hindi news website. Decide if this article is good enough to publish.
+
+HEADLINE: {article.get('title_hi')}
+SUMMARY: {json.dumps(article.get('summary') or [], ensure_ascii=False)}
+ARTICLE: {re.sub(r'<[^>]+>', ' ', str(article.get('body_html') or ''))[:6000]}
+
+Judge ONLY the language and the usefulness, not the facts:
+- Is the headline clear, complete and correct Hindi that cannot be misread?
+- Is the Hindi natural, or a word-for-word translation with wrong grammar?
+- Are well-known names spelled the way Hindi newspapers spell them?
+- Does it tell one clear story, or mix unrelated news? Does it repeat itself or contradict itself?
+
+Score 1-10: 9-10 like a good Hindi newspaper; 7-8 good, small flaws; 5-6 understandable but clumsy or repetitive;
+1-4 bad Hindi, confusing or misleading. Be strict but fair: small flaws are not a reason for less than 7.
+Return JSON: {{"score": 7, "problems": ["at most 4 short, concrete problems, each quoting the wrong words and the correction"]}}"""
+    try:
+        res, _ = llm.ask(prompt, providers=(_backup(w), w), temperature=0.0, max_tokens=1500)
+        res = llm.as_dict(res)
+        score = int(float(res.get("score")))
+    except (llm.AIUnavailable, TypeError, ValueError) as e:
+        print(f"  quality check: not available ({str(e)[:80]}), rules only")
+        return True, 0, []
+    return score >= config.MIN_QUALITY, score, [str(x) for x in (res.get("problems") or [])][:4]
 
 
 def photo_alt(alt_en, title_hi):
