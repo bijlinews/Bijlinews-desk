@@ -339,17 +339,11 @@
   "28km माइलेज, बेस वेरिएंट में 6 एयरबैग, 30 दिनों में 13,013 ने खरीदी maruti suv": "2026-12-28",
   "शाहरुख खान की किंग ने 3 दिन में कमाए 256 करोड़, 2026 की कई फिल्मों को छोड़ा पीछे": "2026-12-28",
   "salman khan galaxy apartment: भारी सुरक्षा के बीच जन्मदिन पर गैलेक्सी के बाहर आए सलमान खान, बुलेटप्रूफ ग्लास के पीछे फैंस से मिले": "2026-12-28",
-  "'किंग' से दुर्गा सीन हटाने पर शाहरुख खान ने दिया रिएक्शन, बोले- 'फिल्म का मकसद सिर्फ मनोरंजन'": "2026-12-28"
+  "'किंग' से दुर्गा सीन हटाने पर शाहरुख खान ने दिया रिएक्शन, बोले- 'फिल्म का मकसद सिर्फ मनोरंजन'": "2026-12-28",
+  "sonamarg weather": "2026-12-28",
+  "harry potter and the philosopher's stone 2026": "2026-12-28"
  },
  "posts": [
-  {
-   "date": "2026-11-22",
-   "trend": "desert vipers",
-   "title": "MI Emirates ने Desert Vipers को 52 रन से हराया, ILT20 सीज़न 5 का उद्घाटन",
-   "status": "published",
-   "url": "https://www.bijlinews.com/2026/11/mi-emirates-defeat-desert-vipers.html",
-   "why": []
-  },
   {
    "date": "2026-11-22",
    "trend": "us iran war",
@@ -3036,6 +3030,18 @@
     "कुछ दावे पुष्ट नहीं हुए"
    ],
    "at": "2026-12-28T01:42:58.642747+05:30"
+  },
+  {
+   "date": "2026-12-28",
+   "trend": "sonamarg weather",
+   "title": "सोनामर्ग में 8.5 फीट बर्फ गिरने से यात्रा व उड़ानें रद्द, बचाव दल सक्रिय",
+   "status": "dropped",
+   "url": "",
+   "why": [
+    "fact-check FAIL",
+    "कुछ दावे पुष्ट नहीं हुए"
+   ],
+   "at": "2026-12-28T02:17:26.127250+05:30"
   }
  ],
  "photos": [
@@ -3226,7 +3232,7 @@
   "6rMt8vKrKRo",
   "EolAcd4d7Eg"
  ],
- "groq_turn": 1,
+ "groq_turn": 2,
  "pending": {
   "7104884412511784822": {
    "article": {
@@ -7607,6 +7613,13 @@
    "hi": "यूपीआई",
    "status": "skip",
    "why": "second-model review unavailable (groq_alt: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen)"
+  },
+  {
+   "date": "2026-12-28",
+   "term": "Unified Payments Interface",
+   "hi": "यूपीआई",
+   "status": "skip",
+   "why": "only 1 readable reference sources"
   }
  ],
  "term_views": {
