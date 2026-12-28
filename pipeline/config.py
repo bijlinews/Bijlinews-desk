@@ -64,6 +64,11 @@ PUBLISH_MODE = env("PUBLISH_MODE", "auto")
 HOLD = env("HOLD", "1") == "1"
 if HOLD:
     PUBLISH_MODE = "draft"
+# Since 28 Dec 2026 the site is about electricity (बिजली): the articles are written and checked outside this robot and
+# published in Blogger. The robot writes no general news and no शब्दकोश pages of its own any more (NEWS=1 turns that
+# back on); it still makes the Web Story and the Telegram post of every live post with the label DESK_LABEL.
+NEWS = env("NEWS", "0") == "1"
+DESK_LABEL = env("DESK_LABEL", "बिजली")
 MAX_WAITING = int(env("MAX_WAITING", "6"))    # so many drafts of the last days still waiting: write no more
 DRY_RUN = env("DRY_RUN", "0") == "1"          # do everything except touch Blogger / send email
 MAX_PER_RUN = int(env("MAX_PER_RUN", "1"))

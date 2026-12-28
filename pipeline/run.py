@@ -278,6 +278,7 @@ def story_words(post, data):
 
 def went_live(st, post, data):
     """An approved draft is live: Web Story, Telegram, and its hard terms for the शब्दकोश."""
+    st.setdefault("desk_done", []).append(post["id"])      # never a second time through desk_posts()
     data = story_words(post, data)
     make_story(st, data, post["url"], post["id"])
     social.share(data["article"], post["url"], data.get("card_url"), data.get("section", ""))
@@ -296,6 +297,44 @@ def published_by_hand(st):
                 went_live(st, post, st["pending"].pop(post["id"]))
     except Exception as e:  # noqa: BLE001
         print(f"  ! looking for published drafts failed: {e}")
+
+
+def desk_posts(st):
+    """Live posts with the label DESK_LABEL, published in Blogger by hand: each gets its Web Story and Telegram post
+    once, and its cover joins the pictures waiting for Blogger. Never blocks the run."""
+    if config.DRY_RUN:
+        return
+    try:
+        done = st.setdefault("desk_done", [])
+        since = (NOW - dt.timedelta(days=3)).isoformat()
+        for post in blogger.Blogger().live_posts(15):
+            if (config.DESK_LABEL not in (post.get("labels") or []) or post["id"] in done or not post.get("url")
+                    or str(post.get("published") or "") < since or post["id"] in st.get("pending", {})):
+                continue
+            hindi = blogger.hindi_title(post)
+            if post.get("title", "").strip() != hindi:
+                continue                      # its Hindi headline is not set yet: next run
+            m = re.search(r'bn-branded"><img[^>]*?src="([^"]+)"', post.get("content") or "")
+            card = m.group(1) if m else ""
+            slug = post["url"].rsplit("/", 1)[-1].removesuffix(".html")
+            section = next((l for l in post["labels"] if l in config.SECTIONS), "भारत")
+            data = {"article": {"title_hi": hindi, "slug_en": slug, "summary": [], "key_numbers": [], "_photo": None},
+                    "section": section, "card_url": card, "date": TODAY}
+            data["article"].update({k: v for k, v in stories.from_post(post).items() if v})
+            print(f"New article from the desk: {post['url']}")
+            done.append(post["id"])           # noted first: a later error must never post it twice on Telegram
+            st["desk_done"] = done[-100:]
+            save_state(st)
+            git_push([config.STATE_FILE], f"state: desk {slug}")
+            make_story(st, data, post["url"], post["id"])
+            social.share(data["article"], post["url"], card, section)
+            rel = re.search(r"cdn\.jsdelivr\.net/gh/[^/]+/[^/]+/(images/\S+)$", card)
+            if rel:
+                imagestore.queue(st, rel.group(1), card, post["id"], hindi)
+            st["posts"].append({"date": TODAY, "trend": "(desk)", "title": hindi, "status": "approved",
+                                "url": post["url"], "why": []})
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! desk articles failed: {e}")
 
 
 def sync_stories():
@@ -382,10 +421,16 @@ def main():
     publish_approved(st)
     fix_titles(st)
     published_by_hand(st)
+    desk_posts(st)
     sync_stories()
     shabdkosh.finish(st)
     if not config.DRY_RUN:
         imagestore.swap(st, save=lambda: (save_state(st), git_push([config.STATE_FILE], "state: images moved to Blogger")))
+    if not config.NEWS and not config.DRY_RUN:
+        print("General news is off: the articles come from the desk.")
+        save_state(st)
+        git_push(state_files(), f"state: {NOW:%Y-%m-%d %H:%M} IST")
+        return
     made_today = sum(1 for p in st["posts"] if p["date"] == TODAY and p.get("status") not in ("approved", "dropped"))
     if config.DRY_RUN:
         made_today = 0          # a test run publishes nothing, so the daily limit doesn't apply
