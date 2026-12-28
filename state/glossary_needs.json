@@ -187,8 +187,8 @@
    "rejected_by_ai": false
   },
   "us dollar": {
-   "date": "2026-12-07",
-   "articles": 5,
+   "date": "2026-12-28",
+   "articles": 3,
    "page": false,
    "rejected_by_ai": true
   },
@@ -253,10 +253,10 @@
    "rejected_by_ai": true
   },
   "trade agreement": {
-   "date": "2026-12-21",
-   "articles": 9,
-   "page": false,
-   "rejected_by_ai": true
+   "date": "2026-12-28",
+   "articles": 8,
+   "page": true,
+   "rejected_by_ai": false
   },
   "drone": {
    "date": "2026-12-21",
@@ -307,14 +307,14 @@
    "rejected_by_ai": false
   },
   "interest rate": {
-   "date": "2026-12-21",
-   "articles": 4,
+   "date": "2026-12-28",
+   "articles": 3,
    "page": false,
    "rejected_by_ai": true
   },
   "reserve bank of india": {
-   "date": "2026-12-21",
-   "articles": 3,
+   "date": "2026-12-28",
+   "articles": 5,
    "page": true,
    "rejected_by_ai": false
   },
@@ -361,8 +361,8 @@
    "rejected_by_ai": false
   },
   "free trade agreement": {
-   "date": "2026-12-21",
-   "articles": 6,
+   "date": "2026-12-28",
+   "articles": 5,
    "page": false,
    "rejected_by_ai": true
   },
@@ -373,8 +373,8 @@
    "rejected_by_ai": false
   },
   "trade": {
-   "date": "2026-12-21",
-   "articles": 6,
+   "date": "2026-12-28",
+   "articles": 7,
    "page": false,
    "rejected_by_ai": true
   },
@@ -409,10 +409,10 @@
    "rejected_by_ai": false
   },
   "g20 summit": {
-   "date": "2026-12-21",
-   "articles": 4,
-   "page": false,
-   "rejected_by_ai": true
+   "date": "2026-12-28",
+   "articles": 5,
+   "page": true,
+   "rejected_by_ai": false
   },
   "high court": {
    "date": "2026-12-21",
@@ -445,36 +445,129 @@
    "rejected_by_ai": false
   },
   "bilateral meeting": {
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "articles": 3,
    "page": false,
    "rejected_by_ai": true
+  },
+  "bar (lawyers)": {
+   "date": "2026-12-28",
+   "articles": 14,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "indian premier league": {
+   "date": "2026-12-28",
+   "articles": 8,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "reservation": {
+   "date": "2026-12-28",
+   "articles": 7,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "coal mine": {
+   "date": "2026-12-28",
+   "articles": 5,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "cm kamal scheme": {
+   "date": "2026-12-28",
+   "articles": 4,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "compensation": {
+   "date": "2026-12-28",
+   "articles": 4,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "twenty thousand rupees": {
+   "date": "2026-12-28",
+   "articles": 4,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "pakistan super league": {
+   "date": "2026-12-28",
+   "articles": 4,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "ventilation": {
+   "date": "2026-12-28",
+   "articles": 4,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "budget": {
+   "date": "2026-12-28",
+   "articles": 4,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "unified payments interface": {
+   "date": "2026-12-28",
+   "articles": 4,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "first information report": {
+   "date": "2026-12-28",
+   "articles": 3,
+   "page": true,
+   "rejected_by_ai": false
+  },
+  "index": {
+   "date": "2026-12-28",
+   "articles": 3,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "transport": {
+   "date": "2026-12-28",
+   "articles": 3,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "interest free": {
+   "date": "2026-12-28",
+   "articles": 3,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "stake": {
+   "date": "2026-12-28",
+   "articles": 3,
+   "page": false,
+   "rejected_by_ai": true
+  },
+  "us federal reserve": {
+   "date": "2026-12-28",
+   "articles": 3,
+   "page": true,
+   "rejected_by_ai": false
   }
  },
- "groq_turn": 1,
+ "groq_turn": 2,
  "last_run": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "posts": 150,
-  "concepts": 237,
-  "frequent": 34,
+  "concepts": 282,
+  "frequent": 36,
   "suggest": [
-   "AI",
-   "व्यापार समझौते",
-   "टैरिफ",
-   "सुप्रीम कोर्ट",
-   "निपाह वायरस",
+   "व्यापार समझौता",
+   "आरक्षण",
    "RBI",
-   "ODI",
-   "EU",
-   "निलामी",
-   "बीएसएफ",
-   "G20",
-   "हाई कोर्ट",
-   "क्वारंटाइन",
-   "राजस्व",
-   "IMD",
-   "बॉक्स ऑफिस",
-   "ड्रोन"
+   "UPI",
+   "IPL",
+   "जी‑20 शिखर सम्मेलन",
+   "FIR",
+   "US Federal Reserve"
   ]
  }
 }
