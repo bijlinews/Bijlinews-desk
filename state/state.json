@@ -2988,6 +2988,14 @@
    "why": [],
    "section": "टेक्नोलॉजी",
    "score": 8
+  },
+  {
+   "date": "2026-12-29",
+   "trend": "(desk)",
+   "title": "स्मार्ट मीटर लगवाना ज़रूरी है या नहीं? बिल अचानक बढ़े तो क्या करें",
+   "status": "approved",
+   "url": "https://www.bijlinews.com/2026/12/smart-meter-compulsory-bill-complaint.html",
+   "why": []
   }
  ],
  "photos": [
@@ -7100,6 +7108,14 @@
    "title": "सारस्वत ने सेवाएँ बंद कीं, एक्सिस ने SEBI को साइबर घटना रिपोर्ट की",
    "date": "2026-12-28",
    "done": ""
+  },
+  {
+   "file": "images/2026/12/smart-meter-compulsory-bill-complaint.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@3ffa178f62f80382796df7617a26868e6c03a382/images/2026/12/smart-meter-compulsory-bill-complaint.jpg",
+   "post_id": "951573409893784345",
+   "title": "स्मार्ट मीटर लगवाना ज़रूरी है या नहीं? बिल अचानक बढ़े तो क्या करें",
+   "date": "2026-12-29",
+   "done": ""
   }
  ],
  "shabdkosh": [
@@ -7651,6 +7667,7 @@
   }
  ],
  "desk_done": [
-  "951573409893784345"
+  "951573409893784345",
+  "227846411207507249"
  ]
 }
