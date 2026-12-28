@@ -61,6 +61,25 @@ class Pages:
         r.raise_for_status()
         return r.json().get("items", [])
 
+    def get(self, page_id):
+        r = requests.get(f"{self.base}/{page_id}", headers=self.h, timeout=60, params={"view": "ADMIN"})
+        if r.status_code == 404:
+            return None
+        r.raise_for_status()
+        return r.json()
+
+    def draft(self, slug_words, content):
+        """A page that waits for approval. It keeps its English words as title, so publishing gives the right URL."""
+        r = requests.post(self.base, headers=self.h, params={"isDraft": "true"}, timeout=60,
+                          json={"title": slug_words, "content": content})
+        r.raise_for_status()
+        return r.json()
+
+    def rename(self, page_id, title):
+        r = requests.patch(f"{self.base}/{page_id}", headers=self.h, json={"title": title}, timeout=60)
+        r.raise_for_status()
+        return r.json()
+
     def publish(self, slug_words, title, content):
         """Same trick as posts: Blogger makes the URL from the title, so publish under English words, then rename."""
         r = requests.post(self.base, headers=self.h, params={"isDraft": "false"}, timeout=60,
@@ -596,7 +615,11 @@ def daily(st):
     cutoff = (dt.date.fromisoformat(today) - dt.timedelta(days=30)).isoformat()
     st["shabdkosh"] = log = [x for x in st.get("shabdkosh", []) if x.get("date", "") >= cutoff]
     mine = [x for x in log if x.get("date") == today]
-    if not config.DRY_RUN and (sum(1 for x in mine if x.get("status") == "new") >= MAX_PER_DAY or len(mine) >= TRIES):
+    if not config.DRY_RUN and (sum(1 for x in mine if x.get("status") in ("new", "held")) >= MAX_PER_DAY or len(mine) >= TRIES):
+        return None
+    week = (dt.date.fromisoformat(today) - dt.timedelta(days=7)).isoformat()
+    if any(x.get("status") == "held" and x.get("date", "") >= week for x in log):
+        print("  शब्दकोश: a page is waiting for approval, no new one")
         return None
     pg = Pages()
     pages = pg.all()
@@ -609,10 +632,43 @@ def daily(st):
             _make(entry, t, pg, pages, have)
         except llm.AIUnavailable as e:
             entry.update(status="skip", why=f"AI unavailable: {str(e)[:120]}")
-        if entry.get("status") == "new":
+        if entry.get("status") in ("new", "held"):
             return entry
         print(f"  शब्दकोश: no page for {t['hi']} ({entry.get('status')}: {entry.get('why')})")
     return None
+
+
+def finish(st):
+    """Held pages that were approved and published in Blogger: Hindi title, card on the hub page, link in the story."""
+    if config.DRY_RUN:
+        return
+    held = [x for x in st.get("shabdkosh", []) if x.get("status") == "held" and x.get("id")]
+    try:
+        pg = Pages() if held else None
+        for x in held:
+            page = pg.get(x["id"])
+            if page is None:
+                x.update(status="skip", why="draft deleted")
+                continue
+            if page.get("status") != "LIVE":
+                continue
+            url, body = page.get("url", ""), page.get("content") or ""
+            title = blogger.hindi_title(page)
+            if title and page.get("title") != title:
+                pg.rename(x["id"], title)
+            card = x.get("card") or {}
+            pages = pg.all()
+            hub = next((p for p in pages if _path(p.get("url")) == HUB), {})
+            if card.get("name_hi") and _path(url) not in (hub.get("content") or ""):
+                add_to_hub(pg, pages, card, url)
+            m = re.search(r"<!--bn-terms:(.*?)-->", body)
+            terms = [t for t in H.unescape(m[1]).split("|") if t] if m else card.get("terms") or []
+            if x.get("post_id") and terms:
+                link_story(blogger.Blogger(), x["post_id"], url, terms)
+            x.update(status="new", url=url, title=title)
+            print(f"  शब्दकोश page is live: {title} -> {url}")
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! शब्दकोश finish failed: {e}")
 
 
 def _make(entry, t, pg, pages, have):
@@ -644,6 +700,16 @@ def _make(entry, t, pg, pages, have):
         text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"</(?:p|h2|li|summary)>", " ¶ ", html)))
         for i in range(0, len(text), 1500):
             print(f"[[PAGE text]] {text[i:i + 1500]}")
+        return
+    if config.PUBLISH_MODE != "auto":
+        page = pg.draft(_slug_words(g).title(), f"<!--bn-title:{_e(title)}-->\n" + html)
+        entry.update(status="held", id=page.get("id"), title=title, post_id=post_id,
+                     card={k: g.get(k) for k in ("name_hi", "category", "card_line", "terms", "search_description")})
+        edit = f"https://www.blogger.com/blog/page/edit/{config.BLOG_ID}/{page.get('id')}"
+        print(f"  शब्दकोश page saved as a draft: {title}")
+        notify.send(f"[ड्राफ्ट • शब्दकोश] {g['name_hi']}",
+                    f'<p>नया शब्दकोश पेज ड्राफ्ट में है: <a href="{_e(edit)}">{_e(title)}</a></p>'
+                    f'<p>Claude चैट में <b>check</b> लिखें। जाँच और आपकी हाँ के बाद ही यह प्रकाशित होगा।</p>')
         return
     page = pg.publish(_slug_words(g).title(), title, html)
     url = page.get("url", "")

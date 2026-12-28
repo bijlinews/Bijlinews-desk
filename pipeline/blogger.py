@@ -80,6 +80,20 @@ class Blogger:
         return [(hindi_title(p), p.get("published") or p.get("updated") or "", p.get("labels") or [])
                 for p in r.json().get("items", [])]
 
+    def get(self, post_id):
+        """One post, live or draft; None if it was deleted."""
+        r = requests.get(f"{self.base}/{post_id}", headers=self.h, timeout=60, params={"view": "ADMIN", "fetchBody": "true"})
+        if r.status_code == 404:
+            return None
+        r.raise_for_status()
+        return r.json()
+
+    def live_posts(self, n=40):
+        r = requests.get(self.base, headers=self.h, timeout=60,
+                         params={"maxResults": n, "fetchBodies": "true", "status": "live"})
+        r.raise_for_status()
+        return r.json().get("items", [])
+
     def fix_titles(self, n=25):
         """Live posts that still carry their English slug as title (a held draft published with Blogger's own
         Publish button) get their Hindi title back. Returns the posts fixed."""

@@ -126,7 +126,9 @@ New report: "{topic['title']}" — {heads}
 
 Is it a different event, or the same event with a BIG new development that readers must know (a final decision, a new
 official rule, date or price, a clear change in what they should do)? More reactions, details, statements or a slightly
-changed number are NOT big. Return JSON: {{"different_event": false, "big_change": false}}""",
+changed number are NOT big. A round-up or a second report about the same wave of events, or the same event told with another
+company or person in front, is the SAME event.
+Return JSON: {{"different_event": false, "big_change": false}}""",
                          providers=(config.TRIAGE, _backup(config.TRIAGE)), temperature=0.0, max_tokens=800)
     except llm.AIUnavailable:
         return False
@@ -428,6 +430,8 @@ quotes: a wrong name, or an abbreviation turned into words the quotes don't cont
 A statement is "supported" only if the facts or search results above
 clearly confirm it. Do NOT use your own memory as evidence (it may be outdated); if nothing above covers
 a statement it is "unsupported". Flag a headline that says more than the facts.
+"contradicted" is also: a plan, announcement or approval told as if it already works (a portal, scheme or rule that has not
+started); a statement about one bank, person or place stretched to all of them.
 Compare every date with today's date: advice to apply, register, pay or attend by a date that is already over, or an old
 event told as if it were still to come, is "contradicted" (correction: delete it).
 {SENSITIVE_RULES}
@@ -606,6 +610,7 @@ Judge ONLY the language and the usefulness, not the facts:
 - Does it tell one clear story, or mix unrelated news? Does it repeat itself or contradict itself?
 - Is an outlet named ("X ने बताया", "X के मुताबिक", "X: ...") in almost every sentence? That is at most a 6.
 - Does it tell the reader to do something whose last date is before today, or call an old event new? That is at most a 4.
+- Does the text say WHEN it happened (a date or day)? If not, at most a 6.
 - Does the reader learn what changed, whom it affects and (where it applies) what to do now? If it is only a list of
   loose facts that helps nobody, that is at most a 6.
 

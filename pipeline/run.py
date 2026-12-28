@@ -232,11 +232,12 @@ def similar_exists(title, recent, topic=None):
     return bool(match_story(title, recent, topic))
 
 
-def match_story(title, recent, topic=None, hours=48, topic_hours=24):
+def match_story(title, recent, topic=None, hours=48, topic_hours=24, loose=False):
     """Same story already covered (published OR draft)? Returns the older headline or ''. recent: [(title, iso_date, labels)].
     - word overlap with a post from the last 48 hours (daily reports like Sensex today vs yesterday don't match);
     - or the same topic label as a post from the last 24 hours plus at least one shared distinctive word
-      (catches the same story written with different words, e.g. two previews of one PM tour)."""
+      (catches the same story written with different words, e.g. two previews of one PM tour).
+    loose: 2 shared distinctive words are enough. Only for a first look: the AI then decides (editorial.big_change)."""
     mine = _terms(title)
     cutoff, cutoff_topic = NOW - dt.timedelta(hours=hours), NOW - dt.timedelta(hours=topic_hours)
     for item in recent:
@@ -256,10 +257,57 @@ def match_story(title, recent, topic=None, hours=48, topic_hours=24):
         if len(mine) >= 3 and len(shared) >= 3 and len(shared) / max(1, min(len(mine), len(theirs))) >= 0.5:
             print(f"  same story as: {other[:70]}")
             return other
+        if loose and len(shared) >= 2 and len(shared) / max(1, min(len(mine), len(theirs))) >= 0.25:
+            print(f"  maybe the same event as: {other[:70]}")
+            return other
         if topic and topic in labels and (t is None or t >= cutoff_topic) and shared:
             print(f"  same topic '{topic}' and story as: {other[:70]}")
             return other
     return ""
+
+
+def story_words(post, data):
+    """The Web Story and Telegram post use the headline, summary and numbers as they stand in the post now."""
+    now = stories.from_post(post)
+    art = dict(data["article"])
+    art.update({k: v for k, v in now.items() if v})
+    if "bn-nums" not in (post.get("content") or ""):
+        art["key_numbers"] = []
+    return dict(data, article=art)
+
+
+def went_live(st, post, data):
+    """An approved draft is live: Web Story, Telegram, and its hard terms for the शब्दकोश."""
+    data = story_words(post, data)
+    make_story(st, data, post["url"], post["id"])
+    social.share(data["article"], post["url"], data.get("card_url"), data.get("section", ""))
+    shabdkosh.remember(st, data.get("terms"), data["article"]["title_hi"], post["url"], post["id"])
+
+
+def published_by_hand(st):
+    """A held draft that somebody published in Blogger after checking it. Never blocks the run."""
+    if config.DRY_RUN:
+        return
+    try:
+        pend = {k for k, v in st.get("pending", {}).items() if v.get("held")}
+        for post in (blogger.Blogger().live_posts() if pend else []):
+            if post["id"] in pend and post.get("url"):
+                print(f"Your checked draft is live: {post['url']}")
+                went_live(st, post, st["pending"].pop(post["id"]))
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! looking for published drafts failed: {e}")
+
+
+def sync_stories():
+    """Corrected or withdrawn articles: their Web Stories follow. Never blocks the run."""
+    if config.DRY_RUN:
+        return
+    try:
+        changed = stories.sync(blogger.Blogger().get)
+        if changed and git_push(changed, "web stories follow their articles"):
+            pages_changed()
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! web story check failed: {e}")
 
 
 def fix_titles(st):
@@ -272,8 +320,7 @@ def fix_titles(st):
             print(f"Hindi title restored: {live.get('url')}")
             data = st.get("pending", {}).pop(live["id"], None)
             if data and live.get("url"):
-                make_story(st, data, live["url"], live["id"])
-                social.share(data["article"], live["url"], data.get("card_url"), data.get("section", ""))
+                went_live(st, live, data)
     except Exception as e:  # noqa: BLE001
         print(f"  ! restoring Hindi titles failed: {e}")
 
@@ -301,8 +348,7 @@ def publish_approved(st):
             print(f"Published your approved draft: {live.get('url')}")
             data = st.get("pending", {}).pop(post["id"], None)
             if data and live.get("url"):
-                make_story(st, data, live["url"], post["id"])
-                social.share(data["article"], live["url"], data.get("card_url"), data.get("section", ""))
+                went_live(st, live, data)
             st["posts"].append({"date": TODAY, "trend": "(approved draft)", "title": live.get("title", ""),
                                 "status": "approved", "url": live.get("url", ""), "why": []})
             notify.send("[प्रकाशित] " + live.get("title", "")[:80],
@@ -335,6 +381,9 @@ def main():
     st["pending"] = {k: v for k, v in st.get("pending", {}).items() if v.get("date", "") >= cutoff}
     publish_approved(st)
     fix_titles(st)
+    published_by_hand(st)
+    sync_stories()
+    shabdkosh.finish(st)
     if not config.DRY_RUN:
         imagestore.swap(st, save=lambda: (save_state(st), git_push([config.STATE_FILE], "state: images moved to Blogger")))
     made_today = sum(1 for p in st["posts"] if p["date"] == TODAY and p.get("status") not in ("approved", "dropped"))
@@ -342,6 +391,11 @@ def main():
         made_today = 0          # a test run publishes nothing, so the daily limit doesn't apply
     limit = config.MAX_PER_DAY if config.DRY_RUN else allowed_now(NOW.hour)
     full = made_today >= limit
+    lately = (NOW - dt.timedelta(days=2)).strftime("%Y-%m-%d")
+    waiting = sum(1 for v in st["pending"].values() if v.get("held") and v.get("date", "") >= lately)
+    if waiting >= config.MAX_WAITING and not config.DRY_RUN:
+        print(f"{waiting} drafts are waiting to be checked: no new article until some are done.")
+        full = True
 
     # Groq keys take turns: this run starts with the next key in line (the others are backups)
     keys = config.GROQ_KEYS
@@ -418,7 +472,7 @@ def main():
 
     bl = None if config.DRY_RUN else blogger.Blogger()
     recent = (bl.recent_titles() if bl else published_lately(st)) + dropped_lately(st)
-    sport = 0 if config.DRY_RUN else sum(1 for x in st["posts"] if x["date"] == TODAY and x.get("status") == "published"
+    sport = 0 if config.DRY_RUN else sum(1 for x in st["posts"] if x["date"] == TODAY and x.get("status") in ("published", "draft")
                                          and x.get("section") == "खेल")
     if bl:
         shabdkosh.load_links()      # every live शब्दकोश page becomes a link target for today's stories
@@ -442,7 +496,7 @@ def main():
             if similar_exists(trend["title"], recent, topic0):
                 print("  skip: we already have this story (published or draft)")
                 continue
-            older = match_story(trend["title"], recent, topic0, config.REPEAT_HOURS, config.REPEAT_HOURS)
+            older = match_story(trend["title"], recent, topic0, config.REPEAT_HOURS, config.REPEAT_HOURS, loose=True)
             if older and not editorial.big_change(older, trend):
                 print("  skip: we wrote about it in the last 3 days and nothing big has changed")
                 continue
@@ -472,14 +526,14 @@ def main():
                 continue
             if not older:
                 older = match_story(article["title_hi"], recent, topic_label(p.get("topic"), article["title_hi"], trend["title"]),
-                                    config.REPEAT_HOURS, config.REPEAT_HOURS)
+                                    config.REPEAT_HOURS, config.REPEAT_HOURS, loose=True)
                 if older and not editorial.big_change(older, trend):
                     print("  skip: we wrote about it in the last 3 days and nothing big has changed")
                     continue
 
             check = editorial.fact_check(article, facts, srcs)
             for rnd in range(config.FIX_ROUNDS):     # fix and re-check (up to FIX_ROUNDS times)
-                if check.get("verdict") != "FIX":
+                if check.get("verdict") not in ("FIX", "FAIL") or check.get("blocked"):
                     break
                 fixed = glossary.apply(editorial.revise(article, check, facts))
                 bad = article_problem(fixed)
@@ -516,7 +570,7 @@ def main():
                             score, faults = score2, faults2 or faults
                     if not ok:
                         reasons = [f"भाषा/गुणवत्ता {score}/10: " + "; ".join(faults)[:200]]
-            if reasons and config.PUBLISH_MODE == "auto":
+            if reasons:                  # also when stories are only saved as drafts: a faulty one is no use there
                 print(f"  dropped, not sent to Blogger: {', '.join(reasons)}")
                 for c in [c for c in check.get("claims", []) if isinstance(c, dict) and c.get("status") != "supported"][:4]:
                     print(f"    problem: {str(c.get('claim'))[:120]} ({c.get('status')}: {str(c.get('evidence'))[:80]})")
@@ -527,7 +581,7 @@ def main():
                     st["seen"].pop(norm(trend["title"]), None)
                 continue
             if config.PUBLISH_MODE != "auto":
-                reasons.append("safe mode: PUBLISH_MODE=draft")
+                reasons.append("मंज़ूरी का इंतज़ार")
             sensitive = bool(p.get("sensitive") or check.get("sensitive"))
             article["_sensitive"] = sensitive          # published with a "contact us" note
             publish = not reasons
@@ -567,7 +621,7 @@ def main():
                 print(f"  topic label: {topic}")
                 tl = [x for x in st.setdefault("topics", []) if x != topic]
                 st["topics"] = (tl + [topic])[-200:]
-            story_data = {"article": {k: article.get(k) for k in ("title_hi", "slug_en", "summary", "key_numbers", "_photo")},
+            story_data = {"held": not publish, "terms": hard_terms if not sensitive else [], "article": {k: article.get(k) for k in ("title_hi", "slug_en", "summary", "key_numbers", "_photo")},
                           "section": p["section"], "card_url": card_url, "date": TODAY}
             if config.DRY_RUN:
                 os.makedirs("out", exist_ok=True)

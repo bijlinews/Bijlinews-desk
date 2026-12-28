@@ -59,6 +59,12 @@ NOTIFY_TO = env("NOTIFY_TO")
 # "auto": publish when every check passes, otherwise drop the story (nothing is sent to Blogger).
 # "draft": never publish; always save drafts (safe mode / testing).
 PUBLISH_MODE = env("PUBLISH_MODE", "auto")
+# Since 28 Dec 2026 nothing goes live by itself: a story that passes every check waits as a draft until it has been
+# read and approved. HOLD=0 (environment) goes back to automatic publishing.
+HOLD = env("HOLD", "1") == "1"
+if HOLD:
+    PUBLISH_MODE = "draft"
+MAX_WAITING = int(env("MAX_WAITING", "6"))    # so many drafts of the last days still waiting: write no more
 DRY_RUN = env("DRY_RUN", "0") == "1"          # do everything except touch Blogger / send email
 MAX_PER_RUN = int(env("MAX_PER_RUN", "1"))
 # Few but very good stories (27 Dec 2026): never more than DAY_CAP a day, whatever MAX_PER_DAY in GitHub says
@@ -68,7 +74,7 @@ PACE = ((10, 1), (13, 2), (17, 3))            # before 10:00 at most 1 story, be
 MIN_TOPIC = int(env("MIN_TOPIC", "8"))        # 0-10: a topic below this is not written at all (editorial.triage)
 SPORT_CAP = int(env("SPORT_CAP", "1"))        # sports stories a day
 REPEAT_HOURS = int(env("REPEAT_HOURS", "72")) # the same event again only if something big changed
-MIN_WORDS = int(env("MIN_WORDS", "250"))      # shorter articles are never published (too thin to be useful)
+MIN_WORDS = int(env("MIN_WORDS", "200" if HOLD else "250"))      # shorter articles are never published (too thin to be useful)
 MIN_TRAFFIC = int(env("MIN_TRAFFIC", "500"))   # Google Trends "approx traffic" threshold
 TOP_STORIES = env("TOP_STORIES", "1") == "1"   # also use Google News top stories as topics
 MIN_OUTLETS = int(env("MIN_OUTLETS", "3"))    # independent news outlets needed before writing
