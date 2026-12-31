@@ -369,6 +369,156 @@
     }
    ],
    "emailed": true
+  },
+  "nifty": {
+   "period": "2026-12-31",
+   "values": {
+    "date": "2026-12-31",
+    "top1_name": "HDFC Bank Ltd.",
+    "top1_w": "11.10",
+    "top2_name": "ICICI Bank Ltd.",
+    "top2_w": "9.94",
+    "top3_name": "Reliance Industries Ltd.",
+    "top3_w": "7.02",
+    "top4_name": "Bharti Airtel Ltd.",
+    "top4_w": "5.09",
+    "top5_name": "Larsen & Toubro Ltd.",
+    "top5_w": "4.19",
+    "sec1_name": "Financial Services",
+    "sec1_w": "39.40",
+    "sec2_name": "Oil, Gas & Consumable Fuels",
+    "sec2_w": "8.53",
+    "sec3_name": "Information Technology",
+    "sec3_w": "7.76",
+    "sec4_name": "Automobile and Auto Components",
+    "sec4_w": "6.49",
+    "sec5_name": "Fast Moving Consumer Goods",
+    "sec5_w": "5.43",
+    "fin_w": "39.40",
+    "ret_1y": "12.88",
+    "tr_5y": "9.09"
+   },
+   "quotes": {
+    "date": {
+     "quote": "December 31, 2026",
+     "source": 1
+    },
+    "top1_name": {
+     "quote": "HDFC Bank Ltd. 11.10",
+     "source": 1
+    },
+    "top1_w": {
+     "quote": "HDFC Bank Ltd. 11.10",
+     "source": 1
+    },
+    "top2_name": {
+     "quote": "ICICI Bank Ltd. 9.94",
+     "source": 1
+    },
+    "top2_w": {
+     "quote": "ICICI Bank Ltd. 9.94",
+     "source": 1
+    },
+    "top3_name": {
+     "quote": "Reliance Industries Ltd. 7.02",
+     "source": 1
+    },
+    "top3_w": {
+     "quote": "Reliance Industries Ltd. 7.02",
+     "source": 1
+    },
+    "top4_name": {
+     "quote": "Bharti Airtel Ltd. 5.09",
+     "source": 1
+    },
+    "top4_w": {
+     "quote": "Bharti Airtel Ltd. 5.09",
+     "source": 1
+    },
+    "top5_name": {
+     "quote": "Larsen & Toubro Ltd. 4.19",
+     "source": 1
+    },
+    "top5_w": {
+     "quote": "Larsen & Toubro Ltd. 4.19",
+     "source": 1
+    },
+    "sec1_name": {
+     "quote": "Financial Services 39.40",
+     "source": 1
+    },
+    "sec1_w": {
+     "quote": "Financial Services 39.40",
+     "source": 1
+    },
+    "sec2_name": {
+     "quote": "Oil, Gas & Consumable Fuels 8.53",
+     "source": 1
+    },
+    "sec2_w": {
+     "quote": "Oil, Gas & Consumable Fuels 8.53",
+     "source": 1
+    },
+    "sec3_name": {
+     "quote": "Information Technology 7.76",
+     "source": 1
+    },
+    "sec3_w": {
+     "quote": "Information Technology 7.76",
+     "source": 1
+    },
+    "sec4_name": {
+     "quote": "Automobile and Auto Components 6.49",
+     "source": 1
+    },
+    "sec4_w": {
+     "quote": "Automobile and Auto Components 6.49",
+     "source": 1
+    },
+    "sec5_name": {
+     "quote": "Fast Moving Consumer Goods 5.43",
+     "source": 1
+    },
+    "sec5_w": {
+     "quote": "Fast Moving Consumer Goods 5.43",
+     "source": 1
+    },
+    "fin_w": {
+     "quote": "Financial Services 39.40",
+     "source": 1
+    },
+    "ret_1y": {
+     "quote": "Price Return 12.88 -3.14 -3.14 10.927.84",
+     "source": 1
+    },
+    "tr_5y": {
+     "quote": "Total Return 12.97 -2.15 -2.15 9.09 12.42",
+     "source": 1
+    }
+   },
+   "blocks": {},
+   "problems": [
+    "pe = 20.65: उद्धरण स्रोत में नहीं मिला",
+    "ret_5y = 10.92: यह आंकड़ा उद्धरण में नहीं है",
+    "incep = 7.84: यह आंकड़ा उद्धरण में नहीं है",
+    "जाँच पूरी नहीं हो सकी, ज़रूरी आंकड़ा नहीं: 'pe'",
+    "नया हिस्सा नहीं बन सका, ज़रूरी आंकड़ा नहीं: 'ret_5y'",
+    "AI फैक्ट-चेक: SKIPPED ()"
+   ],
+   "check": {
+    "verdict": "SKIPPED",
+    "claims": []
+   },
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "title": "the Nifty 50 index (NSE)",
+     "url": "https://www.niftyindices.com/Factsheet/Ind_Nifty50.pdf",
+     "source": "niftyindices.com",
+     "official": true
+    }
+   ],
+   "emailed": true
   }
  },
  "alerts": {
@@ -385,5 +535,5 @@
   ]
  },
  "fails": {},
- "groq_turn": 3
+ "groq_turn": 1
 }
