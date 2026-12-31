@@ -2820,6 +2820,14 @@
    "status": "approved",
    "url": "https://www.bijlinews.com/2026/12/blog-post_30.html",
    "why": []
+  },
+  {
+   "date": "2026-12-31",
+   "trend": "(desk)",
+   "title": "गीज़र, रॉड या हीटर: ठंड में कौन कितनी बिजली खाता है, बिल कैसे घटाएँ",
+   "status": "approved",
+   "url": "https://www.bijlinews.com/2026/12/blog-post_31.html",
+   "why": []
   }
  ],
  "photos": [
@@ -6867,6 +6875,14 @@
    "post_id": "1963618447548212107",
    "title": "यूपी बिजली बिल सरचार्ज माफी 1 जनवरी से: पंजीकरण कैसे करें, इन 6 गलतियों से बचें",
    "date": "2026-12-30",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/geyser-heater-rod-bijli-kharch.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@5f0a80fff142c67cdbaadc07ce3198222a4cf3b7/images/2026/12/geyser-heater-rod-bijli-kharch.jpg",
+   "post_id": "5357322825941342448",
+   "title": "गीज़र, रॉड या हीटर: ठंड में कौन कितनी बिजली खाता है, बिल कैसे घटाएँ",
+   "date": "2026-12-31",
    "done": ""
   }
  ],
