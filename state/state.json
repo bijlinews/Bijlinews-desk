@@ -2742,6 +2742,14 @@
    "status": "approved",
    "url": "https://www.bijlinews.com/2026/12/blog-post_31.html",
    "why": []
+  },
+  {
+   "date": "2027-01-01",
+   "trend": "(desk)",
+   "title": "बिजली बिल गलत या बहुत ज़्यादा आया? खुद जाँचें, कनेक्शन कटने से ऐसे बचें",
+   "status": "approved",
+   "url": "https://www.bijlinews.com/2027/01/bijli-bill-galat-aaye-to-kya-kare.html",
+   "why": []
   }
  ],
  "photos": [
@@ -6773,6 +6781,14 @@
    "post_id": "5357322825941342448",
    "title": "गीज़र, रॉड या हीटर: ठंड में कौन कितनी बिजली खाता है, बिल कैसे घटाएँ",
    "date": "2026-12-31",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/bijli-bill-galat-aaye-to-kya-kare.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@5f0a80fff142c67cdbaadc07ce3198222a4cf3b7/images/2026/12/bijli-bill-galat-aaye-to-kya-kare.jpg",
+   "post_id": "7872640447694648637",
+   "title": "बिजली बिल गलत या बहुत ज़्यादा आया? खुद जाँचें, कनेक्शन कटने से ऐसे बचें",
+   "date": "2027-01-01",
    "done": ""
   }
  ],
