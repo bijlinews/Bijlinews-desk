@@ -2697,6 +2697,14 @@
    "status": "approved",
    "url": "https://www.bijlinews.com/2027/01/bijli-bill-galat-aaye-to-kya-kare.html",
    "why": []
+  },
+  {
+   "date": "2027-01-02",
+   "trend": "(desk)",
+   "title": "नया बिजली कनेक्शन: सिर्फ 2 कागज, कितनी फीस और कितने दिन में लगेगा",
+   "status": "approved",
+   "url": "https://www.bijlinews.com/2027/01/naya-bijli-connection-documents-fees.html",
+   "why": []
   }
  ],
  "photos": [
@@ -6645,6 +6653,14 @@
    "post_id": "7872640447694648637",
    "title": "बिजली बिल गलत या बहुत ज़्यादा आया? खुद जाँचें, कनेक्शन कटने से ऐसे बचें",
    "date": "2027-01-01",
+   "done": ""
+  },
+  {
+   "file": "images/2026/12/naya-bijli-connection-documents-fees.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/bijlinews/Bijlinews-desk@5f0a80fff142c67cdbaadc07ce3198222a4cf3b7/images/2026/12/naya-bijli-connection-documents-fees.jpg",
+   "post_id": "1562047501966104029",
+   "title": "नया बिजली कनेक्शन: सिर्फ 2 कागज, कितनी फीस और कितने दिन में लगेगा",
+   "date": "2027-01-02",
    "done": ""
   }
  ],
